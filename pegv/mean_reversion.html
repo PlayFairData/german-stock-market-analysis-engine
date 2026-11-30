@@ -153,13 +153,11 @@
 <div class="filter-bar" id="stateBar">
     <span>State:</span>
     <button class="active" data-state="ALL">ALL</button>
-    <button data-state="BELOW_BEAR">BELOW_BEAR</button>
-    <button data-state="OVERSOLD">OVERSOLD</button>
-    <button data-state="DISCOUNT">DISCOUNT</button>
-    <button data-state="FAIR">FAIR</button>
-    <button data-state="PREMIUM">PREMIUM</button>
-    <button data-state="OVERBOUGHT">OVERBOUGHT</button>
-    <button data-state="ABOVE_BULL">ABOVE_BULL</button>
+    <button data-state="BUY_ZONE" title="upside to fair_fwd1 ≥ +30%">BUY_ZONE</button>
+    <button data-state="DISCOUNT" title="price below fair_fwd0 -- this year's earnings not priced">DISCOUNT</button>
+    <button data-state="FAIR" title="price between fair_fwd0 and fair_fwd1">FAIR</button>
+    <button data-state="PREMIUM" title="price above fair_fwd1, up to +20%">PREMIUM</button>
+    <button data-state="EXTENDED" title="price > fair_fwd1 × 1.20 -- momentum trap">EXTENDED</button>
     <button data-state="N/A">N/A</button>
     <span style="margin-left:14px;" id="idxLabel">Index:</span>
     <select id="idxSel"><option value="ALL">ALL</option></select>

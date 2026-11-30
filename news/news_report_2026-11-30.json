@@ -1,0 +1,487 @@
+{
+ "date": "2026-11-30",
+ "generated": "2026-11-30 20:24:32",
+ "schema": 1,
+ "indexes": [
+  "DAX",
+  "MDAX",
+  "PDAX",
+  "SDAX"
+ ],
+ "counts": {
+  "BUY": 4,
+  "SELL": 0,
+  "HOLD": 1,
+  "INFO": 44
+ },
+ "by_index": {
+  "DAX": {
+   "BUY": 1,
+   "SELL": 0,
+   "HOLD": 0,
+   "INFO": 21
+  },
+  "MDAX": {
+   "BUY": 0,
+   "SELL": 0,
+   "HOLD": 1,
+   "INFO": 8
+  },
+  "PDAX": {
+   "BUY": 1,
+   "SELL": 0,
+   "HOLD": 0,
+   "INFO": 4
+  },
+  "SDAX": {
+   "BUY": 2,
+   "SELL": 0,
+   "HOLD": 0,
+   "INFO": 11
+  }
+ },
+ "total": 49,
+ "items": [
+  {
+   "index": "DAX",
+   "code": "DBK",
+   "date": "2026-11-30",
+   "sentiment": "INFO",
+   "news": "EQS-PVR: Deutsche Bank AG: Veroeffentlichung gemaess § 40 Abs. 1 WpHG mit dem Ziel der europaweiten V",
+   "link": "https://www.onvista.de/news/2026/11-30-eqs-pvr-deutsche-bank-ag-veroeffentlichung-gemaess-40-abs-1-wphg-mit-dem-ziel-der",
+   "source": "EQS Group"
+  },
+  {
+   "index": "DAX",
+   "code": "BMW",
+   "date": "2026-11-30",
+   "sentiment": "INFO",
+   "news": "Bayern uebernimmt Metall-Tarifabschluss aus dem Suedwesten",
+   "link": "https://www.onvista.de/news/2026/11-30-bayern-uebernimmt-metall-tarifabschluss-aus-dem-suedwesten-0-10-26583050",
+   "source": "dpa-AFX"
+  },
+  {
+   "index": "DAX",
+   "code": "BEI",
+   "date": "2026-11-30",
+   "sentiment": "INFO",
+   "news": "EQS-CMS: Beiersdorf Aktiengesellsc",
+   "link": "https://www.onvista.de/news/2026/11-30-eqs-cms-beiersdorf-aktiengesellschaft-bekanntmachung-gemaess-art-5-abs-1-lit-b-der-verordnung-eu-nr-596-2014-und-art-2-abs-2-und-3-der-delegierten-v",
+   "source": "EQS Group"
+  },
+  {
+   "index": "DAX",
+   "code": "DHL",
+   "date": "2026-11-30",
+   "sentiment": "INFO",
+   "news": "EQS-News: Bekanntgabe gemaess Art. 5 Abs. 1 der Verordnung (EU) Nr. 596/2014 i.V",
+   "link": "https://www.onvista.de/news/2026/11-30-eqs-news-bekanntgabe-gemaess-art-5-abs-1-der-verordnung-eu-nr-596-2014-i-v-m-art-2-abs-1-der-del-vo-eu",
+   "source": "EQS Group"
+  },
+  {
+   "index": "DAX",
+   "code": "DTE",
+   "date": "2026-11-30",
+   "sentiment": "INFO",
+   "news": "EQS-CMS: Deutsche Telekom AG: Veroeffentlichung einer Kapitalmarktinformation",
+   "link": "https://www.onvista.de/news/2026/11-30-eqs-cms-deutsche-telekom-ag-veroeffentlichung-einer-kapitalmarktinformation-0-37-26583206",
+   "source": "EQS Group"
+  },
+  {
+   "index": "DAX",
+   "code": "HEN3",
+   "date": "2026-11-30",
+   "sentiment": "BUY",
+   "news": "ANALYSE-FLASH: Deutsche Bank Research hebt Ziel fuer Henkel auf 93 Euro - 'Buy'",
+   "link": "https://www.onvista.de/news/2026/11-30-analyse-flash-deutsche-bank-research-hebt-ziel-fuer-henkel-auf-93-euro-buy-0-10-26582977",
+   "source": "dpa-AFX"
+  },
+  {
+   "index": "DAX",
+   "code": "G1A",
+   "date": "2026-11-30",
+   "sentiment": "INFO",
+   "news": "EQS-CMS: GEA Group Aktiengesellschaft: Veroeffentlichung einer Kapitalmarktinformation",
+   "link": "https://www.onvista.de/news/2026/11-30-eqs-cms-gea-group-aktiengesellschaft-veroeffentlichung-einer-kapitalmarktinformation-0-37-265830",
+   "source": "EQS Group"
+  },
+  {
+   "index": "DAX",
+   "code": "RHM",
+   "date": "2026-11-30",
+   "sentiment": "INFO",
+   "news": "KORREKTUR/ROUNDUP: Rheinmetall fertigt erstes Bauteil fuer Tarnkappen-Flugzeug",
+   "link": "https://www.onvista.de/news/2026/11-30-korrektur-roundup-rheinmetall-fertigt-erstes-bauteil-fuer-tarnkappen-flugzeug-0-10-26583402",
+   "source": "dpa-AFX"
+  },
+  {
+   "index": "DAX",
+   "code": "MBG",
+   "date": "2026-11-30",
+   "sentiment": "INFO",
+   "news": "EQS-CMS: Mercedes-Benz Group AG: Veroeffentlichung einer Kapitalmarktinformation",
+   "link": "https://www.onvista.de/news/2026/11-30-eqs-cms-mercedes-benz-group-ag-veroeffentlichung-einer-kapitalmarktinformation-0-37-26583000",
+   "source": "EQS Group"
+  },
+  {
+   "index": "DAX",
+   "code": "SAP",
+   "date": "2026-11-30",
+   "sentiment": "INFO",
+   "news": "ROUNDUP/Aktien Europa Schluss: Verhaltener Montag besiegelt schwachen November",
+   "link": "https://www.onvista.de/news/2026/11-30-roundup-aktien-europa-schluss-verhaltener-montag-besiegelt-schwachen-november-0-10-26583388",
+   "source": "dpa-AFX"
+  },
+  {
+   "index": "DAX",
+   "code": "SIE",
+   "date": "2026-11-30",
+   "sentiment": "INFO",
+   "news": "EQS-CMS: Siemens Healthineers AG: Veroeffentlichung einer Kapitalmarktinformation",
+   "link": "https://www.onvista.de/news/2026/11-30-eqs-cms-siemens-healthineers-ag-veroeffentlichung-einer-kapitalmarktinformation-0-37-26583373",
+   "source": "EQS Group"
+  },
+  {
+   "index": "DAX",
+   "code": "VOW3",
+   "date": "2026-11-30",
+   "sentiment": "INFO",
+   "news": "Accenture uebernimmt Mehrheit an VW-Tochter IAV",
+   "link": "https://www.onvista.de/news/2026/11-30-accenture-uebernimmt-mehrheit-an-vw-tochter-iav-0-10-26583159",
+   "source": "dpa-AFX"
+  },
+  {
+   "index": "DAX",
+   "code": "ALV",
+   "date": "2026-11-30",
+   "sentiment": "INFO",
+   "news": "dpa-AFX-Ueberblick: UNTERNEHMEN vom 30.11.2026 - 15.15 Uhr",
+   "link": "https://www.onvista.de/news/2026/11-30-dpa-afx-ueberblick-unternehmen-vom-30-11-2026-15-15-uhr-0-10-26583164",
+   "source": "dpa-AFX"
+  },
+  {
+   "index": "DAX",
+   "code": "MUV2",
+   "date": "2026-11-30",
+   "sentiment": "INFO",
+   "news": "EQS-PVR: Muenchener Rueckversicherungs-Gesel",
+   "link": "https://www.onvista.de/news/2026/11-30-eqs-pvr-muenchener-rueckversicherungs-gesellschaft-aktiengesellschaft-in-muenchen-veroeffentlichung-gemaess-40-abs-1-wphg-mit-dem-ziel-der",
+   "source": "EQS Group"
+  },
+  {
+   "index": "DAX",
+   "code": "G24",
+   "date": "2026-11-30",
+   "sentiment": "INFO",
+   "news": "EQS-CMS: Scout24 SE: Veroeffentlichung einer Kapitalmarktinformation",
+   "link": "https://www.onvista.de/news/2026/11-30-eqs-cms-scout24-se-veroeffentlichung-einer-kapitalmarktinformation-0-37-26583061",
+   "source": "EQS Group"
+  },
+  {
+   "index": "DAX",
+   "code": "ADS",
+   "date": "2026-11-30",
+   "sentiment": "INFO",
+   "news": "ROUNDUP/Aktien Frankfurt Schluss: Dax beendet November ohne Schwung",
+   "link": "https://www.onvista.de/news/2026/11-30-roundup-aktien-frankfurt-schluss-dax-beendet-november-ohne-schwung-0-10-26583385",
+   "source": "dpa-AFX"
+  },
+  {
+   "index": "DAX",
+   "code": "BAS",
+   "date": "2026-11-30",
+   "sentiment": "INFO",
+   "news": "EQS-CMS: BASF SE: Veroeffentlichung einer Kapitalmarktinformation",
+   "link": "https://www.onvista.de/news/2026/11-30-eqs-cms-basf-se-veroeffentlichung-einer-kapitalmarktinformation-0-37-26583098",
+   "source": "EQS Group"
+  },
+  {
+   "index": "DAX",
+   "code": "DTG",
+   "date": "2026-11-30",
+   "sentiment": "INFO",
+   "news": "EQS-CMS: Daimler Truck Holding AG: Veroeffentlichung einer Kapitalmarktinformation",
+   "link": "https://www.onvista.de/news/2026/11-30-eqs-cms-daimler-truck-holding-ag-veroeffentlichung-einer-kapitalmarktinformation-0-37-26583173",
+   "source": "EQS Group"
+  },
+  {
+   "index": "DAX",
+   "code": "EOAN",
+   "date": "2026-11-30",
+   "sentiment": "INFO",
+   "news": "ROUNDUP: Union und SPD verkuenden Einigung bei Energiereformen",
+   "link": "https://www.onvista.de/news/2026/11-30-roundup-union-und-spd-verkuenden-einigung-bei-energiereformen-0-10-26583398",
+   "source": "dpa-AFX"
+  },
+  {
+   "index": "DAX",
+   "code": "SHL",
+   "date": "2026-11-30",
+   "sentiment": "INFO",
+   "news": "EQS-CMS: Siemens Healthineers AG: Veroeffentlichung einer Kapitalmarktinformation",
+   "link": "https://www.onvista.de/news/2026/11-30-eqs-cms-siemens-healthineers-ag-veroeffentlichung-einer-kapitalmarktinformation-0-37-26583373",
+   "source": "EQS Group"
+  },
+  {
+   "index": "DAX",
+   "code": "ZAL",
+   "date": "2026-11-30",
+   "sentiment": "INFO",
+   "news": "EQS-DD: Zalando SE: Aktieselskabet af 1.2.2017, Kauf",
+   "link": "https://www.onvista.de/news/2026/11-30-eqs-dd-zalando-se-aktieselskabet-af-1-2-2017-kauf-0-37-26583134",
+   "source": "EQS Group"
+  },
+  {
+   "index": "DAX",
+   "code": "AIR",
+   "date": "2026-11-30",
+   "sentiment": "INFO",
+   "news": "ROUNDUP 3/Nach Triebwerksrueckruf: MTU will Dividenden steigern - Aktie sackt ab",
+   "link": "https://www.onvista.de/news/2026/11-30-roundup-3-nach-triebwerksrueckruf-mtu-will-dividenden-steigern-aktie-sackt-ab-0-10-26583158",
+   "source": "dpa-AFX"
+  },
+  {
+   "index": "MDAX",
+   "code": "LXS",
+   "date": "2026-11-30",
+   "sentiment": "INFO",
+   "news": "EQS-AFR: LANXESS AG: Vorabbekanntmachung ueber die Veroeffentlichung von Finanzberichten gemaess",
+   "link": "https://www.onvista.de/news/2026/11-30-eqs-afr-lanxess-ag-vorabbekanntmachung-ueber-die-veroeffentlichung-von-finanzberichten",
+   "source": "EQS Group"
+  },
+  {
+   "index": "MDAX",
+   "code": "NDA",
+   "date": "2026-11-30",
+   "sentiment": "INFO",
+   "news": "WOCHENAUSBLICK: Dax-Anleger hoffen dank Erholung wieder auf Weihnachtsrally",
+   "link": "https://www.onvista.de/news/2026/11-30-wochenausblick-dax-anleger-hoffen-dank-erholung-wieder-auf-weihnachtsrally-0-10-26582779",
+   "source": "dpa-AFX"
+  },
+  {
+   "index": "MDAX",
+   "code": "TEG",
+   "date": "2026-11-30",
+   "sentiment": "INFO",
+   "news": "EQS-CMS: Bekanntmachung nach Artikel 5",
+   "link": "https://www.onvista.de/news/2026/11-30-eqs-cms-bekanntmachung-nach-artikel-5-abs-1-lit-b-und-abs-3-der-verordnung-eu-nr-596-2014-mmvo-i-v-m-artikel-2-abs-2-und-abs-3-der-delegierten-v",
+   "source": "EQS Group"
+  },
+  {
+   "index": "MDAX",
+   "code": "DHER",
+   "date": "2026-11-30",
+   "sentiment": "INFO",
+   "news": "EQS-Adhoc: Delivery Hero strebt",
+   "link": "https://www.onvista.de/news/2026/11-30-eqs-adhoc-delivery-hero-strebt-die-aufnahme-einer-add-on-term-facility-an-und-beabsichtigt-die-unterbreitung-eines-rueckkaufangebots-fuer-ihre-wandels",
+   "source": "EQS Group"
+  },
+  {
+   "index": "MDAX",
+   "code": "EVK",
+   "date": "2026-11-30",
+   "sentiment": "HOLD",
+   "news": "ANALYSE-FLASH: Deutsche Bank Research senkt Ziel fuer Evonik auf 19 Euro - 'Hold'",
+   "link": "https://www.onvista.de/news/2026/11-30-analyse-flash-deutsche-bank-research-senkt-ziel-fuer-evonik-auf-19-euro-hold-0-10-26582978",
+   "source": "dpa-AFX"
+  },
+  {
+   "index": "MDAX",
+   "code": "FTK",
+   "date": "2026-11-30",
+   "sentiment": "INFO",
+   "news": "EQS-PVR: flatexDEGIRO SE: Veroeffentlichung gemaess § 40 Abs. 1 WpHG mit dem Ziel der europaweiten Ver",
+   "link": "https://www.onvista.de/news/2026/11-30-eqs-pvr-flatexdegiro-se-veroeffentlichung-gemaess-40-abs-1-wphg-mit-dem-ziel-der",
+   "source": "EQS Group"
+  },
+  {
+   "index": "MDAX",
+   "code": "HAG",
+   "date": "2026-11-30",
+   "sentiment": "INFO",
+   "news": "Rheinmetall schwaecheln wieder - Analysten senken Ziele",
+   "link": "https://www.onvista.de/news/2026/11-30-aktie-im-fokus-rheinmetall-schwaecheln-wieder-analysten-senken-ziele-0-10-26583091",
+   "source": "dpa-AFX"
+  },
+  {
+   "index": "MDAX",
+   "code": "R3NK",
+   "date": "2026-11-30",
+   "sentiment": "INFO",
+   "news": "GNW-Stimmrechte: Renk Group AG: Veroeffentlichung gemaess § 40 Abs. 1 WpHG mit dem Ziel der euro",
+   "link": "https://www.onvista.de/news/2026/11-30-gnw-stimmrechte-renk-group-ag-veroeffentlichung-gemaess-40-abs-1-wphg-mit-dem-ziel-der",
+   "source": "dpa-AFX"
+  },
+  {
+   "index": "MDAX",
+   "code": "RRTL",
+   "date": "2026-11-30",
+   "sentiment": "INFO",
+   "news": "RTL-Deutschland -Chef verteidigt Stellenabbau: 'Kein Kahlschlag'",
+   "link": "https://www.onvista.de/news/2026/11-30-rtl-deutschland-chef-verteidigt-stellenabbau-kein-kahlschlag-0-10-26583017",
+   "source": "dpa-AFX"
+  },
+  {
+   "index": "SDAX",
+   "code": "1AST",
+   "date": "2026-11-30",
+   "sentiment": "INFO",
+   "news": "ASTA Energy Solutions AG eroeffnet neues Werk in Bosnien und Herzegowina un",
+   "link": "https://www.onvista.de/news/2026/11-30-asta-energy-solutions-ag-eroeffnet-neues-werk-in-bosnien-und-herzegowina-und-erreicht-wichtigen-meilenstein",
+   "source": "EQS Group"
+  },
+  {
+   "index": "SDAX",
+   "code": "CWC",
+   "date": "2026-11-30",
+   "sentiment": "INFO",
+   "news": "EQS-CMS: CEWE Stiftung & Co. KGaA: Veroeffentlichung einer Kapitalmarktinformation",
+   "link": "https://www.onvista.de/news/2026/11-30-eqs-cms-cewe-stiftung-co-kgaa-veroeffentlichung-einer-kapitalmarktinformation-0-37-26582947",
+   "source": "EQS Group"
+  },
+  {
+   "index": "SDAX",
+   "code": "1U1",
+   "date": "2026-11-30",
+   "sentiment": "INFO",
+   "news": "WOCHENVORSCHAU: Termine bis 11. Dezember 2026",
+   "link": "https://www.onvista.de/news/2026/11-30-wochenvorschau-termine-bis-11-dezember-2026-0-10-26582785",
+   "source": "dpa-AFX"
+  },
+  {
+   "index": "SDAX",
+   "code": "EVT",
+   "date": "2026-11-30",
+   "sentiment": "INFO",
+   "news": "EQS-NVR: Evotec SE: Veroeffentlichung der Gesamtzahl der Stimmrechte nach § 41 WpHG mi",
+   "link": "https://www.onvista.de/news/2026/11-30-eqs-nvr-evotec-se-veroeffentlichung-der-gesamtzahl-der-stimmrechte-nach-41-wphg-mit-dem-ziel-der",
+   "source": "EQS Group"
+  },
+  {
+   "index": "SDAX",
+   "code": "OHB",
+   "date": "2026-11-30",
+   "sentiment": "INFO",
+   "news": "EQS-News: Quantensichere Kommunikation per Satellit: Bun",
+   "link": "https://www.onvista.de/news/2026/11-30-eqs-news-quantensichere-kommunikation-per-satellit-bundesforschungsministerin-dorothee-baer-nimmt-qube-ii-in-betrieb-und-gibt-",
+   "source": "EQS Group"
+  },
+  {
+   "index": "SDAX",
+   "code": "TPE",
+   "date": "2026-11-30",
+   "sentiment": "BUY",
+   "news": "Original-Research: PVA TePla AG (von Montega AG): Kaufen",
+   "link": "https://www.onvista.de/news/2026/11-30-original-research-pva-tepla-ag-von-montega-ag-kaufen-0-10-26583063",
+   "source": "dpa-AFX"
+  },
+  {
+   "index": "SDAX",
+   "code": "ILM1",
+   "date": "2026-11-30",
+   "sentiment": "INFO",
+   "news": "EQS-CMS: Medios AG: Aktienrueckkauf – 2. Zwischenmeldung",
+   "link": "https://www.onvista.de/news/2026/11-30-eqs-cms-medios-ag-aktienrueckkauf-2-zwischenmeldung-0-37-26583062",
+   "source": "EQS Group"
+  },
+  {
+   "index": "SDAX",
+   "code": "TMV",
+   "date": "2026-11-30",
+   "sentiment": "INFO",
+   "news": "EQS-PVR: TeamViewer SE: Veroeffentlichung gemaess § 40 Abs. 1 WpHG mit dem Ziel der europaweiten Verbrei",
+   "link": "https://www.onvista.de/news/2026/11-30-eqs-pvr-teamviewer-se-veroeffentlichung-gemaess-40-abs-1-wphg-mit-dem-ziel-der",
+   "source": "EQS Group"
+  },
+  {
+   "index": "SDAX",
+   "code": "ACT0",
+   "date": "2026-11-30",
+   "sentiment": "BUY",
+   "news": "Original-Research: Alzchem Group AG (von Montega AG): Kaufen",
+   "link": "https://www.onvista.de/news/2026/11-30-original-research-alzchem-group-ag-von-montega-ag-kaufen-0-10-26583121",
+   "source": "dpa-AFX"
+  },
+  {
+   "index": "SDAX",
+   "code": "DOU",
+   "date": "2026-11-30",
+   "sentiment": "INFO",
+   "news": "EQS-AFR: Douglas AG: Vorabbekanntmachung ueber die Veroeffentlichung von Finanzberichten gemaess",
+   "link": "https://www.onvista.de/news/2026/11-30-eqs-afr-douglas-ag-vorabbekanntmachung-ueber-die-veroeffentlichung-von-finanzberichten",
+   "source": "EQS Group"
+  },
+  {
+   "index": "SDAX",
+   "code": "SFQ",
+   "date": "2026-11-30",
+   "sentiment": "INFO",
+   "news": "EQS-PVR: SAF-HOLLAND SE: Veroeffentlichung gemaess § 40 Abs. 1 WpHG mit dem Ziel der europaweiten Verbr",
+   "link": "https://www.onvista.de/news/2026/11-30-eqs-pvr-saf-holland-se-veroeffentlichung-gemaess-40-abs-1-wphg-mit-dem-ziel-der",
+   "source": "EQS Group"
+  },
+  {
+   "index": "SDAX",
+   "code": "SPG",
+   "date": "2026-11-30",
+   "sentiment": "INFO",
+   "news": "EQS-DD: Springer Nature AG & Co. KGaA: Patric Somlo, Kauf",
+   "link": "https://www.onvista.de/news/2026/11-30-eqs-dd-springer-nature-ag-co-kgaa-patric-somlo-kauf-0-37-26582904",
+   "source": "EQS Group"
+  },
+  {
+   "index": "SDAX",
+   "code": "V1NC",
+   "date": "2026-11-30",
+   "sentiment": "INFO",
+   "news": "EQS-News: Windenoperatoren gestalten mit: VINCORION testet Bedienkon",
+   "link": "https://www.onvista.de/news/2026/11-30-eqs-news-windenoperatoren-gestalten-mit-vincorion-testet-bedienkonzepte-fuer-die-rettungswinde-der-neuen-generatio",
+   "source": "EQS Group"
+  },
+  {
+   "index": "PDAX",
+   "code": "BVB",
+   "date": "2026-11-30",
+   "sentiment": "INFO",
+   "news": "ROUNDUP/Liga-Spitze eng wie selten: BVB-Frust nach vertaner Chance",
+   "link": "https://www.onvista.de/news/2026/11-30-roundup-liga-spitze-eng-wie-selten-bvb-frust-nach-vertaner-chance-0-10-26582827",
+   "source": "dpa-AFX"
+  },
+  {
+   "index": "PDAX",
+   "code": "GXI",
+   "date": "2026-11-30",
+   "sentiment": "INFO",
+   "news": "EQS-PVR: Gerresheimer AG: Veroeffentlichung gemaess § 40 Abs. 1 WpHG mit dem Ziel der europaweiten Ver",
+   "link": "https://www.onvista.de/news/2026/11-30-eqs-pvr-gerresheimer-ag-veroeffentlichung-gemaess-40-abs-1-wphg-mit-dem-ziel-der",
+   "source": "EQS Group"
+  },
+  {
+   "index": "PDAX",
+   "code": "FYB",
+   "date": "2026-11-30",
+   "sentiment": "INFO",
+   "news": "Formycon schnellt dank neuer Partnerschaft nach oben",
+   "link": "https://www.onvista.de/news/2026/11-30-aktie-im-fokus-formycon-schnellt-dank-neuer-partnerschaft-nach-oben-0-10-26583260",
+   "source": "dpa-AFX"
+  },
+  {
+   "index": "PDAX",
+   "code": "BRNK",
+   "date": "2026-11-30",
+   "sentiment": "INFO",
+   "news": "EQS-AFR: Branicks Group AG: Vorabbekanntmachung ueber die Veroeffentlichung vo",
+   "link": "https://www.onvista.de/news/2026/11-30-eqs-afr-branicks-group-ag-vorabbekanntmachung-ueber-die-veroeffentlichung-von-quartalsberichten-und-quar",
+   "source": "EQS Group"
+  },
+  {
+   "index": "PDAX",
+   "code": "TIMA",
+   "date": "2026-11-30",
+   "sentiment": "BUY",
+   "news": "Original-Research: ZEAL Network SE (von Montega AG): Kaufen",
+   "link": "https://www.onvista.de/news/2026/11-30-original-research-zeal-network-se-von-montega-ag-kaufen-0-10-26583119",
+   "source": "dpa-AFX"
+  }
+ ]
+}
