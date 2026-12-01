@@ -1,0 +1,260 @@
+{
+ "date": "2026-12-01",
+ "generated": "2026-12-01 23:18:03",
+ "schema": 1,
+ "indexes": [
+  "DAX",
+  "MDAX",
+  "SDAX",
+  "PDAX",
+  "CDAX"
+ ],
+ "meta": {
+  "start_date": "2026-12-01",
+  "end_date": "2026-12-01",
+  "bank_filter": null,
+  "sentiment_filter": null,
+  "benchmark": false,
+  "count": 7
+ },
+ "records": [
+  {
+   "stock_code": "VBK",
+   "index": "SDAX",
+   "event_date": "2026-12-01",
+   "analyst_bank": "Montega AG",
+   "sentiment": "BUY",
+   "headline": "Original-Research: Verbio SE (von Montega AG): Kaufen",
+   "price_t0": 21.5,
+   "source": null,
+   "ret_d0": 0.0,
+   "ret_d1": null,
+   "ret_d3": null,
+   "ret_w1": null,
+   "ret_w2": null,
+   "ret_m1": null,
+   "ret_m3": null,
+   "ret_m6": null,
+   "ret_m12": null
+  },
+  {
+   "stock_code": "NEM",
+   "index": "MDAX",
+   "event_date": "2026-12-01",
+   "analyst_bank": "JPMorgan",
+   "sentiment": "SELL",
+   "headline": "ANALYSE-FLASH: JPMorgan belaesst Nemetschek auf 'Underweight' - Ziel 50 Euro",
+   "price_t0": 54.05,
+   "source": "bank",
+   "ret_d0": 0.0,
+   "ret_d1": null,
+   "ret_d3": null,
+   "ret_w1": null,
+   "ret_w2": null,
+   "ret_m1": null,
+   "ret_m3": null,
+   "ret_m6": null,
+   "ret_m12": null
+  },
+  {
+   "stock_code": "G24",
+   "index": "DAX",
+   "event_date": "2026-12-01",
+   "analyst_bank": "Berenberg",
+   "sentiment": "BUY",
+   "headline": "ANALYSE-FLASH: Berenberg belaesst Scout24 auf 'Buy' - Ziel 140 Euro",
+   "price_t0": 82.5,
+   "source": "bank",
+   "ret_d0": 0.0,
+   "ret_d1": null,
+   "ret_d3": null,
+   "ret_w1": null,
+   "ret_w2": null,
+   "ret_m1": null,
+   "ret_m3": null,
+   "ret_m6": null,
+   "ret_m12": null
+  },
+  {
+   "stock_code": "DTG",
+   "index": "DAX",
+   "event_date": "2026-12-01",
+   "analyst_bank": "MPCM",
+   "sentiment": "BUY",
+   "headline": "ANALYSE-FLASH: MPCM hebt Ziel fuer Daimler Truck auf 55 Euro - 'Buy'",
+   "price_t0": 42.83,
+   "source": null,
+   "ret_d0": 0.0,
+   "ret_d1": null,
+   "ret_d3": null,
+   "ret_w1": null,
+   "ret_w2": null,
+   "ret_m1": null,
+   "ret_m3": null,
+   "ret_m6": null,
+   "ret_m12": null
+  },
+  {
+   "stock_code": "DHL",
+   "index": "DAX",
+   "event_date": "2026-12-01",
+   "analyst_bank": "JPMorgan",
+   "sentiment": "BUY",
+   "headline": "ANALYSE-FLASH: JPMorgan hebt Ziel fuer DHL Group auf 73,50 Euro - 'Overweight'",
+   "price_t0": 59.4,
+   "source": "bank",
+   "ret_d0": 0.0,
+   "ret_d1": null,
+   "ret_d3": null,
+   "ret_w1": null,
+   "ret_w2": null,
+   "ret_m1": null,
+   "ret_m3": null,
+   "ret_m6": null,
+   "ret_m12": null
+  },
+  {
+   "stock_code": "AT1",
+   "index": "MDAX",
+   "event_date": "2026-12-01",
+   "analyst_bank": "First Berlin Equity Research GmbH",
+   "sentiment": "BUY",
+   "headline": "Original-Research: Aroundtown SA (von First Berlin Equity Research GmbH): Kaufen",
+   "price_t0": 1.75,
+   "source": null,
+   "ret_d0": 0.0,
+   "ret_d1": null,
+   "ret_d3": null,
+   "ret_w1": null,
+   "ret_w2": null,
+   "ret_m1": null,
+   "ret_m3": null,
+   "ret_m6": null,
+   "ret_m12": null
+  },
+  {
+   "stock_code": "1U1",
+   "index": "SDAX",
+   "event_date": "2026-12-01",
+   "analyst_bank": "DZ Bank",
+   "sentiment": "HOLD",
+   "headline": "ANALYSE-FLASH: DZ Bank hebt fairen Wert fuer 1&1 auf 25,70 Euro - 'Halten'",
+   "price_t0": 25.45,
+   "source": "bank",
+   "ret_d0": 0.0,
+   "ret_d1": null,
+   "ret_d3": null,
+   "ret_w1": null,
+   "ret_w2": null,
+   "ret_m1": null,
+   "ret_m3": null,
+   "ret_m6": null,
+   "ret_m12": null
+  }
+ ],
+ "aggregates": {
+  "Berenberg": {
+   "BUY": {
+    "n": 1,
+    "windows": {
+     "D+0": {
+      "n": 1,
+      "mean": 0.0,
+      "median": 0.0,
+      "hit_rate": 0.0,
+      "min": 0.0,
+      "max": 0.0
+     }
+    }
+   }
+  },
+  "DZ Bank": {
+   "HOLD": {
+    "n": 1,
+    "windows": {
+     "D+0": {
+      "n": 1,
+      "mean": 0.0,
+      "median": 0.0,
+      "hit_rate": 0.0,
+      "min": 0.0,
+      "max": 0.0
+     }
+    }
+   }
+  },
+  "First Berlin Equity Research GmbH": {
+   "BUY": {
+    "n": 1,
+    "windows": {
+     "D+0": {
+      "n": 1,
+      "mean": 0.0,
+      "median": 0.0,
+      "hit_rate": 0.0,
+      "min": 0.0,
+      "max": 0.0
+     }
+    }
+   }
+  },
+  "JPMorgan": {
+   "BUY": {
+    "n": 1,
+    "windows": {
+     "D+0": {
+      "n": 1,
+      "mean": 0.0,
+      "median": 0.0,
+      "hit_rate": 0.0,
+      "min": 0.0,
+      "max": 0.0
+     }
+    }
+   },
+   "SELL": {
+    "n": 1,
+    "windows": {
+     "D+0": {
+      "n": 1,
+      "mean": 0.0,
+      "median": 0.0,
+      "hit_rate": 0.0,
+      "min": 0.0,
+      "max": 0.0
+     }
+    }
+   }
+  },
+  "MPCM": {
+   "BUY": {
+    "n": 1,
+    "windows": {
+     "D+0": {
+      "n": 1,
+      "mean": 0.0,
+      "median": 0.0,
+      "hit_rate": 0.0,
+      "min": 0.0,
+      "max": 0.0
+     }
+    }
+   }
+  },
+  "Montega AG": {
+   "BUY": {
+    "n": 1,
+    "windows": {
+     "D+0": {
+      "n": 1,
+      "mean": 0.0,
+      "median": 0.0,
+      "hit_rate": 0.0,
+      "min": 0.0,
+      "max": 0.0
+     }
+    }
+   }
+  }
+ }
+}
