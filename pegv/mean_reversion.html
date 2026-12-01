@@ -3,12 +3,21 @@
 <head>
 <meta charset="utf-8">
 <title>PEGV Mean Reversion</title>
-<!-- Static viewer -- written ONCE and never regenerated (stage_report /
+<!-- Static viewer -- written ONCE by hand and never regenerated (stage_report /
      eps_report pattern, doc/html_generation_architecture.html).  All data
      comes from the .js data holder written by tl_pegv.py:
        pegv/mean_reversion_data.js   window.MEAN_REVERSION_DATA
      file://-safe <script src>, never fetch (browsers block fetch() of local
-     json on file://).  Mean-reversion results are NOT in the database yet. -->
+     json on file://).  Mean-reversion results are NOT in the database yet.
+
+     Reading model = the expert fair-value corridor (tl_pegv.py):
+       P_E1   5y historical median P/E -- ONE multiple for every fair value
+       P_E2   current trailing P/E = close / LTM EPS (valuation stretch)
+       fair LTM  = P_E1 x LTM EPS        fair_fwd0 = P_E1 x EPS0
+       fair_fwd1 = P_E1 x EPS1e (= fwdv)
+     state = price's place in that corridor: BUY_ZONE / DISCOUNT / FAIR /
+     PREMIUM / EXTENDED / N-A.  pegv1b (textbook DCF) is the independent
+     cross-check: |pegv1b - fair_fwd1| / pegv1b <= 15% = DCF confirms. -->
 <meta name="viewport" content="width=device-width, initial-scale=1.0, minimum-scale=0.25, maximum-scale=5.0, user-scalable=yes">
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-status-bar-style" content="default">
@@ -126,7 +135,8 @@
     .card-block .row { display: flex; justify-content: space-between; gap: 12px;
         padding: 2px 0; font-size: .85rem; }
     .card-block .row .k { color: #64748b; }
-    .card-block .row .v { font-weight: 600; font-variant-numeric: tabular-nums; }
+    .card-block .row .v { font-weight: 600; font-variant-numeric: tabular-nums;
+        text-align: right; }
     .interp-full { font-size: .88rem; color: #202124; background: #fff;
         border: 1px dashed #cbd5e1; border-radius: 6px; padding: 8px 10px; }
     .chip-list button { display: inline-block; margin: 0 8px 6px 0; padding: 4px 10px;
@@ -140,25 +150,25 @@
 </head>
 <body>
 
-<h1>PEGV Mean Reversion &mdash; Fair-Value Range Report</h1>
+<h1>PEGV Mean Reversion — Fair-Value Corridor Report</h1>
 <div class="meta" id="meta">loading data holder ...</div>
 
 <div class="search-bar">
     <strong>Stock Search:</strong>
     <input id="mrSearch" list="mrCodes" placeholder="code / WKN / ISIN / name" autocomplete="off">
     <datalist id="mrCodes"></datalist>
-    <button id="mrGo" type="button">&#128269; Jump</button>
+    <button id="mrGo" type="button">🔍 Jump</button>
 </div>
 
 <div class="filter-bar" id="stateBar">
     <span>State:</span>
     <button class="active" data-state="ALL">ALL</button>
-    <button data-state="BUY_ZONE" title="upside to fair_fwd1 ≥ +30%">BUY_ZONE</button>
-    <button data-state="DISCOUNT" title="price below fair_fwd0 -- this year's earnings not priced">DISCOUNT</button>
+    <button data-state="BUY_ZONE" title="upside to fair_fwd1 at or above +30%">BUY_ZONE</button>
+    <button data-state="DISCOUNT" title="price below fair_fwd0 -- this year's earnings not priced yet">DISCOUNT</button>
     <button data-state="FAIR" title="price between fair_fwd0 and fair_fwd1">FAIR</button>
-    <button data-state="PREMIUM" title="price above fair_fwd1, up to +20%">PREMIUM</button>
-    <button data-state="EXTENDED" title="price > fair_fwd1 × 1.20 -- momentum trap">EXTENDED</button>
-    <button data-state="N/A">N/A</button>
+    <button data-state="PREMIUM" title="price above fair_fwd1, up to fair_fwd1 x 1.20">PREMIUM</button>
+    <button data-state="EXTENDED" title="price above fair_fwd1 x 1.20 -- momentum trap">EXTENDED</button>
+    <button data-state="N/A" title="corridor not computable (price or 5y P/E history missing)">N/A</button>
     <span style="margin-left:14px;" id="idxLabel">Index:</span>
     <select id="idxSel"><option value="ALL">ALL</option></select>
     <input id="tableSearch" placeholder="filter table..." autocomplete="off">
@@ -171,24 +181,20 @@
     <table class="dataTable" id="mrTable">
         <thead>
             <tr>
-                <th data-col="code">Code &#x21C5;</th>
-                <th data-col="index">Index &#x21C5;</th>
-                <th data-col="sector">Sector &#x21C5;</th>
-                <th data-col="profile">Profile &#x21C5;</th>
-                <th data-col="price">Price &#x21C5;</th>
-                <th data-col="bear">Bear &#x21C5;</th>
-                <th data-col="base">Base &#x21C5;</th>
-                <th data-col="bull">Bull &#x21C5;</th>
-                <th data-col="range_position">Pos &#x21C5;</th>
-                <th data-col="distance_to_pivot">vs Pivot &#x21C5;</th>
-                <th data-col="state">State &#x21C5;</th>
-                <th data-col="price_action">Action &#x21C5;</th>
-                <th data-col="pegvn_dev">PEGVn &#x21C5;</th>
-                <th data-col="peer_dev">Peer &#x21C5;</th>
-                <th data-col="hist_dev">Hist Fwd &#x21C5;</th>
-                <th data-col="tv_share">TV &#x21C5;</th>
-                <th>Interpretation</th>
-                <th>Warnings</th>
+                <th data-col="code">Code ⇅</th>
+                <th data-col="index">Index ⇅</th>
+                <th data-col="sector">Sector ⇅</th>
+                <th data-col="price">Price ⇅</th>
+                <th data-col="p_e1" title="P_E1 = 5y historical median P/E -- the ONE multiple behind every fair value">P_E1 ⇅</th>
+                <th data-col="p_e2" title="P_E2 = current trailing P/E = close / LTM EPS (valuation stretch vs P_E1)">P_E2 ⇅</th>
+                <th data-col="fair_fwd0" title="fair_fwd0 = P_E1 x EPS0 (this year's earnings)">Fwd0 ⇅</th>
+                <th data-col="fair_fwd1" title="fair_fwd1 = P_E1 x EPS1e (next year's earnings) -- persisted as fwdv">Fwd1 ⇅</th>
+                <th data-col="up_fwd0" title="upside to fair_fwd0 = (fair_fwd0 - price) / price">Ups Fwd0 ⇅</th>
+                <th data-col="up_fwd1" title="upside to fair_fwd1 -- +30% or more is the BUY_ZONE trigger">Ups Fwd1 ⇅</th>
+                <th data-col="base" title="pegv1b textbook 2-stage DCF fair value">DCF ⇅</th>
+                <th data-col="dcf_gap" title="|pegv1b - fair_fwd1| / pegv1b -- 15% or less = DCF confirms the corridor">Gap ⇅</th>
+                <th data-col="state">State ⇅</th>
+                <th title="quality / trap flags">Flags</th>
             </tr>
         </thead>
         <tbody id="mrBody"></tbody>
@@ -198,52 +204,57 @@
 
     <details class="help"><summary>Help</summary>
     <div class="help-content">
-    <h2>Help — Reading the Mean Reversion Classification</h2>
+    <h2>Help — Reading the Fair-Value Corridor</h2>
 
-    <p>The classification is determined by the <strong>Range Position</strong>, which is a 0% to 100% scale calculated as: <code>(Price − Bear) / (Bull − Bear)</code>.</p>
+    <p>Every fair value below comes from ONE multiple: <strong>P_E1</strong>, the 5-year historical median P/E (reported-LTM basis). Only the EPS used changes:</p>
+    <ul>
+        <li><strong>P_E2</strong> = current trailing P/E = <code>close / LTM EPS</code>. It is the <em>valuation stretch</em>: how far the market is currently pricing the stock above/below its own historical multiple.</li>
+        <li><strong>fair LTM</strong> = <code>P_E1 × LTM EPS</code> — what the stock is worth on what it has <em>already earned</em>. For cyclicals this is a trough/peak-biased floor, not a target.</li>
+        <li><strong>fair_fwd0</strong> = <code>P_E1 × EPS0</code> — this year's earnings.</li>
+        <li><strong>fair_fwd1</strong> = <code>P_E1 × EPS1e</code> — next year's earnings; persisted as <code>fwdv</code>.</li>
+    </ul>
+    <p>Each <em>Upside</em> column is <code>(fair value − price) / price</code>. The <strong>growth premium</strong> <code>fair_fwd1 / fair_fwd0 − 1</code> is the EPS growth the market must still price in to justify moving from Fwd0 to Fwd1.</p>
+
+    <h3>The 5 states (price read against the corridor)</h3>
+    <ol>
+        <li><strong>BUY_ZONE</strong> — upside to <code>fair_fwd1</code> ≥ <strong>+30%</strong>. The expert buy trigger; check the <em>Gap</em> column: ≤15% means the DCF <strong>confirms</strong>, above that the signal is <em>unconfirmed</em>.</li>
+        <li><strong>DISCOUNT</strong> — price below <code>fair_fwd0</code>: this year's earnings are not fully priced yet, growth premium still ahead.</li>
+        <li><strong>FAIR</strong> — price between <code>fair_fwd0</code> and <code>fair_fwd1</code>: next-year growth is partly to fully priced. Neutral.</li>
+        <li><strong>PREMIUM</strong> — price above <code>fair_fwd1</code> but within <code>fair_fwd1 × 1.20</code>: next-year growth fully priced, limited mean-reversion upside.</li>
+        <li><strong>EXTENDED</strong> — price above <code>fair_fwd1 × 1.20</code>: momentum premium / momentum trap; a trim or avoid candidate.</li>
+        <li><strong>N/A</strong> — corridor not computable (price or 5y P/E history missing).</li>
+    </ol>
+
+    <h3>DCF cross-check (Gap column)</h3>
+    <p><code>pegv1b</code> is an independent, textbook 2-stage DCF (3 discounted explicit years + terminal value). The gap is <code>|pegv1b − fair_fwd1| / pegv1b</code>:</p>
+    <ul>
+        <li><strong>≤ 15%</strong> — the intrinsic DCF and the relative P/E corridor agree: <span class="pill s-green">CONFIRMS</span> a strong-conviction signal.</li>
+        <li><strong>> 15%</strong> — they disagree: <span class="pill s-red">DIVERGES</span>. A low price alone is then not a buy signal — one anchor (often aggressive terminal growth or a depressed EPS base) is doing the work.</li>
+    </ul>
+
+    <h3>Flags (traps and data quality)</h3>
+    <ul>
+        <li><code>VALUE_TRAP</code> — the price is far above the LTM fair value while the forward corridor looks cheap: the whole case rests on the EPS turnaround actually happening.</li>
+        <li><code>MOMENTUM_TRAP</code> — the price is in EXTENDED, i.e. above <code>fair_fwd1 × 1.20</code>.</li>
+        <li><code>PE_STRETCH</code> — P_E2 is more than 1.5× P_E1: the market is pricing the stock far above its own historical multiple.</li>
+        <li><code>DCF_DIVERGE</code> — gap above 15% (see above).</li>
+        <li><code>PEGVN_DISAGREE</code> / <code>PEER_DISAGREE</code> — the blended-CAGR DCF or the sector peer multiple disagrees with <code>pegv1b</code>.</li>
+        <li><code>HIGH_TV_SHARE</code> — more than 85% of the DCF value sits in the terminal value: very sensitive to <code>gp</code> and the discount rate.</li>
+        <li><code>EPS_DATA_MISSING</code> / <code>EPS_PATH_DECLINE</code> / <code>STALE_PRICE</code> / <code>NO_PE_HISTORY</code> — data gaps.</li>
+    </ul>
 
     <h3>Valuation Approaches</h3>
     <ul>
-    <li><strong>forward fair value (Relative Valuation):</strong> It calculates a fair value by multiplying the historical median P/E by an EPS estimate. This assumes the stock <em>should</em> trade at its historical average multiple. It is entirely backward-looking regarding market sentiment.</li>
-    <li><strong>DCF (Absolute Valuation):</strong> It calculates intrinsic value by discounting future cash flows based on the time value of money and risk. It is entirely forward-looking and independent of historical market sentiment.</li>
+    <li><strong>forward fair value (Relative Valuation):</strong> multiplies the historical median P/E by an EPS estimate. This assumes the stock <em>should</em> trade at its historical average multiple. It is backward-looking regarding market sentiment.</li>
+    <li><strong>DCF (Absolute Valuation):</strong> computes intrinsic value by discounting future cash flows based on the time value of money and risk. It is forward-looking and independent of historical market sentiment.</li>
     </ul>
-
-    <h3>1. BELOW_BEAR (Range Position &lt; 0%)</h3>
-    <p>The stock price is trading below the conservative Bear valuation floor. This implies severe pessimism or a potential value trap. The interpretation explicitly warns: <em>"investigate why; not a confirmed buy."</em></p>
-
-    <h3>2. OVERSOLD (0% ≤ Range Position &lt; 20%)</h3>
-    <p>The price is inside the valuation range but heavily skewed toward the Bear floor. It is fundamentally cheap. However, the interpretation differentiates based on price action: if the price is <code>RECOVERING</code>, it is a potential mean-reversion candidate; if <code>FALLING</code>, it advises waiting for stabilisation.</p>
-
-    <h3>3. DISCOUNT (20% ≤ Range Position &lt; 40%)</h3>
-    <p>The price is below the midpoint (Base/Pivot) but safely inside the lower half of the range. It represents an attractive discount to fair value.</p>
-
-    <h3>4. FAIR (40% ≤ Range Position &lt; 60%)</h3>
-    <p>The price is trading around the Base pivot (the existing pegv1b fair value). The interpretation is neutral—there is no significant mean-reversion edge.</p>
-
-    <h3>5. PREMIUM (60% ≤ Range Position &lt; 80%)</h3>
-    <p>The price is above the Base pivot but still inside the upper half of the valuation range. It trades at a premium, meaning the upside vs. fundamentals is limited.</p>
-
-    <h3>6. OVERBOUGHT (80% ≤ Range Position ≤ 100%)</h3>
-    <p>The price is near or at the optimistic Bull ceiling. The interpretation warns that upside versus fundamentals is limited.</p>
-
-    <h3>7. ABOVE_BULL (Range Position &gt; 100%)</h3>
-    <p>The stock price has exceeded the optimistic Bull valuation ceiling. The market is pricing in extreme optimism. The interpretation suggests this is a <em>"potential trim candidate."</em></p>
-
-    <h3>8. N/A (Range Position is None)</h3>
-    <p>The state cannot be calculated. This occurs when there is insufficient data to compute the Bear/Bull range (e.g., missing EPS path, missing price, or the Bull value is not greater than the Bear value).</p>
-
-    <h3>Historical Forward Valuation (Hist Fwd)</h3>
-    <p>Forward fair value computed as the 5-year historical median P/E multiple &times; consensus <code>EPS1e</code> (<code>fair_fwd1</code>). Displayed as percentage deviation relative to the DCF pivot (<code>pegv1b</code>) for comparison as an independent empirical anchor.</p>
-
-    <h3>HIGH_TV_SHARE — High Terminal Value Share</h3>
-    <p><code>HIGH_TV_SHARE</code> stands for <strong>High Terminal Value Share</strong>. It is a quality warning generated by the mean-reversion layer to indicate that the DCF valuation relies too heavily on the terminal value rather than the explicit forecast period.</p>
-    <p>A high TV share means the valuation is extremely sensitive to the long-term perpetual growth rate (<code>gp</code>) and the discount rate (<code>adjRisk</code>).</p>
+    <p>Both are shown; neither is averaged into the other. The corridor drives the state, the DCF confirms or contradicts it.</p>
     </div>
     </details>
 
     <details class="help dcf-model" id="dcf-model"><summary>DCF Model</summary>
     <div class="help-content">
-    <p>While <code>pegv1b</code> is a textbook two-stage DCF that discounts each year's specific EPS individually and adds a terminal value, <code>pegvn</code> is a simplified, blended Discounted Cash Flow (DCF) model.</p>
+    <p>The <strong>DCF</strong> column is <code>pegv1b</code>: a textbook two-stage DCF that discounts each year's specific EPS individually and adds a terminal value. <code>pegvn</code> is a simplified, blended variant used as a cross-check.</p>
 
     <h3>1. The Core Concept: A Single Blended Growth Rate</h3>
     <p>Instead of using the actual, year-by-year EPS estimates (which might fluctuate up and down), <code>pegvn</code> takes the starting EPS (<code>EPS0</code>) and the ending EPS (<code>EPS3e</code>) and calculates a single, constant Compound Annual Growth Rate (CAGR) between them.</p>
@@ -262,12 +273,14 @@
 
     <h3>4. Role in Mean-Reversion</h3>
     <p>In the mean-reversion layer, <code>pegvn</code> is used strictly as a consistency check (<code>PEGVN_DISAGREE</code>). If <code>pegvn</code> differs from the <code>pegv1b</code> pivot by more than 10% (<code>MR_PEGVN_TOL = 0.10</code>), it flags a warning. This warns the user that the stock's near-term EPS projections are highly irregular, meaning the textbook DCF (<code>pegv1b</code>) is heavily dependent on getting those specific volatile years right, and a smooth growth assumption wouldn't support the same valuation.</p>
+    <p>The corridor's own DCF test is separate: <code>|pegv1b − fair_fwd1| / pegv1b</code> against the 15% convergence threshold.</p>
     </div>
     </details>
 
 <div class="footer">
-    <a href="#dcf-model" title="Open the DCF Model helper">DCF</a> Mean Reversion Report &copy; 2026 &bull; pivot =
-    <a href="#dcf-model" title="Open the DCF Model helper">DCF</a> (pegv1b, pegvn / peer / forward P/E value are cross-checks)
+    <a href="#dcf-model" title="Open the DCF Model helper">DCF</a> Fair-Value Corridor Report © 2026 • corridor =
+    P_E1 × EPS (LTM / EPS0 / EPS1e), state from the price's place in it •
+    <a href="#dcf-model" title="Open the DCF Model helper">pegv1b</a> confirms or contradicts it (15%)
 </div>
 
 <!-- Stock detail modal -->
@@ -275,7 +288,7 @@
     <div class="modal-card">
         <div class="modal-header">
             <h3 id="modalTitle">Stock Detail</h3>
-            <button type="button" class="modal-close" onclick="closeModal()">&times;</button>
+            <button type="button" class="modal-close" onclick="closeModal()">×</button>
         </div>
         <div class="modal-body" id="modalBody"></div>
     </div>
@@ -296,9 +309,13 @@
   var SORT_ASC = true;
 
   /* ---------- helpers ---------- */
+  /* HTML-escape: entities are built at runtime (fromCharCode + concat) so the
+     source never contains a literal & sequence */
+  var ENT_MAP = { 38: 'amp', 60: 'lt', 62: 'gt', 34: 'quot' };
   function esc(s) {
-    return String(s == null ? '' : s).replace(/&/g, '&amp;').replace(/</g, '&lt;')
-      .replace(/>/g, '&gt;').replace(/"/g, '&quot;');
+    return String(s == null ? '' : s).replace(/[&<>"]/g, function (c) {
+      return String.fromCharCode(38) + ENT_MAP[c.charCodeAt(0)] + ';';
+    });
   }
   function num(v, digits) {
     return (v == null || isNaN(v)) ? '\u2013' : Number(v).toFixed(digits == null ? 2 : digits);
@@ -319,14 +336,12 @@
   }
   function stateClass(st) {
     switch (String(st || 'N/A')) {
-      case 'OVERSOLD':     return 's-green';
-      case 'DISCOUNT':     return 's-mint';
-      case 'FAIR':         return 's-yellow';
-      case 'PREMIUM':      return 's-orange';
-      case 'OVERBOUGHT':   return 's-orange';
-      case 'ABOVE_BULL':   return 's-red';
-      case 'BELOW_BEAR':   return 's-red';
-      default:             return 's-dim';   /* N/A */
+      case 'BUY_ZONE':   return 's-green';
+      case 'DISCOUNT':   return 's-mint';
+      case 'FAIR':       return 's-yellow';
+      case 'PREMIUM':    return 's-orange';
+      case 'EXTENDED':   return 's-red';
+      default:           return 's-dim';   /* N/A */
     }
   }
   function statePill(st) {
@@ -364,11 +379,11 @@
 
     var m = D.meta || {};
     document.getElementById('meta').innerHTML =
-      'Generated: <strong>' + esc(D.generated) + '</strong> &middot; ' +
+      'Generated: <strong>' + esc(D.generated) + '</strong> · ' +
       '<a href="#dcf-model" title="Open the DCF Model helper">DCF Model</a> parameter: ' +
-      'Rf <strong>' + esc(num(m.rf, 3)) + '%</strong> &middot; ' +
-      'Rb <strong>' + esc(num(m.rb, 1)) + '%</strong> &middot; gp <strong>' +
-      esc(num((m.gp || 0) * 100, 1)) + '%</strong> &middot; <strong>' + RECORDS.length +
+      'Rf <strong>' + esc(num(m.rf, 3)) + '%</strong> · ' +
+      'Rb <strong>' + esc(num(m.rb, 1)) + '%</strong> · gp <strong>' +
+      esc(num((m.gp || 0) * 100, 1)) + '%</strong> · <strong>' + RECORDS.length +
       '</strong> stock records';
 
     /* index selector: only the indexes actually present */
@@ -408,13 +423,11 @@
 
     list.sort(function (a, b) {
       var col = CURRENT_SORT_COL;
-      if (col === 'code')         return cmpStr(a.code, b.code);
-      if (col === 'index')        return cmpStr(a.index || '', b.index || '');
-      if (col === 'sector')       return cmpStr(a.sector || '', b.sector || '');
-      if (col === 'profile')      return cmpStr(a.profile || '', b.profile || '');
-      if (col === 'state')        return cmpStr(a.state || 'N/A', b.state || 'N/A');
-      if (col === 'price_action') return cmpStr(a.price_action || '', b.price_action || '');
-      return cmpNum(a[col], b[col]);   /* price, bear, base, bull, positions, devs, tv */
+      if (col === 'code')   return cmpStr(a.code, b.code);
+      if (col === 'index')  return cmpStr(a.index || '', b.index || '');
+      if (col === 'sector') return cmpStr(a.sector || '', b.sector || '');
+      if (col === 'state')  return cmpStr(a.state || 'N/A', b.state || 'N/A');
+      return cmpNum(a[col], b[col]);   /* price, P_E1/P_E2, fair_*, up_*, dcf, gap */
     });
     return list;
   }
@@ -445,32 +458,37 @@
         '<td class="code" data-code="' + esc(r.code) + '" title="open detail">' + esc(r.code) + '</td>' +
         '<td>' + esc(r.index || '\u2013') + '</td>' +
         '<td>' + esc(r.sector || '\u2013') + '</td>' +
-        '<td>' + esc(r.profile || '\u2013') + '</td>' +
         cellNum(r.price, 2) +
-        cellNum(r.bear, 2) +
-        cellNum(r.base, 2) +
-        cellNum(r.bull, 2) +
-        cellPct(r.range_position, 0, false) +
-        cellPct(r.distance_to_pivot, 1, true) +
-        '<td>' + statePill(r.state) + '</td>' +
-        '<td>' + esc(r.price_action || '\u2013') + '</td>' +
-        cellPct(r.pegvn_dev, 1, true) +
-        cellPct(r.peer_dev, 1, true) +
-        (function() {
-          if (r.hist_dev == null) return '<td class="num">\u2013</td>';
-          var tip = 'fair_fwd1 = ' + num(r.hist_fwd1, 2) + (r.hist_pe_median ? ' (' + num(r.hist_pe_median, 1) + 'x EPS1e)' : '');
-          var cls = (r.hist_dev < 0 ? ' neg' : (r.hist_dev > 0 ? ' pos' : ''));
-          return '<td class="num' + cls + '" title="' + esc(tip) + '">' + esc(pct(r.hist_dev, 1, true)) + '</td>';
+        cellNum(r.p_e1, 1) +
+        cellNum(r.p_e2, 1) +
+        cellNum(r.fair_fwd0, 2) +
+        cellNum(r.fair_fwd1, 2) +
+        cellPct(r.up_fwd0, 0, true) +
+        (function () {
+          if (r.up_fwd1 == null) return '<td class="num">\u2013</td>';
+          var tip = 'fair_fwd1 = ' + num(r.fair_fwd1, 2) +
+            (r.growth_premium != null ? '  |  growth premium ' + pct(r.growth_premium, 1, true) : '') +
+            (r.dcf_gap != null ? '  |  DCF gap ' + pct(r.dcf_gap, 1, false) +
+              (r.dcf_confirm ? ' CONFIRMS' : ' DIVERGES') : '');
+          return '<td class="num' + (r.up_fwd1 < 0 ? ' neg' : ' pos') +
+            '" title="' + esc(tip) + '">' + esc(pct(r.up_fwd1, 0, true)) + '</td>';
         })() +
-        cellPct(r.tv_share, 0, false) +
-        '<td class="interp" data-code="' + esc(r.code) + '" title="' + esc(full) +
-          '">' + esc(head) + (head !== full ? '\u2026' : '') + '</td>' +
+        cellNum(r.base, 2) +
+        (function () {
+          if (r.dcf_gap == null) return '<td class="num">\u2013</td>';
+          var tip = '|pegv1b - fair_fwd1| / pegv1b' +
+            (r.dcf_confirm ? ' -- <= 15% DCF confirms the corridor'
+                           : ' -- > 15% DCF and corridor disagree');
+          return '<td class="num' + (r.dcf_confirm ? ' pos' : ' neg') +
+            '" title="' + esc(tip) + '">' + esc((r.dcf_gap * 100).toFixed(0) + '%') + '</td>';
+        })() +
+        '<td>' + statePill(r.state) + '</td>' +
         '<td class="warn" title="' + esc(warn || 'none') + '">' +
           esc(warn || '\u2013') + '</td>' +
         '</tr>';
     });
     document.getElementById('mrBody').innerHTML = h ||
-      '<tr><td colspan="18" style="color:#94a3b8;">no records match the current filter</td></tr>';
+      '<tr><td colspan="14" style="color:#94a3b8;">no records match the current filter</td></tr>';
     document.getElementById('countNote').textContent =
       'showing ' + list.length + ' / ' + RECORDS.length + ' stocks';
 
@@ -492,6 +510,7 @@
     var p = r.params || {};
     var f = function (v, d) { return num(v, d == null ? 2 : d); };
     var pf = function (v) { return pct(v, 1, true); };
+    var has = function (v) { return v != null && !isNaN(v); };
 
     document.getElementById('modalTitle').innerHTML =
       esc(r.code) + (r.index ? ' <span class="pill s-dim">' + esc(r.index) + '</span>' : '') +
@@ -502,44 +521,69 @@
     h += '<div class="card-block"><h4>Interpretation</h4>' +
          '<div class="interp-full">' + esc(r.interpretation || 'n/a') + '</div></div>';
 
-    h += '<div class="card-block"><h4>Valuation Range (pivot = pegv1b)</h4>' +
-         row('Price' + (r.price_date ? ' (' + String(r.price_date).slice(0, 10) + ')' : ''), f(r.price)) +
-         row('Bear / Base / Bull', f(r.bear) + ' / ' + f(r.base) + ' / ' + f(r.bull)) +
-         row('Range position', pct(r.range_position, 0, false) + ' &nbsp;(' + esc(r.state || 'N/A') + ')') +
-         row('Distance to pivot', pf(r.distance_to_pivot)) +
-         row('Reference value', f(r.reference_value)) +
+    /* --- the corridor: the state driver --- */
+    var ratio = (has(r.p_e1) && has(r.p_e2)) ? r.p_e2 / r.p_e1 : null;
+    h += '<div class="card-block"><h4>Fair-Value Corridor (P_E1 × EPS)</h4>' +
+         row('Price' + (r.price_date ? ' (' + String(r.price_date).slice(0, 10) + ')' : ''),
+             f(r.price)) +
+         row('P_E1 median / P_E2 trailing',
+             (has(r.p_e1) ? f(r.p_e1, 1) : '\u2013') + ' / ' + (has(r.p_e2) ? f(r.p_e2, 1) : '\u2013') +
+             (ratio ? '  (' + ratio.toFixed(2) + '×' +
+               (has(r.pe_stretch) ? ', stretch ' + pct(r.pe_stretch, 0, true) : '') + ')' : '')) +
+         row('fair LTM = P_E1 × LTM EPS ' + f(r.ltm_eps),
+             f(r.fair_ltm) + (has(r.up_ltm) ? '  (' + pf(r.up_ltm) + ')' : '')) +
+         row('fair_fwd0 = P_E1 × EPS0',
+             f(r.fair_fwd0) + (has(r.up_fwd0) ? '  (' + pf(r.up_fwd0) + ')' : '')) +
+         row('fair_fwd1 = P_E1 × EPS1e (fwdv)',
+             f(r.fair_fwd1) + (has(r.up_fwd1) ? '  (' + pf(r.up_fwd1) + ')' : '')) +
+         row('Growth premium fwd1/fwd0',
+             has(r.growth_premium) ? pct(r.growth_premium, 1, true) : '\u2013') +
+         row('State', statePill(r.state)) +
          '</div>';
 
-    h += '<div class="card-block"><h4>Assumptions (' + esc(r.profile || '?') + ' profile)</h4>' +
-         row('EPS factor bear / bull', 'x' + f(p.bear_eps) + ' / x' + f(p.bull_eps)) +
-         row('Discount base', f((r.base_rate || 0) * 100, 3) + '%') +
-         row('Discount bear / bull', f((r.bear_rate || 0) * 100, 3) + '% / ' +
-             f((r.bull_rate || 0) * 100, 3) + '%') +
-         row('Perpetual growth (unchanged)', pct(r.gp, 1, false)) +
-         row('Sector', esc(r.sector || 'n/a')) +
+    /* --- DCF: independent cross-check + the demoted scenario --- */
+    var gapFlag = r.dcf_gap == null ? null : (r.dcf_confirm ? 'CONFIRMS' : 'DIVERGES');
+    h += '<div class="card-block"><h4>DCF pegv1b (cross-check, never averaged)</h4>' +
+         row('pegv1b fair value',
+             f(r.base) + (has(r.up_dcf) ? '  (' + pf(r.up_dcf) + ' vs price)' : '')) +
+         row('Gap to fair_fwd1 (≤15% = confirm)',
+             (r.dcf_gap == null ? '\u2013' : pct(r.dcf_gap, 1, false)) +
+             (gapFlag ? ' <span class="pill ' + (r.dcf_confirm ? 's-green' : 's-red') + '">' +
+               gapFlag + '</span>' : '')) +
+         row('Bear / Base / Bull scenario',
+             (r.bear == null || r.bull == null) ? '\u2013' :
+               f(r.bear) + ' / ' + f(r.base) + ' / ' + f(r.bull) +
+               (has(r.range_position) ? '  pos ' + pct(r.range_position, 0, false) : '')) +
+         row('Discount rate / perpetual growth',
+             (has(r.base_rate) ? f(r.base_rate * 100, 3) + '%' : '\u2013') + ' / ' +
+             (has(r.gp) ? pct(r.gp, 1, false) : '\u2013')) +
+         row('Terminal-value share',
+             (r.tv_share == null ? '\u2013' : pct(r.tv_share, 0, false)) +
+             ((r.warnings || []).indexOf('HIGH_TV_SHARE') >= 0 ?
+              ' <span class="pill s-orange">HIGH</span>' : '')) +
          '</div>';
 
+    /* --- secondary cross-checks --- */
     var pegvnFlag = (r.warnings || []).indexOf('PEGVN_DISAGREE') >= 0 ? 'DISAGREE' : 'ok';
     var peerFlag = (r.warnings || []).indexOf('PEER_DISAGREE') >= 0 ? 'DISAGREE' : 'ok';
-    h += '<div class="card-block"><h4>Cross-checks (never move the pivot)</h4>' +
-         row('PEGVn', (r.pegvn == null ? 'n/a' : f(r.pegvn) + ' &nbsp;' + pf(r.pegvn_dev) +
+    h += '<div class="card-block"><h4>Secondary cross-checks</h4>' +
+         row('PEGVn (blended DCF)', (r.pegvn == null ? 'n/a' : f(r.pegvn) + '  ' + pf(r.pegvn_dev) +
              ' <span class="pill ' + (pegvnFlag === 'ok' ? 's-green' : 's-red') + '">' + pegvnFlag + '</span>')) +
-         row('Peer valuation', (r.peer == null ? 'n/a' : f(r.peer) + ' &nbsp;' + pf(r.peer_dev) +
+         row('Peer valuation', (r.peer == null ? 'n/a' : f(r.peer) + '  ' + pf(r.peer_dev) +
              ' <span class="pill ' + (peerFlag === 'ok' ? 's-green' : 's-red') + '">' + peerFlag + '</span>')) +
-         row('Hist P/E (fair_fwd1)', (r.hist_fwd1 == null ? 'n/a' :
-             f(r.hist_fwd1) + (r.hist_pe_median ? ' (' + f(r.hist_pe_median, 1) + 'x)' : '') +
-             ' &nbsp;' + pf(r.hist_dev) + ' vs pivot')) +
-         row('Terminal-value share', (r.tv_share == null ? 'n/a' :
-             pct(r.tv_share, 0, false) +
-             ((r.warnings || []).indexOf('HIGH_TV_SHARE') >= 0 ?
-              ' <span class="pill s-orange">HIGH</span>' : ''))) +
+         row('Profile / sector', esc(r.profile || '?') + ' · ' + esc(r.sector || '?')) +
+         row('Assumptions (bear/bull scenario)',
+             'EPS ×' + f(p.bear_eps) + ' / ×' + f(p.bull_eps) +
+             '   discount ' + f((r.base_rate || 0) * 100, 3) + '% → ' +
+             f((r.bear_rate || 0) * 100, 3) + '% / ' + f((r.bull_rate || 0) * 100, 3) + '%') +
          row('Price action', esc(r.price_action || 'n/a')) +
+         row('Reference value', f(r.reference_value)) +
          '</div>';
 
     h += '<div class="card-block"><h4>EPS Outlook</h4>' +
          row('Missing estimates', esc((r.eps_missing || []).join(', ') || 'none')) +
          row('Year-over-year declines', esc((r.eps_declines || []).join(', ') || 'none')) +
-         row('Warnings', esc((r.warnings || []).join(', ') || 'none')) +
+         row('Flags', esc((r.warnings || []).join(', ') || 'none')) +
          '</div>';
 
     document.getElementById('modalBody').innerHTML = h;
@@ -598,7 +642,7 @@
     var hits = searchDelist(q);
     var title = 'Search \u2013 ' + q;
     if (!hits) {
-      openMessage(title, '<p class="meta">Search data not found &mdash; run: ' +
+      openMessage(title, '<p class="meta">Search data not found — run: ' +
         'python C:\\nb\\bin\\WSHOME\\tl_delistjson.py</p>');
       return;
     }
