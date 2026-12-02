@@ -1,0 +1,160 @@
+{
+ "date": "2026-12-02",
+ "generated": "2026-12-02 18:59:26",
+ "schema": 1,
+ "indexes": [
+  "DAX",
+  "MDAX",
+  "SDAX",
+  "PDAX",
+  "CDAX"
+ ],
+ "meta": {
+  "start_date": "2026-12-02",
+  "end_date": "2026-12-02",
+  "bank_filter": null,
+  "sentiment_filter": null,
+  "benchmark": false,
+  "count": 4
+ },
+ "records": [
+  {
+   "stock_code": "PUM",
+   "index": "MDAX",
+   "event_date": "2026-12-02",
+   "analyst_bank": "RBC",
+   "sentiment": "HOLD",
+   "headline": "ANALYSE-FLASH: RBC senkt Ziel fuer Puma SE auf 27 Euro - 'Sector Perform'",
+   "price_t0": 23.47,
+   "source": "bank",
+   "ret_d0": 0.0,
+   "ret_d1": null,
+   "ret_d3": null,
+   "ret_w1": null,
+   "ret_w2": null,
+   "ret_m1": null,
+   "ret_m3": null,
+   "ret_m6": null,
+   "ret_m12": null
+  },
+  {
+   "stock_code": "ILM1",
+   "index": "SDAX",
+   "event_date": "2026-12-02",
+   "analyst_bank": "Montega AG",
+   "sentiment": "BUY",
+   "headline": "Original-Research: Medios AG (von Montega AG): Kaufen",
+   "price_t0": 10.54,
+   "source": null,
+   "ret_d0": 0.0,
+   "ret_d1": null,
+   "ret_d3": null,
+   "ret_w1": null,
+   "ret_w2": null,
+   "ret_m1": null,
+   "ret_m3": null,
+   "ret_m6": null,
+   "ret_m12": null
+  },
+  {
+   "stock_code": "AT1",
+   "index": "MDAX",
+   "event_date": "2026-12-02",
+   "analyst_bank": "Goldman Sachs",
+   "sentiment": "HOLD",
+   "headline": "ANALYSE-FLASH: Goldman hebt Aroundtown auf 'Neutral' - Ziel hoch auf 1,70 Euro",
+   "price_t0": 1.85,
+   "source": "bank",
+   "ret_d0": 0.0,
+   "ret_d1": null,
+   "ret_d3": null,
+   "ret_w1": null,
+   "ret_w2": null,
+   "ret_m1": null,
+   "ret_m3": null,
+   "ret_m6": null,
+   "ret_m12": null
+  },
+  {
+   "stock_code": "AIXA",
+   "index": "MDAX",
+   "event_date": "2026-12-02",
+   "analyst_bank": "Jefferies",
+   "sentiment": "BUY",
+   "headline": "ANALYSE-FLASH: Jefferies belaesst Aixtron auf 'Buy' - Ziel 44 Euro",
+   "price_t0": 28.68,
+   "source": "bank",
+   "ret_d0": 0.0,
+   "ret_d1": null,
+   "ret_d3": null,
+   "ret_w1": null,
+   "ret_w2": null,
+   "ret_m1": null,
+   "ret_m3": null,
+   "ret_m6": null,
+   "ret_m12": null
+  }
+ ],
+ "aggregates": {
+  "Goldman Sachs": {
+   "HOLD": {
+    "n": 1,
+    "windows": {
+     "D+0": {
+      "n": 1,
+      "mean": 0.0,
+      "median": 0.0,
+      "hit_rate": 0.0,
+      "min": 0.0,
+      "max": 0.0
+     }
+    }
+   }
+  },
+  "Jefferies": {
+   "BUY": {
+    "n": 1,
+    "windows": {
+     "D+0": {
+      "n": 1,
+      "mean": 0.0,
+      "median": 0.0,
+      "hit_rate": 0.0,
+      "min": 0.0,
+      "max": 0.0
+     }
+    }
+   }
+  },
+  "Montega AG": {
+   "BUY": {
+    "n": 1,
+    "windows": {
+     "D+0": {
+      "n": 1,
+      "mean": 0.0,
+      "median": 0.0,
+      "hit_rate": 0.0,
+      "min": 0.0,
+      "max": 0.0
+     }
+    }
+   }
+  },
+  "RBC": {
+   "HOLD": {
+    "n": 1,
+    "windows": {
+     "D+0": {
+      "n": 1,
+      "mean": 0.0,
+      "median": 0.0,
+      "hit_rate": 0.0,
+      "min": 0.0,
+      "max": 0.0
+     }
+    }
+   }
+  }
+ }
+}
