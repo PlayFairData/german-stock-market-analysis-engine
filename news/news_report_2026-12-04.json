@@ -1,0 +1,352 @@
+{
+ "date": "2026-12-04",
+ "generated": "2026-12-04 20:13:33",
+ "schema": 1,
+ "indexes": [
+  "DAX",
+  "MDAX",
+  "PDAX",
+  "SDAX"
+ ],
+ "counts": {
+  "BUY": 0,
+  "SELL": 0,
+  "HOLD": 0,
+  "INFO": 34
+ },
+ "by_index": {
+  "DAX": {
+   "BUY": 0,
+   "SELL": 0,
+   "HOLD": 0,
+   "INFO": 10
+  },
+  "MDAX": {
+   "BUY": 0,
+   "SELL": 0,
+   "HOLD": 0,
+   "INFO": 14
+  },
+  "PDAX": {
+   "BUY": 0,
+   "SELL": 0,
+   "HOLD": 0,
+   "INFO": 1
+  },
+  "SDAX": {
+   "BUY": 0,
+   "SELL": 0,
+   "HOLD": 0,
+   "INFO": 9
+  }
+ },
+ "total": 34,
+ "items": [
+  {
+   "index": "DAX",
+   "code": "DBK",
+   "date": "2026-12-04",
+   "sentiment": "INFO",
+   "news": "Rally bei Singulus - Deutsche Bank ueberrascht mit Kursziel",
+   "link": "https://www.onvista.de/news/2026/12-04-aktie-im-fokus-2-rally-bei-singulus-deutsche-bank-ueberrascht-mit-kursziel-0-10-26586940",
+   "source": "dpa-AFX"
+  },
+  {
+   "index": "DAX",
+   "code": "BMW",
+   "date": "2026-12-04",
+   "sentiment": "INFO",
+   "news": "VW-Tarifstreit: IG Metall schlaegt Fortsetzung im Januar vor",
+   "link": "https://www.onvista.de/news/2026/12-04-vw-tarifstreit-ig-metall-schlaegt-fortsetzung-im-januar-vor-0-10-26586995",
+   "source": "dpa-AFX"
+  },
+  {
+   "index": "DAX",
+   "code": "CON",
+   "date": "2026-12-04",
+   "sentiment": "INFO",
+   "news": "EQS-PVR: Continental AG: Veroeffentlichung gemaess § 40 Abs. 1 WpHG mit dem Ziel der europaweiten Verbr",
+   "link": "https://www.onvista.de/news/2026/12-04-eqs-pvr-continental-ag-veroeffentlichung-gemaess-40-abs-1-wphg-mit-dem-ziel-der",
+   "source": "EQS Group"
+  },
+  {
+   "index": "DAX",
+   "code": "FME",
+   "date": "2026-12-04",
+   "sentiment": "INFO",
+   "news": "EQS-AFR: Fresenius Medical Care AG: Vorabbekanntmachung ueber die Vero",
+   "link": "https://www.onvista.de/news/2026/12-04-eqs-afr-fresenius-medical-care-ag-vorabbekanntmachung-ueber-die-veroeffentlichung-von-quartalsberichten-und-quar",
+   "source": "EQS Group"
+  },
+  {
+   "index": "DAX",
+   "code": "DB1",
+   "date": "2026-12-04",
+   "sentiment": "INFO",
+   "news": "Lufthansa scheitert am Dax-Aufstieg - Befesa fuer Suss Microtec im MDax",
+   "link": "https://www.onvista.de/news/2026/12-04-lufthansa-scheitert-am-dax-aufstieg-befesa-fuer-suss-im-mdax-0-20-26586697",
+   "source": "Reuters"
+  },
+  {
+   "index": "DAX",
+   "code": "VOW3",
+   "date": "2026-12-04",
+   "sentiment": "INFO",
+   "news": "IG Metall: Einigung mit VW vor Weihnachten nicht realistisch",
+   "link": "https://www.onvista.de/news/2026/12-04-ig-metall-einigung-mit-vw-vor-weihnachten-nicht-realistisch-0-20-26587023",
+   "source": "Reuters"
+  },
+  {
+   "index": "DAX",
+   "code": "HNR1",
+   "date": "2026-12-04",
+   "sentiment": "INFO",
+   "news": "WDH/Swiss Re verlieren deutlich - Gewinnziele enttaeuschen",
+   "link": "https://www.onvista.de/news/2026/12-04-wdh-aktie-im-fokus-swiss-re-verlieren-deutlich-gewinnziele-enttaeuschen-0-10-26586811",
+   "source": "dpa-AFX"
+  },
+  {
+   "index": "DAX",
+   "code": "MUV2",
+   "date": "2026-12-04",
+   "sentiment": "INFO",
+   "news": "Dax trotz Tech-Schwaeche auf Erholungskurs - Fokus auf der Fed",
+   "link": "https://www.onvista.de/news/2026/12-04-wochenausblick-dax-trotz-tech-schwaeche-auf-erholungskurs-fokus-auf-der-fed-0-10-26587010",
+   "source": "dpa-AFX"
+  },
+  {
+   "index": "DAX",
+   "code": "CBK",
+   "date": "2026-12-04",
+   "sentiment": "INFO",
+   "news": "ROUNDUP: Commerzbank-Chefin: 'Lasst euch nicht entmutigen!'",
+   "link": "https://www.onvista.de/news/2026/12-04-roundup-commerzbank-chefin-lasst-euch-nicht-entmutigen-0-10-26586990",
+   "source": "dpa-AFX"
+  },
+  {
+   "index": "DAX",
+   "code": "AIR",
+   "date": "2026-12-04",
+   "sentiment": "INFO",
+   "news": "ROUNDUP/Aktien Europa Schluss: EuroStoxx unterbricht Erholung nach sechs Tagen",
+   "link": "https://www.onvista.de/news/2026/12-04-roundup-aktien-europa-schluss-eurostoxx-unterbricht-erholung-nach-sechs-tagen-0-10-26587077",
+   "source": "dpa-AFX"
+  },
+  {
+   "index": "MDAX",
+   "code": "DEZ",
+   "date": "2026-12-04",
+   "sentiment": "INFO",
+   "news": "EQS-PVR: Deutz AG: Veroeffentlichung gemaess § 40 Abs. 1 WpHG mit dem Ziel der europaweiten Verbreitung",
+   "link": "https://www.onvista.de/news/2026/12-04-eqs-pvr-deutz-ag-veroeffentlichung-gemaess-40-abs-1-wphg-mit-dem-ziel-der-europ",
+   "source": "EQS Group"
+  },
+  {
+   "index": "MDAX",
+   "code": "LHA",
+   "date": "2026-12-04",
+   "sentiment": "INFO",
+   "news": "Lufthansa scheitert am Dax-Aufstieg - Befesa fuer Suss Microtec im MDax",
+   "link": "https://www.onvista.de/news/2026/12-04-lufthansa-scheitert-am-dax-aufstieg-befesa-fuer-suss-im-mdax-0-20-26586697",
+   "source": "Reuters"
+  },
+  {
+   "index": "MDAX",
+   "code": "SMHN",
+   "date": "2026-12-04",
+   "sentiment": "INFO",
+   "news": "Aktien Frankfurt: Dax legt vor US-Arbeitsmarktdaten wieder etwas zu",
+   "link": "https://www.onvista.de/news/2026/12-04-aktien-frankfurt-dax-legt-vor-us-arbeitsmarktdaten-wieder-etwas-zu-0-10-26586890",
+   "source": "dpa-AFX"
+  },
+  {
+   "index": "MDAX",
+   "code": "DHER",
+   "date": "2026-12-04",
+   "sentiment": "INFO",
+   "news": "EQS-News: Delivery Hero stockt Term Loan B erfolgreich auf",
+   "link": "https://www.onvista.de/news/2026/12-04-eqs-news-delivery-hero-stockt-term-loan-b-erfolgreich-auf-0-37-26586929",
+   "source": "EQS Group"
+  },
+  {
+   "index": "MDAX",
+   "code": "AG1",
+   "date": "2026-12-04",
+   "sentiment": "INFO",
+   "news": "WDH/ROUNDUP/Aktien Frankfurt Schluss: Dax trotzt KI-Sorgen - Weniger Zinsangst",
+   "link": "https://www.onvista.de/news/2026/12-04-wdh-roundup-aktien-frankfurt-schluss-dax-trotzt-ki-sorgen-weniger-zinsangst-0-10-26587079",
+   "source": "dpa-AFX"
+  },
+  {
+   "index": "MDAX",
+   "code": "FPE3",
+   "date": "2026-12-04",
+   "sentiment": "INFO",
+   "news": "Raumfahrtkonzern OHB weist Vorwuerfe von Grizzly zurueck",
+   "link": "https://www.onvista.de/news/2026/12-04-raumfahrtkonzern-ohb-weist-vorwuerfe-von-grizzly-zurueck-0-10-26587102",
+   "source": "dpa-AFX"
+  },
+  {
+   "index": "MDAX",
+   "code": "EVK",
+   "date": "2026-12-04",
+   "sentiment": "INFO",
+   "news": "Evonik verkauft Vivawest-Anteile fuer 460 Millionen Euro",
+   "link": "https://www.onvista.de/news/2026/12-04-roundup-evonik-stoesst-anteile-am-wohnkonzern-vivawest-ab-millionenzufluss-0-10-26586771",
+   "source": "dpa-AFX"
+  },
+  {
+   "index": "MDAX",
+   "code": "FTK",
+   "date": "2026-12-04",
+   "sentiment": "INFO",
+   "news": "EQS-PVR: flatexDEGIRO SE: Veroeffentlichung gemaess § 40 Abs. 1 WpHG mit dem Ziel der europaweiten Ver",
+   "link": "https://www.onvista.de/news/2026/12-04-eqs-pvr-flatexdegiro-se-veroeffentlichung-gemaess-40-abs-1-wphg-mit-dem-ziel-der",
+   "source": "EQS Group"
+  },
+  {
+   "index": "MDAX",
+   "code": "HAG",
+   "date": "2026-12-04",
+   "sentiment": "INFO",
+   "news": "EQS-PVR: HENSOLDT AG: Veroeffentlichung gemaess § 40 Abs. 1 WpHG mit dem Ziel der europaweiten Verbreitung",
+   "link": "https://www.onvista.de/news/2026/12-04-eqs-pvr-hensoldt-ag-veroeffentlichung-gemaess-40-abs-1-wphg-mit-dem-ziel-der",
+   "source": "EQS Group"
+  },
+  {
+   "index": "MDAX",
+   "code": "KGX",
+   "date": "2026-12-04",
+   "sentiment": "INFO",
+   "news": "EQS-DD: KION GROUP AG: Hans Michael Larsson, Kauf",
+   "link": "https://www.onvista.de/news/2026/12-04-eqs-dd-kion-group-ag-hans-michael-larsson-kauf-0-37-26586923",
+   "source": "EQS Group"
+  },
+  {
+   "index": "MDAX",
+   "code": "P911",
+   "date": "2026-12-04",
+   "sentiment": "INFO",
+   "news": "dpa-AFX-Ueberblick: UNTERNEHMEN vom 04.12.2026 - 15.15 Uhr",
+   "link": "https://www.onvista.de/news/2026/12-04-dpa-afx-ueberblick-unternehmen-vom-04-12-2026-15-15-uhr-0-10-26586991",
+   "source": "dpa-AFX"
+  },
+  {
+   "index": "MDAX",
+   "code": "PAH3",
+   "date": "2026-12-04",
+   "sentiment": "INFO",
+   "news": "Porsche-Chef Leiters baut Vorstand weiter um - Vertriebschef geht",
+   "link": "https://www.onvista.de/news/2026/12-04-porsche-chef-leiters-baut-vorstand-weiter-um-vertriebschef-geht-0-20-26586938",
+   "source": "Reuters"
+  },
+  {
+   "index": "MDAX",
+   "code": "R3NK",
+   "date": "2026-12-04",
+   "sentiment": "INFO",
+   "news": "Rheinmetall setzt Erholung fort – Aktie an der Dax-Spitze",
+   "link": "https://www.onvista.de/news/2026/12-04-aktien-im-fokus-rheinmetall-nimmt-erholung-wieder-auf-hensoldt-und-renk-stark-0-10-26586833",
+   "source": "dpa-AFX"
+  },
+  {
+   "index": "MDAX",
+   "code": "TUI1",
+   "date": "2026-12-04",
+   "sentiment": "INFO",
+   "news": "Kein verschaerftes Klimaschutz-Regelwerk fuer die Schifffahrt",
+   "link": "https://www.onvista.de/news/2026/12-04-kein-verschaerftes-klimaschutz-regelwerk-fuer-die-schifffahrt-0-10-26587100",
+   "source": "dpa-AFX"
+  },
+  {
+   "index": "SDAX",
+   "code": "SLYG",
+   "date": "2026-12-04",
+   "sentiment": "INFO",
+   "news": "EQS-News: Shelly Group waechst am Black Friday, senkt wegen verspaeteter Pr",
+   "link": "https://www.onvista.de/news/2026/12-04-eqs-news-shelly-group-waechst-am-black-friday-senkt-wegen-verspaeteter-produktstarts-und-lieferverzoegerung",
+   "source": "EQS Group"
+  },
+  {
+   "index": "SDAX",
+   "code": "EKT",
+   "date": "2026-12-04",
+   "sentiment": "INFO",
+   "news": "Aktien Frankfurt Ausblick: Dax wenig veraendert vor US-Arbeitsmarktdaten",
+   "link": "https://www.onvista.de/news/2026/12-04-aktien-frankfurt-ausblick-dax-wenig-veraendert-vor-us-arbeitsmarktdaten-0-10-26586706",
+   "source": "dpa-AFX"
+  },
+  {
+   "index": "SDAX",
+   "code": "COK",
+   "date": "2026-12-04",
+   "sentiment": "INFO",
+   "news": "EQS-PVR: CANCOM SE: Veroeffentlichung gemaess § 40 Abs. 1 WpHG mit dem Ziel der europaweiten Verbreitung",
+   "link": "https://www.onvista.de/news/2026/12-04-eqs-pvr-cancom-se-veroeffentlichung-gemaess-40-abs-1-wphg-mit-dem-ziel-der-eur",
+   "source": "EQS Group"
+  },
+  {
+   "index": "SDAX",
+   "code": "1U1",
+   "date": "2026-12-04",
+   "sentiment": "INFO",
+   "news": "EQS-Adhoc: NAKIKI SE beschliesst Begebung von zwei Wandelanleiheserien ueber bis zu 1,1 Mio. EUR",
+   "link": "https://www.onvista.de/news/2026/12-04-eqs-adhoc-nakiki-se-beschliesst-begebung-von-zwei-wandelanleiheserien-ueber-bis-zu-1-1",
+   "source": "EQS Group"
+  },
+  {
+   "index": "SDAX",
+   "code": "DRW3",
+   "date": "2026-12-04",
+   "sentiment": "INFO",
+   "news": "EQS-PVR: Draegerwerk AG & Co. KGaA: Korrektur einer Veroeffentli",
+   "link": "https://www.onvista.de/news/2026/12-04-eqs-pvr-draegerwerk-ag-co-kgaa-korrektur-einer-veroeffentlichung-vom-01-12-2026-gemaess-40-abs-1-wphg-mit-dem-ziel-der",
+   "source": "EQS Group"
+  },
+  {
+   "index": "SDAX",
+   "code": "OHB",
+   "date": "2026-12-04",
+   "sentiment": "INFO",
+   "news": "Raumfahrtkonzern OHB weist Vorwuerfe von Grizzly zurueck",
+   "link": "https://www.onvista.de/news/2026/12-04-raumfahrtkonzern-ohb-weist-vorwuerfe-von-grizzly-zurueck-0-10-26587102",
+   "source": "dpa-AFX"
+  },
+  {
+   "index": "SDAX",
+   "code": "LPK",
+   "date": "2026-12-04",
+   "sentiment": "INFO",
+   "news": "WDH/ROUNDUP/Aktien Frankfurt Eroeffnung: Wenig Bewegung vor US-Arbeitsmarktdaten",
+   "link": "https://www.onvista.de/news/2026/12-04-wdh-roundup-aktien-frankfurt-eroeffnung-wenig-bewegung-vor-us-arbeitsmarktdaten-0-10-26586844",
+   "source": "dpa-AFX"
+  },
+  {
+   "index": "SDAX",
+   "code": "PNE3",
+   "date": "2026-12-04",
+   "sentiment": "INFO",
+   "news": "EQS-News: PNE verkauft Windparkprojekt „Chery“ in Frankreich an JP Energie Environnement",
+   "link": "https://www.onvista.de/news/2026/12-04-eqs-news-pne-verkauft-windparkprojekt-chery-in-frankreich-an-jp-energie-environnement-0-37-265",
+   "source": "EQS Group"
+  },
+  {
+   "index": "SDAX",
+   "code": "TMV",
+   "date": "2026-12-04",
+   "sentiment": "INFO",
+   "news": "EQS-PVR: TeamViewer SE: Veroeffentlichung gemaess § 40 Abs. 1 WpHG mit dem Ziel der europaweiten Verbrei",
+   "link": "https://www.onvista.de/news/2026/12-04-eqs-pvr-teamviewer-se-veroeffentlichung-gemaess-40-abs-1-wphg-mit-dem-ziel-der",
+   "source": "EQS Group"
+  },
+  {
+   "index": "PDAX",
+   "code": "PSM",
+   "date": "2026-12-04",
+   "sentiment": "INFO",
+   "news": "ProSiebenSat.1 verkauft Werbetechnik-Tochter Virtual Minds",
+   "link": "https://www.onvista.de/news/2026/12-04-prosiebensat-1-verkauft-werbe-tochter-virtual-minds-an-finanzinvestor-0-20-26586830",
+   "source": "Reuters"
+  }
+ ]
+}
