@@ -1,0 +1,451 @@
+{
+ "date": "2026-12-07",
+ "generated": "2026-12-07 19:26:56",
+ "schema": 1,
+ "indexes": [
+  "DAX",
+  "MDAX",
+  "PDAX",
+  "SDAX"
+ ],
+ "counts": {
+  "BUY": 1,
+  "SELL": 0,
+  "HOLD": 0,
+  "INFO": 44
+ },
+ "by_index": {
+  "DAX": {
+   "BUY": 0,
+   "SELL": 0,
+   "HOLD": 0,
+   "INFO": 20
+  },
+  "MDAX": {
+   "BUY": 0,
+   "SELL": 0,
+   "HOLD": 0,
+   "INFO": 10
+  },
+  "PDAX": {
+   "BUY": 1,
+   "SELL": 0,
+   "HOLD": 0,
+   "INFO": 3
+  },
+  "SDAX": {
+   "BUY": 0,
+   "SELL": 0,
+   "HOLD": 0,
+   "INFO": 11
+  }
+ },
+ "total": 45,
+ "items": [
+  {
+   "index": "DAX",
+   "code": "DBK",
+   "date": "2026-12-07",
+   "sentiment": "INFO",
+   "news": "ANALYSE-FLASH: Deutsche Bank Research hebt Ziel fuer Daimler Truck - 'Buy'",
+   "link": "https://www.onvista.de/news/2026/12-07-analyse-flash-deutsche-bank-research-hebt-ziel-fuer-daimler-truck-buy-0-10-26587984",
+   "source": "dpa-AFX"
+  },
+  {
+   "index": "DAX",
+   "code": "BMW",
+   "date": "2026-12-07",
+   "sentiment": "INFO",
+   "news": "Mercedes-Benz legt nach Einigung mit Arbeitnehmern zu",
+   "link": "https://www.onvista.de/news/2026/12-07-aktie-im-fokus-mercedes-benz-zieht-an-nach-einigung-mit-arbeitnehmern-0-10-26587879",
+   "source": "dpa-AFX"
+  },
+  {
+   "index": "DAX",
+   "code": "BEI",
+   "date": "2026-12-07",
+   "sentiment": "INFO",
+   "news": "EQS-NVR: Beiersdorf AG: Veroeffentlichung der Gesamtzahl der Stimmrechte nach § 41",
+   "link": "https://www.onvista.de/news/2026/12-07-eqs-nvr-beiersdorf-ag-veroeffentlichung-der-gesamtzahl-der-stimmrechte-nach-41-wphg-mit-dem-ziel-der",
+   "source": "EQS Group"
+  },
+  {
+   "index": "DAX",
+   "code": "DHL",
+   "date": "2026-12-07",
+   "sentiment": "INFO",
+   "news": "EQS-CMS: DHL AG: Veroeffentlichung einer Kapitalmarktinformation",
+   "link": "https://www.onvista.de/news/2026/12-07-eqs-cms-dhl-ag-veroeffentlichung-einer-kapitalmarktinformation-0-37-26588065",
+   "source": "EQS Group"
+  },
+  {
+   "index": "DAX",
+   "code": "DTE",
+   "date": "2026-12-07",
+   "sentiment": "INFO",
+   "news": "EQS-CMS: Deutsche Telekom AG: Veroeffentlichung einer Kapitalmarktinformation",
+   "link": "https://www.onvista.de/news/2026/12-07-eqs-cms-deutsche-telekom-ag-veroeffentlichung-einer-kapitalmarktinformation-0-37-26588214",
+   "source": "EQS Group"
+  },
+  {
+   "index": "DAX",
+   "code": "FME",
+   "date": "2026-12-07",
+   "sentiment": "INFO",
+   "news": "EQS-CMS: Fresenius Medical Care AG : Veroeffentlichung einer Kapitalmarktinformation",
+   "link": "https://www.onvista.de/news/2026/12-07-eqs-cms-fresenius-medical-care-ag-veroeffentlichung-einer-kapitalmarktinformation-0-37-26588104",
+   "source": "EQS Group"
+  },
+  {
+   "index": "DAX",
+   "code": "G1A",
+   "date": "2026-12-07",
+   "sentiment": "INFO",
+   "news": "EQS-CMS: GEA Group Aktiengesellschaft: Veroeffentlichung einer Kapitalmarktinformation",
+   "link": "https://www.onvista.de/news/2026/12-07-eqs-cms-gea-group-aktiengesellschaft-veroeffentlichung-einer-kapitalmarktinformation-0-37-265881",
+   "source": "EQS Group"
+  },
+  {
+   "index": "DAX",
+   "code": "MBG",
+   "date": "2026-12-07",
+   "sentiment": "INFO",
+   "news": "dpa-AFX-Ueberblick: UNTERNEHMEN vom 07.12.2026 - 15.15 Uhr",
+   "link": "https://www.onvista.de/news/2026/12-07-dpa-afx-ueberblick-unternehmen-vom-07-12-2026-15-15-uhr-0-10-26588177",
+   "source": "dpa-AFX"
+  },
+  {
+   "index": "DAX",
+   "code": "SIE",
+   "date": "2026-12-07",
+   "sentiment": "INFO",
+   "news": "EQS-CMS: Siemens Healthineers AG: Veroeffentlichung einer Kapitalmarktinformation",
+   "link": "https://www.onvista.de/news/2026/12-07-eqs-cms-siemens-healthineers-ag-veroeffentlichung-einer-kapitalmarktinformation-0-37-26588267",
+   "source": "EQS Group"
+  },
+  {
+   "index": "DAX",
+   "code": "VOW3",
+   "date": "2026-12-07",
+   "sentiment": "INFO",
+   "news": "ROUNDUP 3/Audi: US-Werk und Plan fuer Neckarsulm - Aber 12.500 Jobs in Gefahr",
+   "link": "https://www.onvista.de/news/2026/12-07-roundup-3-audi-us-werk-und-plan-fuer-neckarsulm-aber-12-500-jobs-in-gefahr-0-10-26588273",
+   "source": "dpa-AFX"
+  },
+  {
+   "index": "DAX",
+   "code": "MUV2",
+   "date": "2026-12-07",
+   "sentiment": "INFO",
+   "news": "WOCHENAUSBLICK: Dax trotz Tech-Schwaeche auf Erholungskurs - Fokus auf der Fed",
+   "link": "https://www.onvista.de/news/2026/12-07-wochenausblick-dax-trotz-tech-schwaeche-auf-erholungskurs-fokus-auf-der-fed-0-10-26587752",
+   "source": "dpa-AFX"
+  },
+  {
+   "index": "DAX",
+   "code": "G24",
+   "date": "2026-12-07",
+   "sentiment": "INFO",
+   "news": "EQS-CMS: Scout24 SE: Veroeffentlichung einer Kapitalmarktinformation",
+   "link": "https://www.onvista.de/news/2026/12-07-eqs-cms-scout24-se-veroeffentlichung-einer-kapitalmarktinformation-0-37-26588064",
+   "source": "EQS Group"
+  },
+  {
+   "index": "DAX",
+   "code": "BAS",
+   "date": "2026-12-07",
+   "sentiment": "INFO",
+   "news": "EQS-CMS: BASF SE: Veroeffentlichung einer Kapitalmarktinformation",
+   "link": "https://www.onvista.de/news/2026/12-07-eqs-cms-basf-se-veroeffentlichung-einer-kapitalmarktinformation-0-37-26588107",
+   "source": "EQS Group"
+  },
+  {
+   "index": "DAX",
+   "code": "CBK",
+   "date": "2026-12-07",
+   "sentiment": "INFO",
+   "news": "Unicredit steigert Commerzbank-Anteil auf fast 50 Prozent",
+   "link": "https://www.onvista.de/news/2026/12-07-unicredit-steigert-commerzbank-anteil-auf-fast-50-prozent-0-10-26588188",
+   "source": "dpa-AFX"
+  },
+  {
+   "index": "DAX",
+   "code": "DTG",
+   "date": "2026-12-07",
+   "sentiment": "INFO",
+   "news": "EQS-CMS: Mercedes-Benz Group AG: Veroeffentlichung einer Kapitalmarktinformation",
+   "link": "https://www.onvista.de/news/2026/12-07-eqs-cms-mercedes-benz-group-ag-veroeffentlichung-einer-kapitalmarktinformation-0-37-26588008",
+   "source": "EQS Group"
+  },
+  {
+   "index": "DAX",
+   "code": "EOAN",
+   "date": "2026-12-07",
+   "sentiment": "INFO",
+   "news": "Giegold warnt vor Jobverlusten durch EEG-Haengepartie",
+   "link": "https://www.onvista.de/news/2026/12-07-giegold-warnt-vor-jobverlusten-durch-eeg-haengepartie-0-10-26587780",
+   "source": "dpa-AFX"
+  },
+  {
+   "index": "DAX",
+   "code": "ENR",
+   "date": "2026-12-07",
+   "sentiment": "INFO",
+   "news": "Europaeische Chipwerte unter Druck – Infineon im Minus",
+   "link": "https://www.onvista.de/news/2026/12-07-aktien-im-fokus-halbleiter-und-ki-werte-belastet-von-nvidia-und-bericht-0-10-26588028",
+   "source": "dpa-AFX"
+  },
+  {
+   "index": "DAX",
+   "code": "SHL",
+   "date": "2026-12-07",
+   "sentiment": "INFO",
+   "news": "EQS-CMS: Siemens Healthineers AG: Veroeffentlichung einer Kapitalmarktinformation",
+   "link": "https://www.onvista.de/news/2026/12-07-eqs-cms-siemens-healthineers-ag-veroeffentlichung-einer-kapitalmarktinformation-0-37-26588267",
+   "source": "EQS Group"
+  },
+  {
+   "index": "DAX",
+   "code": "ZAL",
+   "date": "2026-12-07",
+   "sentiment": "INFO",
+   "news": "EQS-DD: Zalando SE: Aktieselskabet af 1.2.2017, Kauf",
+   "link": "https://www.onvista.de/news/2026/12-07-eqs-dd-zalando-se-aktieselskabet-af-1-2-2017-kauf-0-37-26587992",
+   "source": "EQS Group"
+  },
+  {
+   "index": "DAX",
+   "code": "AIR",
+   "date": "2026-12-07",
+   "sentiment": "INFO",
+   "news": "ROUNDUP: Geschaeft mit dem Krieg boomt - Rekordumsaetze fuer Hersteller",
+   "link": "https://www.onvista.de/news/2026/12-07-roundup-geschaeft-mit-dem-krieg-boomt-rekordumsaetze-fuer-hersteller-0-10-26587789",
+   "source": "dpa-AFX"
+  },
+  {
+   "index": "MDAX",
+   "code": "BC8",
+   "date": "2026-12-07",
+   "sentiment": "INFO",
+   "news": "Aktien Frankfurt: Dax macht Anfangsverluste wett - Doch KI-Sorgen halten an",
+   "link": "https://www.onvista.de/news/2026/12-07-aktien-frankfurt-dax-macht-anfangsverluste-wett-doch-ki-sorgen-halten-an-0-10-26588039",
+   "source": "dpa-AFX"
+  },
+  {
+   "index": "MDAX",
+   "code": "EVD",
+   "date": "2026-12-07",
+   "sentiment": "INFO",
+   "news": "CTS EVENTIM: Severine Philardeau uebernimmt Leitung aller Ticketing-Aktivitaeten von CTS EVENTIM in UK",
+   "link": "https://www.onvista.de/news/2026/12-07-cts-eventim-severine-philardeau-uebernimmt-leitung-aller-ticketing-aktivitaeten-",
+   "source": "EQS Group"
+  },
+  {
+   "index": "MDAX",
+   "code": "NDX1",
+   "date": "2026-12-07",
+   "sentiment": "INFO",
+   "news": "EQS-News: 68 MW fuer Repowering in Niedersachsen: Nordex Group erhaelt Auftrag ueber zehn N175/6.X-Tur",
+   "link": "https://www.onvista.de/news/2026/12-07-eqs-news-68-mw-fuer-repowering-in-niedersachsen-nordex-group-erhaelt-auftrag-ueb",
+   "source": "EQS Group"
+  },
+  {
+   "index": "MDAX",
+   "code": "AIXA",
+   "date": "2026-12-07",
+   "sentiment": "INFO",
+   "news": "ROUNDUP/Aktien Frankfurt Schluss: Dax kann starken Lauf nicht fortsetzen",
+   "link": "https://www.onvista.de/news/2026/12-07-roundup-aktien-frankfurt-schluss-dax-kann-starken-lauf-nicht-fortsetzen-0-10-26588261",
+   "source": "dpa-AFX"
+  },
+  {
+   "index": "MDAX",
+   "code": "DHER",
+   "date": "2026-12-07",
+   "sentiment": "INFO",
+   "news": "EQS-PVR: Delivery Hero SE: Veroeffentlichung gemaess § 40 Abs. 1 WpHG mit dem Ziel der europaweiten V",
+   "link": "https://www.onvista.de/news/2026/12-07-eqs-pvr-delivery-hero-se-veroeffentlichung-gemaess-40-abs-1-wphg-mit-dem-ziel-der",
+   "source": "EQS Group"
+  },
+  {
+   "index": "MDAX",
+   "code": "FPE3",
+   "date": "2026-12-07",
+   "sentiment": "INFO",
+   "news": "ROUNDUP/Aktien Europa Schluss: Weiter schwache Nasdaq drueckt auf die Stimmung",
+   "link": "https://www.onvista.de/news/2026/12-07-roundup-aktien-europa-schluss-weiter-schwache-nasdaq-drueckt-auf-die-stimmung-0-10-26588279",
+   "source": "dpa-AFX"
+  },
+  {
+   "index": "MDAX",
+   "code": "AMV0",
+   "date": "2026-12-07",
+   "sentiment": "INFO",
+   "news": "Deutsche Autozulieferer leiden unter hohen Standortkosten",
+   "link": "https://www.onvista.de/news/2026/12-07-standortnachteile-setzen-autozulieferer-weiter-unter-druck-0-10-26587765",
+   "source": "dpa-AFX"
+  },
+  {
+   "index": "MDAX",
+   "code": "FTK",
+   "date": "2026-12-07",
+   "sentiment": "INFO",
+   "news": "EQS-PVR: flatexDEGIRO SE: Veroeffentlichung gemaess § 40 Abs. 1 WpHG mit dem Ziel der europaweiten Ver",
+   "link": "https://www.onvista.de/news/2026/12-07-eqs-pvr-flatexdegiro-se-veroeffentlichung-gemaess-40-abs-1-wphg-mit-dem-ziel-der",
+   "source": "EQS Group"
+  },
+  {
+   "index": "MDAX",
+   "code": "P911",
+   "date": "2026-12-07",
+   "sentiment": "INFO",
+   "news": "EQS-News: Neuer Vorstand fuer Vertrieb und Marketing",
+   "link": "https://www.onvista.de/news/2026/12-07-eqs-news-neuer-vorstand-fuer-vertrieb-und-marketing-0-37-26588011",
+   "source": "EQS Group"
+  },
+  {
+   "index": "MDAX",
+   "code": "R3NK",
+   "date": "2026-12-07",
+   "sentiment": "INFO",
+   "news": "GNW-Stimmrechte: Renk Group AG: Veroeffentlichung gemaess § 40 Abs. 1 WpHG mit dem Ziel der euro",
+   "link": "https://www.onvista.de/news/2026/12-07-gnw-stimmrechte-renk-group-ag-veroeffentlichung-gemaess-40-abs-1-wphg-mit-dem-ziel-der",
+   "source": "dpa-AFX"
+  },
+  {
+   "index": "SDAX",
+   "code": "SLYG",
+   "date": "2026-12-07",
+   "sentiment": "INFO",
+   "news": "EQS-DD: Shelly Group SE: Salisto Holdings LLC, Verkauf",
+   "link": "https://www.onvista.de/news/2026/12-07-eqs-dd-shelly-group-se-salisto-holdings-llc-verkauf-0-37-26588283",
+   "source": "EQS Group"
+  },
+  {
+   "index": "SDAX",
+   "code": "CWC",
+   "date": "2026-12-07",
+   "sentiment": "INFO",
+   "news": "EQS-CMS: CEWE Stiftung & Co. KGaA: Veroeffentlichung einer Kapitalmarktinformation",
+   "link": "https://www.onvista.de/news/2026/12-07-eqs-cms-cewe-stiftung-co-kgaa-veroeffentlichung-einer-kapitalmarktinformation-0-37-26587948",
+   "source": "EQS Group"
+  },
+  {
+   "index": "SDAX",
+   "code": "COK",
+   "date": "2026-12-07",
+   "sentiment": "INFO",
+   "news": "EQS-PVR: CANCOM SE: Veroeffentlichung ueber Erwerb oder Veraeusserung eigener Aktien nach § 40 Abs.",
+   "link": "https://www.onvista.de/news/2026/12-07-eqs-pvr-cancom-se-veroeffentlichung-ueber-erwerb-oder-veraeusserung-eigener-aktien-",
+   "source": "EQS Group"
+  },
+  {
+   "index": "SDAX",
+   "code": "HYQ",
+   "date": "2026-12-07",
+   "sentiment": "INFO",
+   "news": "EQS-News: Schwaebisch Hall und Hypoport buendeln GENOPACE und BAUFINEX unter der Marke BAUFINEX",
+   "link": "https://www.onvista.de/news/2026/12-07-eqs-news-schwaebisch-hall-und-hypoport-buendeln-genopace-und-baufinex-unter-der-marke-b",
+   "source": "EQS Group"
+  },
+  {
+   "index": "SDAX",
+   "code": "SIX2",
+   "date": "2026-12-07",
+   "sentiment": "INFO",
+   "news": "Reisen buchen, Mails schreiben - Metas KI 'Muse' startet",
+   "link": "https://www.onvista.de/news/2026/12-07-reisen-buchen-mails-schreiben-metas-ki-muse-startet-0-10-26588166",
+   "source": "dpa-AFX"
+  },
+  {
+   "index": "SDAX",
+   "code": "YSN",
+   "date": "2026-12-07",
+   "sentiment": "INFO",
+   "news": "Cyber- und Kryptosorgen treiben IT-Sicherheitsrally weiter an",
+   "link": "https://www.onvista.de/news/2026/12-07-aktien-im-fokus-cyber-und-kryptosorgen-treiben-it-sicherheitsrally-weiter-an-0-10-26588036",
+   "source": "dpa-AFX"
+  },
+  {
+   "index": "SDAX",
+   "code": "PNE3",
+   "date": "2026-12-07",
+   "sentiment": "INFO",
+   "news": "EQS-News: PNE erhaelt Zuschlaege fuer 72 MW bei Windenergie-Ausschreibung am 1. November 2026",
+   "link": "https://www.onvista.de/news/2026/12-07-eqs-news-pne-erhaelt-zuschlaege-fuer-72-mw-bei-windenergie-ausschreibung-am-1-november-20",
+   "source": "EQS Group"
+  },
+  {
+   "index": "SDAX",
+   "code": "ILM1",
+   "date": "2026-12-07",
+   "sentiment": "INFO",
+   "news": "EQS-CMS: Medios AG: Aktienrueckkauf – 3. Zwischenmeldung",
+   "link": "https://www.onvista.de/news/2026/12-07-eqs-cms-medios-ag-aktienrueckkauf-3-zwischenmeldung-0-37-26588223",
+   "source": "EQS Group"
+  },
+  {
+   "index": "SDAX",
+   "code": "ACT0",
+   "date": "2026-12-07",
+   "sentiment": "INFO",
+   "news": "EQS-News: Bekanntmachung nach A",
+   "link": "https://www.onvista.de/news/2026/12-07-eqs-news-bekanntmachung-nach-art-5-abs-1-lit-b-der-verordnung-eu-nr-596-2014-und-art-2-abs-3der-delegierten-verordnung-eu-nr-2016-1052-5-zwischenmeldun",
+   "source": "EQS Group"
+  },
+  {
+   "index": "SDAX",
+   "code": "V1NC",
+   "date": "2026-12-07",
+   "sentiment": "INFO",
+   "news": "Ruestungsaktien geben nach – TKMS und Renk deutlich im Minus",
+   "link": "https://www.onvista.de/news/2026/12-07-aktien-im-fokus-ruestungswerte-kontern-erholung-mit-verlusten-vor-allem-tkms-0-10-26587936",
+   "source": "dpa-AFX"
+  },
+  {
+   "index": "SDAX",
+   "code": "TNIE",
+   "date": "2026-12-07",
+   "sentiment": "INFO",
+   "news": "EQS-AFR: tonies SE: Vorabbekanntmachung ueber die Veroeffentlichung von Finanzberichten gemaess §",
+   "link": "https://www.onvista.de/news/2026/12-07-eqs-afr-tonies-se-vorabbekanntmachung-ueber-die-veroeffentlichung-von-finanzberichten",
+   "source": "EQS Group"
+  },
+  {
+   "index": "PDAX",
+   "code": "BVB",
+   "date": "2026-12-07",
+   "sentiment": "INFO",
+   "news": "'Bin happy': Geburtstagskind Kobel sichert BVB den Derbysieg",
+   "link": "https://www.onvista.de/news/2026/12-07-bin-happy-geburtstagskind-kobel-sichert-bvb-den-derbysieg-0-10-26587777",
+   "source": "dpa-AFX"
+  },
+  {
+   "index": "PDAX",
+   "code": "GXI",
+   "date": "2026-12-07",
+   "sentiment": "INFO",
+   "news": "EQS-PVR: Gerresheimer AG: Veroeffentlichung gemaess § 40 Abs. 1 WpHG mit dem Ziel der europaweiten Ver",
+   "link": "https://www.onvista.de/news/2026/12-07-eqs-pvr-gerresheimer-ag-veroeffentlichung-gemaess-40-abs-1-wphg-mit-dem-ziel-der",
+   "source": "EQS Group"
+  },
+  {
+   "index": "PDAX",
+   "code": "FYB",
+   "date": "2026-12-07",
+   "sentiment": "BUY",
+   "news": "ANALYSE-FLASH: Berenberg belaesst Formycon auf 'Buy' - Ziel 27 Euro",
+   "link": "https://www.onvista.de/news/2026/12-07-analyse-flash-berenberg-belaesst-formycon-auf-buy-ziel-27-euro-0-10-26588015",
+   "source": "dpa-AFX"
+  },
+  {
+   "index": "PDAX",
+   "code": "NCH2",
+   "date": "2026-12-07",
+   "sentiment": "INFO",
+   "news": "tk accelis verhandelt mit Thyssenkrupp Steel ueber JV",
+   "link": "https://www.onvista.de/news/2026/12-07-thyssenkrupp-werkstofftochter-accelis-legt-zu-0-20-26587900",
+   "source": "Reuters"
+  }
+ ]
+}

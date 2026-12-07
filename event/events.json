@@ -1,11 +1,11 @@
 {
  "schema": 1,
- "generated": "2026-12-04 20:13:24",
- "today": "2026-12-04",
+ "generated": "2026-12-07 19:26:39",
+ "today": "2026-12-07",
  "counts": {
-  "total": 3251,
-  "upcoming": 98,
-  "history": 3153,
+  "total": 3263,
+  "upcoming": 109,
+  "history": 3154,
   "codes": 172
  },
  "marks": {
@@ -283,6 +283,11 @@
   ],
   "1U1": [
    {
+    "date": "2027-03-18",
+    "desc": "Bilanzpressekonferenz",
+    "src": "pm"
+   },
+   {
     "date": "2026-11-12",
     "desc": "Pressemeldung zur Quartalsmitteilung (Stichtag Q3)",
     "src": "hist"
@@ -366,7 +371,7 @@
   "8TRA": [
    {
     "date": "2027-03-02",
-    "desc": "Veröffentlichung Jahresfinanzbericht",
+    "desc": "Bilanzpressekonferenz",
     "src": "pm"
    },
    {
@@ -715,6 +720,11 @@
    }
   ],
   "ADN1": [
+   {
+    "date": "2027-03-31",
+    "desc": "Veröffentlichung Jahresfinanzbericht",
+    "src": "pm"
+   },
    {
     "date": "2026-11-30",
     "desc": "Analystenveranstaltung",
@@ -2777,8 +2787,8 @@
   ],
   "CBK": [
    {
-    "date": "2027-02-11",
-    "desc": "Bilanzpressekonferenz",
+    "date": "2027-02-04",
+    "desc": "Außerordentliche Hauptversammlung",
     "src": "pm"
    },
    {
@@ -3167,6 +3177,11 @@
    }
   ],
   "CWC": [
+   {
+    "date": "2027-01-07",
+    "desc": "Roadshow",
+    "src": "pm"
+   },
    {
     "date": "2026-11-23",
     "desc": "Analystenveranstaltung",
@@ -5038,6 +5053,11 @@
   ],
   "EIN": [
    {
+    "date": "2027-02-11",
+    "desc": "Analystenveranstaltung",
+    "src": "pm"
+   },
+   {
     "date": "2026-12-03",
     "desc": "Analystenveranstaltung",
     "src": "pm"
@@ -5872,7 +5892,7 @@
   "FIE": [
    {
     "date": "2027-04-22",
-    "desc": "Veröffentlichung Quartalsfinanzbericht (Stichtag Q1)",
+    "desc": "Veröffentlichung Jahresfinanzbericht",
     "src": "pm"
    },
    {
@@ -6009,7 +6029,7 @@
   "FME": [
    {
     "date": "2027-02-23",
-    "desc": "Veröffentlichung Jahresfinanzbericht",
+    "desc": "Analystenveranstaltung",
     "src": "pm"
    },
    {
@@ -6572,6 +6592,11 @@
    }
   ],
   "FTK": [
+   {
+    "date": "2027-02-24",
+    "desc": "Bilanzpressekonferenz",
+    "src": "pm"
+   },
    {
     "date": "2026-10-21",
     "desc": "Veröffentlichung Quartalsmitteilung (Stichtag Q3)",
@@ -7141,7 +7166,7 @@
   "GLJ": [
    {
     "date": "2027-03-11",
-    "desc": "Bilanzpressekonferenz",
+    "desc": "Veröffentlichung Jahresfinanzbericht",
     "src": "pm"
    },
    {
@@ -7489,7 +7514,7 @@
   "HAG": [
    {
     "date": "2027-02-24",
-    "desc": "Analystenveranstaltung",
+    "desc": "Veröffentlichung Jahresfinanzbericht",
     "src": "pm"
    },
    {
@@ -8916,7 +8941,7 @@
   "JST": [
    {
     "date": "2027-03-24",
-    "desc": "Bilanzpressekonferenz",
+    "desc": "Veröffentlichung Jahresfinanzbericht",
     "src": "pm"
    },
    {
@@ -9624,6 +9649,11 @@
   ],
   "KWS": [
    {
+    "date": "2027-02-12",
+    "desc": "Veröffentlichung Halbjahresfinanzbericht",
+    "src": "pm"
+   },
+   {
     "date": "2026-12-01",
     "desc": "Hauptversammlung",
     "src": "pm"
@@ -9814,7 +9844,7 @@
   "LHA": [
    {
     "date": "2027-03-05",
-    "desc": "Bilanzpressekonferenz",
+    "desc": "Veröffentlichung Konzern-/Jahresabschluss",
     "src": "pm"
    },
    {
@@ -10297,6 +10327,11 @@
    }
   ],
   "MLP": [
+   {
+    "date": "2027-03-11",
+    "desc": "Bilanzpressekonferenz",
+    "src": "pm"
+   },
    {
     "date": "2026-12-02",
     "desc": "Roadshow",
@@ -11902,6 +11937,11 @@
   ],
   "PNE3": [
    {
+    "date": "2027-03-24",
+    "desc": "Veröffentlichung Jahresfinanzbericht",
+    "src": "pm"
+   },
+   {
     "date": "2026-08-13",
     "desc": "Veröffentlichung Halbjahresfinanzbericht",
     "src": "hist"
@@ -12268,7 +12308,7 @@
   "R3NK": [
    {
     "date": "2027-03-03",
-    "desc": "Bilanzpressekonferenz",
+    "desc": "Veröffentlichung Jahresfinanzbericht",
     "src": "pm"
    },
    {
@@ -12547,6 +12587,11 @@
    }
   ],
   "RHM": [
+   {
+    "date": "2027-03-11",
+    "desc": "Veröffentlichung Jahresfinanzbericht",
+    "src": "pm"
+   },
    {
     "date": "2026-11-05",
     "desc": "Veröffentlichung Quartalsfinanzbericht (Stichtag Q3)",
@@ -13288,7 +13333,7 @@
   "SDF": [
    {
     "date": "2027-03-11",
-    "desc": "Veröffentlichung Jahresfinanzbericht",
+    "desc": "Telefonkonferenz",
     "src": "pm"
    },
    {
@@ -14932,6 +14977,11 @@
   "TKA": [
    {
     "date": "2026-12-08",
+    "desc": "Veröffentlichung Jahresfinanzbericht",
+    "src": "pm"
+   },
+   {
+    "date": "2026-12-08",
     "desc": "Telefonkonferenz",
     "src": "hist"
    },
@@ -15141,7 +15191,7 @@
   "TLX": [
    {
     "date": "2027-03-18",
-    "desc": "Veröffentlichung Jahresfinanzbericht",
+    "desc": "Analystenveranstaltung",
     "src": "pm"
    },
    {
@@ -15236,6 +15286,11 @@
    }
   ],
   "TMV": [
+   {
+    "date": "2027-02-09",
+    "desc": "Analystenveranstaltung",
+    "src": "pm"
+   },
    {
     "date": "2026-11-03",
     "desc": "Pressemeldung zur Quartalsmitteilung (Stichtag Q3)",
@@ -15502,6 +15557,11 @@
    }
   ],
   "TTK": [
+   {
+    "date": "2027-02-25",
+    "desc": "Telefonkonferenz",
+    "src": "pm"
+   },
    {
     "date": "2026-12-01",
     "desc": "Messe",
