@@ -1,0 +1,58 @@
+{
+ "date": "2026-12-08",
+ "generated": "2026-12-08 23:27:01",
+ "schema": 1,
+ "indexes": [
+  "DAX",
+  "MDAX",
+  "SDAX",
+  "PDAX",
+  "CDAX"
+ ],
+ "meta": {
+  "start_date": "2026-12-08",
+  "end_date": "2026-12-08",
+  "bank_filter": null,
+  "sentiment_filter": null,
+  "benchmark": false,
+  "count": 1
+ },
+ "records": [
+  {
+   "stock_code": "HAG",
+   "index": "MDAX",
+   "event_date": "2026-12-08",
+   "analyst_bank": "JPMorgan",
+   "sentiment": "BUY",
+   "headline": "ANALYSE-FLASH: JPMorgan hebt Ziel fuer Hensoldt auf 115 Euro - 'Overweight'",
+   "price_t0": 90.94,
+   "source": "bank",
+   "ret_d0": 0.0,
+   "ret_d1": null,
+   "ret_d3": null,
+   "ret_w1": null,
+   "ret_w2": null,
+   "ret_m1": null,
+   "ret_m3": null,
+   "ret_m6": null,
+   "ret_m12": null
+  }
+ ],
+ "aggregates": {
+  "JPMorgan": {
+   "BUY": {
+    "n": 1,
+    "windows": {
+     "D+0": {
+      "n": 1,
+      "mean": 0.0,
+      "median": 0.0,
+      "hit_rate": 0.0,
+      "min": 0.0,
+      "max": 0.0
+     }
+    }
+   }
+  }
+ }
+}
