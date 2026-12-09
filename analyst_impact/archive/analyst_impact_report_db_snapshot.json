@@ -1,6 +1,6 @@
 {
- "date": "2026-12-08",
- "generated": "2026-12-08 23:27:01",
+ "date": "2026-12-09",
+ "generated": "2026-12-09 19:39:16",
  "schema": 1,
  "indexes": [
   "DAX",
@@ -11,13 +11,51 @@
  ],
  "meta": {
   "start_date": "2023-06-19",
-  "end_date": "2026-12-08",
+  "end_date": "2026-12-09",
   "bank_filter": null,
   "sentiment_filter": null,
   "benchmark": false,
-  "count": 1651
+  "count": 1653
  },
  "records": [
+  {
+   "stock_code": "JEN",
+   "index": "MDAX",
+   "event_date": "2026-12-09",
+   "analyst_bank": "Berenberg",
+   "sentiment": "BUY",
+   "headline": "ANALYSE-FLASH: Berenberg hebt Ziel fuer Jenoptik auf 55 Euro - 'Buy'",
+   "price_t0": 36.26,
+   "source": "bank",
+   "ret_d0": 0.0,
+   "ret_d1": null,
+   "ret_d3": null,
+   "ret_w1": null,
+   "ret_w2": null,
+   "ret_m1": null,
+   "ret_m3": null,
+   "ret_m6": null,
+   "ret_m12": null
+  },
+  {
+   "stock_code": "ACT0",
+   "index": "SDAX",
+   "event_date": "2026-12-09",
+   "analyst_bank": "Montega AG",
+   "sentiment": "BUY",
+   "headline": "Original-Research: Alzchem Group AG (von Montega AG): Kaufen",
+   "price_t0": 150.6,
+   "source": null,
+   "ret_d0": 0.0,
+   "ret_d1": null,
+   "ret_d3": null,
+   "ret_w1": null,
+   "ret_w2": null,
+   "ret_m1": null,
+   "ret_m3": null,
+   "ret_m6": null,
+   "ret_m12": null
+  },
   {
    "stock_code": "HAG",
    "index": "MDAX",
@@ -32007,10 +32045,10 @@
   },
   "Berenberg": {
    "BUY": {
-    "n": 113,
+    "n": 114,
     "windows": {
      "D+0": {
-      "n": 113,
+      "n": 114,
       "mean": 0.0,
       "median": 0.0,
       "hit_rate": 0.0,
@@ -35236,10 +35274,10 @@
   },
   "Montega AG": {
    "BUY": {
-    "n": 64,
+    "n": 65,
     "windows": {
      "D+0": {
-      "n": 64,
+      "n": 65,
       "mean": 0.0,
       "median": 0.0,
       "hit_rate": 0.0,
