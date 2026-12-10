@@ -1,0 +1,930 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8">
+  <title>PlayFair – Intelligence Layer Patterns</title>
+  <!-- Static viewer -- written ONCE and reads data from the .js data holder
+     written by ov2db.py:
+       ov2layer/intelligent_data.js   window.OV2_LAYER_DATA
+     file://-safe <script src>, never fetch() (browsers block fetch() on file://).
+     Each pattern (p1_trend_participation, p2_mean_reversion, ...) is rendered
+     as its own table; columns come straight from that pattern's SQL SELECT. -->
+  <meta name="viewport"
+    content="width=device-width, initial-scale=1.0, minimum-scale=0.25, maximum-scale=5.0, user-scalable=yes">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="default">
+  <meta name="apple-mobile-web-app-title" content="Intelligence">
+  <link rel="apple-touch-icon" href="../apple-touch-icon.png">
+  <link rel="icon" href="../favicon.png">
+  <link rel="manifest" href="../manifest.json">
+  <style>
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: 'Segoe UI', Tahoma, Arial, sans-serif;
+      margin: 0;
+      padding: 24px;
+      background: #fff;
+      color: #202124;
+      line-height: 1.5;
+    }
+
+    h1 {
+      font-size: 1.35rem;
+      margin: 0 0 4px;
+      font-weight: 700;
+      color: #0f172a;
+    }
+
+    h2 {
+      font-size: 1.05rem;
+      margin: 26px 0 10px;
+      font-weight: 700;
+      color: #334155;
+      text-transform: uppercase;
+      letter-spacing: 0.5px;
+    }
+
+    .meta {
+      color: #64748b;
+      font-size: .85rem;
+      margin-bottom: 18px;
+    }
+
+    a {
+      color: #1a73e8;
+      text-decoration: none;
+    }
+
+    a:hover {
+      text-decoration: underline;
+    }
+
+    /* stock search (delist.js pilot) */
+    .search-bar {
+      margin: 0 0 14px;
+      font-size: .9rem;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      flex-wrap: wrap;
+    }
+
+    .search-bar input {
+      font-size: .95rem;
+      padding: 6px 12px;
+      border: 1px solid #dadce0;
+      border-radius: 6px;
+      width: 260px;
+      outline: none;
+    }
+
+    .search-bar input:focus {
+      border-color: #1a73e8;
+      box-shadow: 0 0 0 2px rgba(26, 115, 232, 0.15);
+    }
+
+    .search-bar button {
+      padding: 6px 12px;
+      border: 1px solid #dadce0;
+      background: #f8f9fa;
+      border-radius: 6px;
+      cursor: pointer;
+      font-size: .9rem;
+    }
+
+    .search-bar button:hover {
+      background: #e8f0fe;
+      border-color: #1a73e8;
+      color: #1a73e8;
+    }
+
+    /* summary stat cards */
+    .grid-summary {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+      gap: 12px;
+      margin-bottom: 20px;
+    }
+
+    .stat-card {
+      background: #f8fafc;
+      border: 1px solid #e2e8f0;
+      border-radius: 8px;
+      padding: 12px 14px;
+    }
+
+    .stat-card .title {
+      font-size: .78rem;
+      text-transform: uppercase;
+      letter-spacing: .5px;
+      color: #64748b;
+      font-weight: 600;
+      margin-bottom: 4px;
+    }
+
+    .stat-card .val {
+      font-size: 1.45rem;
+      font-weight: 700;
+      color: #0f172a;
+    }
+
+    .stat-card .sub {
+      font-size: .78rem;
+      color: #64748b;
+      margin-top: 2px;
+    }
+
+    /* global filter bar */
+    .filter-bar {
+      margin: 12px 0 14px;
+      display: flex;
+      gap: 8px;
+      flex-wrap: wrap;
+      align-items: center;
+    }
+
+    .filter-bar span {
+      font-size: .85rem;
+      font-weight: 600;
+      color: #475569;
+      margin-right: 4px;
+    }
+
+    .filter-bar select,
+    .filter-bar input {
+      font-size: .82rem;
+      padding: 4px 8px;
+      border: 1px solid #dadce0;
+      border-radius: 6px;
+    }
+
+    .filter-bar input {
+      margin-left: auto;
+      min-width: 220px;
+    }
+
+    /* pattern section */
+    .pattern-section {
+      margin-top: 30px;
+    }
+
+    .pattern-header {
+      display: flex;
+      align-items: baseline;
+      gap: 10px;
+      flex-wrap: wrap;
+      cursor: pointer;
+      user-select: none;
+      margin: 0 0 8px;
+    }
+
+    .pattern-header h2 {
+      margin: 0;
+      text-transform: none;
+      letter-spacing: 0;
+      font-size: 1.08rem;
+    }
+
+    .pattern-header .arrow {
+      color: #64748b;
+      font-size: .9rem;
+      width: 14px;
+      display: inline-block;
+    }
+
+    .pattern-header .pill {
+      font-size: .68rem;
+    }
+
+    /* pills */
+    .pill {
+      display: inline-block;
+      padding: 2px 7px;
+      border-radius: 4px;
+      font-size: .72rem;
+      font-weight: 700;
+      text-transform: uppercase;
+    }
+
+    .pill.s-buy {
+      background: #e6f4ea;
+      color: #0b8a3e;
+      border: 1px solid #a8dab5;
+    }
+
+    .pill.s-sell {
+      background: #fce8e6;
+      color: #c5221f;
+      border: 1px solid #f5c6c0;
+    }
+
+    .pill.s-hold {
+      background: #fefce8;
+      color: #ca8a04;
+      border: 1px solid #fef08a;
+    }
+
+    .pill.s-dim {
+      background: #f1f5f9;
+      color: #64748b;
+      border: 1px solid #cbd5e1;
+    }
+
+    .pill.s-blue {
+      background: #e8f0fe;
+      color: #1a73e8;
+      border: 1px solid #aecbfa;
+    }
+
+    /* table styling */
+    .scroll-box {
+      overflow: auto;
+      max-height: 60vh;
+      min-height: 120px;
+      border: 1px solid #e2e8f0;
+      border-radius: 6px;
+    }
+
+    table.dataTable {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: .84rem;
+    }
+
+    table.dataTable th,
+    table.dataTable td {
+      padding: 8px 10px;
+      text-align: left;
+      border-bottom: 1px solid #ececec;
+      white-space: nowrap;
+      vertical-align: middle;
+    }
+
+    table.dataTable th {
+      background: #f8fafc;
+      font-weight: 600;
+      color: #475569;
+      border-bottom: 2px solid #cbd5e1;
+      cursor: pointer;
+      user-select: none;
+      position: sticky;
+      top: 0;
+      z-index: 2;
+      box-shadow: inset 0 -2px 0 #cbd5e1;
+    }
+
+    table.dataTable th:hover {
+      background: #f1f5f9;
+      color: #0f172a;
+    }
+
+    table.dataTable th.sorted {
+      background: #e8f0fe;
+      color: #1a73e8;
+    }
+
+    table.dataTable tr:hover {
+      background: #f8fafc;
+    }
+
+    table.dataTable td.code {
+      font-weight: 700;
+      color: #1a73e8;
+      cursor: pointer;
+    }
+
+    table.dataTable td.code:hover {
+      text-decoration: underline;
+    }
+
+    table.dataTable td.num {
+      text-align: right;
+      font-variant-numeric: tabular-nums;
+    }
+
+    table.dataTable td.neg {
+      color: #c5221f;
+      font-weight: 600;
+    }
+
+    table.dataTable td.pos {
+      color: #0b8a3e;
+      font-weight: 600;
+    }
+
+    table.dataTable td.muted {
+      color: #94a3b8;
+    }
+
+    .count-note {
+      margin: 8px 0 0;
+      font-size: .8rem;
+      color: #94a3b8;
+    }
+
+    /* Modal Dialog */
+    .modal-backdrop {
+      display: none;
+      position: fixed;
+      top: 0;
+      left: 0;
+      right: 0;
+      bottom: 0;
+      background: rgba(0, 0, 0, 0.45);
+      z-index: 1000;
+      align-items: center;
+      justify-content: center;
+      padding: 14px;
+    }
+
+    .modal-backdrop.open {
+      display: flex;
+    }
+
+    .modal-card {
+      background: #fff;
+      border-radius: 8px;
+      box-shadow: 0 4px 24px rgba(0, 0, 0, 0.22);
+      width: 100%;
+      max-width: 760px;
+      max-height: 88vh;
+      display: flex;
+      flex-direction: column;
+      overflow: hidden;
+      animation: modalIn 0.12s ease-out;
+    }
+
+    @keyframes modalIn {
+      from {
+        opacity: 0;
+        transform: scale(0.97);
+      }
+
+      to {
+        opacity: 1;
+        transform: scale(1);
+      }
+    }
+
+    .modal-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 12px 18px;
+      border-bottom: 1px solid #dadce0;
+      background: #f8f9fa;
+    }
+
+    .modal-header h3 {
+      margin: 0;
+      font-size: 1.05rem;
+      color: #202124;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      flex-wrap: wrap;
+    }
+
+    .modal-close {
+      background: none;
+      border: none;
+      font-size: 1.5rem;
+      line-height: 1;
+      cursor: pointer;
+      color: #5f6368;
+      padding: 0 4px;
+    }
+
+    .modal-close:hover {
+      color: #202124;
+    }
+
+    .modal-body {
+      padding: 16px 18px;
+      overflow-y: auto;
+      font-size: .88rem;
+      line-height: 1.45;
+    }
+
+    .card-block {
+      background: #f8fafc;
+      border: 1px solid #e2e8f0;
+      border-radius: 6px;
+      padding: 12px 14px;
+      margin-bottom: 12px;
+    }
+
+    .card-block h4 {
+      margin: 0 0 6px;
+      font-size: .85rem;
+      color: #475569;
+      text-transform: uppercase;
+      letter-spacing: .5px;
+    }
+
+    .card-block .row {
+      display: flex;
+      justify-content: space-between;
+      gap: 12px;
+      padding: 3px 0;
+      font-size: .85rem;
+    }
+
+    .card-block .row .k {
+      color: #64748b;
+    }
+
+    .card-block .row .v {
+      font-weight: 600;
+      font-variant-numeric: tabular-nums;
+      text-align: right;
+    }
+
+    .chip-list button {
+      display: inline-block;
+      margin: 0 8px 6px 0;
+      padding: 4px 10px;
+      border: 1px solid #dadce0;
+      border-radius: 14px;
+      background: #fff;
+      color: #1a73e8;
+      cursor: pointer;
+      font-size: .85rem;
+    }
+
+    .chip-list button:hover {
+      background: #e8f0fe;
+    }
+
+    .footer {
+      margin-top: 36px;
+      padding-top: 16px;
+      border-top: 1px solid #e2e8f0;
+      font-size: .8rem;
+      color: #94a3b8;
+      text-align: center;
+    }
+  </style>
+</head>
+
+<body>
+
+  <h1>PlayFair – Intelligence Layer Patterns</h1>
+  <div class="meta" id="meta">loading intelligence layer data holder ...</div>
+
+  <!-- Stock Search Bar -->
+  <div class="search-bar">
+    <strong>Stock Search:</strong>
+    <input id="anSearch" list="anCodes" placeholder="code / WKN / ISIN / company name" autocomplete="off">
+    <datalist id="anCodes"></datalist>
+    <button id="anGo" type="button">&#128269; Jump</button>
+  </div>
+
+  <!-- Quick Stat Cards -->
+  <div class="grid-summary" id="summaryGrid">
+    <div class="stat-card">
+      <div class="title">Patterns</div>
+      <div class="val" id="stPatterns">–</div>
+      <div class="sub" id="stPatternsSub">tables</div>
+    </div>
+    <div class="stat-card">
+      <div class="title">Hits</div>
+      <div class="val" id="stRows">–</div>
+      <div class="sub" id="stRowsSub">rows across all patterns</div>
+    </div>
+    <div class="stat-card">
+      <div class="title">Stocks</div>
+      <div class="val" id="stStocks">–</div>
+      <div class="sub" id="stStocksSub">distinct codes</div>
+    </div>
+    <div class="stat-card">
+      <div class="title">Generated</div>
+      <div class="val" id="stGen" style="font-size:1rem;">–</div>
+      <div class="sub" id="stGenSub">data holder timestamp</div>
+    </div>
+  </div>
+
+  <!-- Global Filter Bar -->
+  <div class="filter-bar" id="filterBar">
+    <span>Pattern:</span>
+    <select id="patSel">
+      <option value="ALL">ALL</option>
+    </select>
+    <input id="tableSearch" placeholder="filter by code / any column value..." autocomplete="off">
+  </div>
+
+  <!-- One section + table per pattern, built by JS -->
+  <div id="patternsRoot"></div>
+
+  <div class="footer">
+    PlayFair Intelligence Layer &copy; 2026 &bull; Read-only pattern result sets (p1 … p5) &bull; Columns are
+    exactly those returned by each pattern SQL. &bull; Generated by ov2db.py.
+  </div>
+
+  <!-- Row Detail Modal -->
+  <div id="impactModal" class="modal-backdrop" onclick="closeModal(event)">
+    <div class="modal-card">
+      <div class="modal-header">
+        <h3 id="modalTitle">Row Detail</h3>
+        <button type="button" class="modal-close" onclick="closeModal()">&times;</button>
+      </div>
+      <div class="modal-body" id="modalBody"></div>
+    </div>
+  </div>
+
+  <script src="intelligent_data.js"></script>
+  <script src="../delist.js"></script>
+  <script>
+    (function () {
+      'use strict';
+
+      var D = window.OV2_LAYER_DATA || null;
+      var PATTERNS = [];
+      var CURRENT_PATTERN = 'ALL';
+      var CURRENT_SORT = {}; // type -> {col, asc}
+
+      // Human-readable titles for the known pattern types (columns stay raw).
+      var TITLE_MAP = {
+        'p1_trend_participation': 'P1 · Trend Participation',
+        'p1b_exhaustion_history_insufficient': 'P1b · Momentum qualified, exhaustion history insufficient',
+        'p2_mean_reversion': 'P2 · Mean-Reversion Opportunity',
+        'p3_fundamental_prebreakout': 'P3 · Fundamental Pre-Breakout',
+        'p4_buying_exhaustion_warning': 'P4 · Buying Exhaustion in Mature Trend',
+        'p5_momentum_exhaustion_contradiction': 'P5 · Strong Momentum vs Buying Exhaustion'
+      };
+
+      function titleOf(type) {
+        return TITLE_MAP[type] || type;
+      }
+
+      function esc(s) {
+        return String(s == null ? '' : s).replace(/&/g, '&amp;').replace(/</g, '&lt;')
+          .replace(/>/g, '&gt;').replace(/"/g, '&quot;');
+      }
+
+      function cellVal(v) {
+        if (v == null) return { html: '<td class="muted">\u2013</td>', text: '' };
+        return { html: '<td>' + esc(v) + '</td>', text: String(v) };
+      }
+
+      // numeric / signed helpers for sorting & class decoration
+      function isNum(v) {
+        return v !== null && v !== '' && !isNaN(v);
+      }
+
+      function renderCell(col, v) {
+        if (v == null) {
+          return '<td class="muted">\u2013</td>';
+        }
+        if (isNum(v)) {
+          var n = Number(v);
+          var cls = 'num' + (n < 0 ? ' neg' : (n > 0 ? ' pos' : ''));
+          return '<td class="' + cls + '">' + esc(v) + '</td>';
+        }
+        if (col === 'code') {
+          return '<td class="code" data-code="' + esc(v) + '" title="View row detail">' + esc(v) + '</td>';
+        }
+        return '<td>' + esc(v) + '</td>';
+      }
+
+      function init() {
+        if (!D) {
+          document.getElementById('meta').innerHTML =
+            '<strong>No data holder found.</strong> Run: ' +
+            '<code>python WSHOME/ov2db.py</code>';
+          document.getElementById('patternsRoot').innerHTML = '';
+          return;
+        }
+        PATTERNS = D.patterns || [];
+        var meta = D.meta || {};
+
+        var totalRows = 0;
+        var codes = {};
+        PATTERNS.forEach(function (p) {
+          totalRows += (p.rows || []).length;
+          (p.rows || []).forEach(function (r) { if (r.code) codes[r.code] = 1; });
+        });
+
+        document.getElementById('meta').innerHTML =
+          'Generated: <strong>' + esc(D.generated) + '</strong> &middot; ' +
+          'Patterns: <strong>' + PATTERNS.length + '</strong> &middot; ' +
+          'Total rows: <strong>' + totalRows + '</strong>';
+
+        document.getElementById('stPatterns').textContent = PATTERNS.length;
+        document.getElementById('stRows').textContent = totalRows;
+        document.getElementById('stStocks').textContent = Object.keys(codes).length;
+        document.getElementById('stGen').textContent = esc(D.generated || '–');
+
+        // pattern dropdown
+        var sel = document.getElementById('patSel');
+        PATTERNS.forEach(function (p) {
+          var opt = document.createElement('option');
+          opt.value = p.type;
+          opt.textContent = titleOf(p.type);
+          sel.appendChild(opt);
+        });
+
+        initSearch();
+        renderAll();
+      }
+
+      function renderAll() {
+        var root = document.getElementById('patternsRoot');
+        var html = '';
+        var q = (document.getElementById('tableSearch').value || '').trim().toUpperCase();
+
+        PATTERNS.forEach(function (p) {
+          if (CURRENT_PATTERN !== 'ALL' && CURRENT_PATTERN !== p.type) return;
+          html += renderSection(p, q);
+        });
+        root.innerHTML = html || '<p class="count-note">No patterns match your filter.</p>';
+      }
+
+      function renderSection(p, q) {
+        var cols = p.columns || [];
+        var rows = p.rows || [];
+        var st = CURRENT_SORT[p.type] || { col: null, asc: true };
+
+        // filter rows by the free-text query across all columns
+        var list = rows;
+        if (q) {
+          list = rows.filter(function (r) {
+            return cols.some(function (c) {
+              return String(r[c] == null ? '' : r[c]).toUpperCase().indexOf(q) >= 0;
+            });
+          });
+        }
+
+        // sort
+        if (st.col) {
+          list = list.slice().sort(function (a, b) {
+            var va = a[st.col], vb = b[st.col];
+            var na = isNum(va), nb = isNum(vb);
+            if (na && nb) { return st.asc ? (Number(va) - Number(vb)) : (Number(vb) - Number(va)); }
+            var sa = String(va == null ? '' : va), sb = String(vb == null ? '' : vb);
+            var c = sa < sb ? -1 : (sa > sb ? 1 : 0);
+            return st.asc ? c : -c;
+          });
+        }
+
+        var head = '';
+        cols.forEach(function (c) {
+          var sorted = (st.col === c) ? ' sorted' : '';
+          head += '<th data-type="' + esc(p.type) + '" data-col="' + esc(c) + '" class="' + sorted.trim() + '">' +
+            esc(c) + ' &#x21C5;</th>';
+        });
+
+        var body = '';
+        list.forEach(function (r, i) {
+          body += '<tr>';
+          cols.forEach(function (c) { body += renderCell(c, r[c]); });
+          body += '</tr>';
+        });
+
+        if (!body) {
+          body = '<tr><td colspan="' + Math.max(cols.length, 1) +
+            '" style="color:#94a3b8; text-align:center; padding:20px;">No rows.</td></tr>';
+        }
+
+        return '<div class="pattern-section" id="sec-' + esc(p.type) + '">' +
+          '<div class="pattern-header" data-type="' + esc(p.type) + '">' +
+          '<span class="arrow">&#x25BC;</span>' +
+          '<h2>' + esc(titleOf(p.type)) + '</h2>' +
+          '<span class="pill s-blue">' + esc(p.type) + '</span>' +
+          '<span class="pill s-dim">' + list.length + (q ? ' / ' + rows.length : '') + ' rows</span>' +
+          '<span class="pill s-dim">' + cols.length + ' cols</span>' +
+          '</div>' +
+          '<div class="scroll-box">' +
+          '<table class="dataTable" data-type="' + esc(p.type) + '">' +
+          '<thead><tr>' + head + '</tr></thead>' +
+          '<tbody>' + body + '</tbody>' +
+          '</table>' +
+          '</div>' +
+          '</div>';
+      }
+
+      function rowsOfType(type) {
+        var p = PATTERNS.find(function (x) { return x.type === type; });
+        return p || null;
+      }
+
+      function openDetail(type, code) {
+        var p = rowsOfType(type);
+        if (!p) return;
+        var cols = p.columns || [];
+        var matches = (p.rows || []).filter(function (r) { return String(r.code) === String(code); });
+        if (!matches.length) return;
+
+        document.getElementById('modalTitle').innerHTML =
+          esc(code) + ' &middot; ' + esc(titleOf(type));
+
+        var h = '';
+        matches.forEach(function (r, idx) {
+          h += '<div class="card-block"><h4>' + (matches.length > 1 ? ('Record ' + (idx + 1) + ' / ' + matches.length) : 'Pattern Row') + '</h4>';
+          cols.forEach(function (c) {
+            h += '<div class="row"><span class="k">' + esc(c) + '</span><span class="v">' +
+              (r[c] == null ? '<span style="color:#94a3b8;">\u2013</span>' : esc(r[c])) + '</span></div>';
+          });
+          h += '</div>';
+        });
+
+        document.getElementById('modalBody').innerHTML = h;
+        document.getElementById('impactModal').classList.add('open');
+      }
+
+      function openCode(code) {
+        // find all patterns that contain this code, show chips to choose
+        var hits = [];
+        PATTERNS.forEach(function (p) {
+          if ((p.rows || []).some(function (r) { return String(r.code) === String(code); })) {
+            hits.push(p.type);
+          }
+        });
+        if (!hits.length) return;
+        if (hits.length === 1) { openDetail(hits[0], code); return; }
+
+        document.getElementById('modalTitle').innerHTML =
+          esc(code) + ' &middot; ' + hits.length + ' patterns';
+        var h = '<p style="color:#64748b; margin-top:0;">This stock appears in multiple pattern tables:</p><div class="chip-list">';
+        hits.forEach(function (t) {
+          h += '<button type="button" class="btn-pattern" data-type="' + esc(t) + '" data-code="' + esc(code) + '">' +
+            esc(titleOf(t)) + '</button>';
+        });
+        h += '</div>';
+        document.getElementById('modalBody').innerHTML = h;
+        document.getElementById('impactModal').classList.add('open');
+      }
+
+      function closeModal(e) {
+        if (!e || e.target === document.getElementById('impactModal') ||
+          (e.target.classList && e.target.classList.contains('modal-close'))) {
+          document.getElementById('impactModal').classList.remove('open');
+        }
+      }
+
+      function searchDelist(q) {
+        var list = (window.DELIST && window.DELIST.stocks) || null;
+        if (!list) return null;
+        var qu = q.toUpperCase(), ql = q.toLowerCase(), hits = [];
+        list.forEach(function (r) {
+          var code = (r.Code || '').toUpperCase(), rank = -1;
+          if (code && code.indexOf(qu) === 0) rank = 0;
+          else if (r.WKN && String(r.WKN).toUpperCase().indexOf(qu) === 0) rank = 1;
+          else if (r.ISIN && String(r.ISIN).toUpperCase().indexOf(qu) === 0) rank = 1;
+          else if (r.FullName && String(r.FullName).toLowerCase().indexOf(ql) >= 0) rank = 2;
+          else if (r.ovname && String(r.ovname).toLowerCase().indexOf(ql) >= 0) rank = 2;
+          else if (r.Name && String(r.Name).toLowerCase().indexOf(ql) >= 0) rank = 2;
+          if (rank >= 0) hits.push({ r: r, code: code, rank: rank });
+        });
+        hits.sort(function (a, b) {
+          if (a.rank !== b.rank) return a.rank - b.rank;
+          return a.code < b.code ? -1 : (a.code > b.code ? 1 : 0);
+        });
+        return hits;
+      }
+
+      function doSearch() {
+        var q = (document.getElementById('anSearch').value || '').trim();
+        if (!q) return;
+        var qu = q.toUpperCase();
+        var inData = [];
+        PATTERNS.forEach(function (p) {
+          if ((p.rows || []).some(function (r) { return String(r.code).toUpperCase() === qu; })) {
+            inData.push(p.type);
+          }
+        });
+        if (inData.length) { openCode(qu); return; }
+        var hits = searchDelist(q);
+        var title = 'Search \u2013 ' + q;
+        if (!hits) {
+          openMessage(title, '<p class="meta">Search data not loaded.</p>');
+          return;
+        }
+        var matched = hits.map(function (x) { return x.code; })
+          .filter(function (c) {
+            return PATTERNS.some(function (p) {
+              return (p.rows || []).some(function (r) { return String(r.code).toUpperCase() === c; });
+            });
+          });
+        if (!matched.length) {
+          openMessage(title, '<p class="meta">' + hits.length + ' match(es) in stock directory, but none in the pattern tables.</p>');
+          return;
+        }
+        if (matched.length === 1) { openCode(matched[0]); return; }
+        var h = '<div class="chip-list">';
+        matched.forEach(function (c) {
+          h += '<button type="button" class="btn-chip" data-code="' + esc(c) + '">' + esc(c) + '</button>';
+        });
+        h += '</div><p class="count-note">Click a stock code to inspect its pattern rows.</p>';
+        document.getElementById('modalTitle').textContent = title + ' (' + matched.length + ' in data)';
+        document.getElementById('modalBody').innerHTML = h;
+        document.getElementById('impactModal').classList.add('open');
+      }
+
+      function openMessage(title, html) {
+        document.getElementById('modalTitle').textContent = title;
+        document.getElementById('modalBody').innerHTML = html;
+        document.getElementById('impactModal').classList.add('open');
+      }
+
+      function initSearch() {
+        var dl = document.getElementById('anCodes');
+        var DS = (window.DELIST && window.DELIST.stocks) || null;
+        if (dl && DS) {
+          var dh = '';
+          DS.forEach(function (r) {
+            var c = (r.Code || '').toUpperCase();
+            if (!c) return;
+            var nm = r.FullName || r.ovname || r.Name || '';
+            dh += '<option value="' + esc(c) + '"' + (nm ? ' label="' + esc(nm) + '"' : '') + '>';
+          });
+          dl.innerHTML = dh;
+        }
+        document.getElementById('anGo').addEventListener('click', doSearch);
+        document.getElementById('anSearch').addEventListener('keydown', function (e) {
+          if (e.key === 'Enter') { e.preventDefault(); doSearch(); }
+        });
+      }
+
+      // ---- Event listeners -------------------------------------------------
+      document.getElementById('patSel').addEventListener('change', function () {
+        CURRENT_PATTERN = this.value;
+        renderAll();
+      });
+
+      var searchTimer = null;
+      document.getElementById('tableSearch').addEventListener('input', function () {
+        clearTimeout(searchTimer);
+        searchTimer = setTimeout(renderAll, 120);
+      });
+
+      document.getElementById('patternsRoot').addEventListener('click', function (e) {
+        // header collapse/expand
+        var hdr = e.target.closest('.pattern-header');
+        if (hdr) {
+          var sec = hdr.parentNode;
+          var box = sec.querySelector('.scroll-box');
+          if (box) {
+            var hidden = box.style.display === 'none';
+            box.style.display = hidden ? '' : 'none';
+            var arr = hdr.querySelector('.arrow');
+            if (arr) arr.innerHTML = hidden ? '\u25BC' : '\u25B6';
+          }
+          return;
+        }
+        // sort header
+        var th = e.target.closest('th');
+        if (th && th.getAttribute('data-col')) {
+          var type = th.getAttribute('data-type');
+          var col = th.getAttribute('data-col');
+          var st = CURRENT_SORT[type] || { col: null, asc: true };
+          if (st.col === col) { st.asc = !st.asc; }
+          else { st.col = col; st.asc = true; }
+          CURRENT_SORT[type] = st;
+          renderAll();
+          return;
+        }
+        // code cell -> detail
+        var td = e.target.closest('td.code');
+        if (td && td.getAttribute('data-code')) {
+          var tbl = td.closest('table.dataTable');
+          openDetail(tbl.getAttribute('data-type'), td.getAttribute('data-code'));
+        }
+      });
+
+      document.getElementById('modalBody').addEventListener('click', function (e) {
+        var btn = e.target.closest('.btn-chip');
+        if (btn && btn.getAttribute('data-code')) { openCode(btn.getAttribute('data-code')); return; }
+        var bp = e.target.closest('.btn-pattern');
+        if (bp && bp.getAttribute('data-type')) {
+          openDetail(bp.getAttribute('data-type'), bp.getAttribute('data-code'));
+          return;
+        }
+      });
+
+      document.addEventListener('keydown', function (e) {
+        if (e.key === 'Escape') {
+          var m = document.getElementById('impactModal');
+          if (m) m.classList.remove('open');
+        }
+      });
+      window.closeModal = closeModal;
+
+      function fromQuery() {
+        var c = '';
+        try { c = (new URLSearchParams(location.search).get('code') || '').trim(); } catch (err) { }
+        if (c) openCode(c.toUpperCase());
+      }
+
+      init();
+      fromQuery();
+    })();
+  </script>
+  <script src="../sidebar.js"></script>
+</body>
+
+</html>

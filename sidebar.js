@@ -28,6 +28,7 @@
      To add a future page: one entry here + one <script src> tag on that page. */
   var NAV = [
     { icon: '📊', label: 'Market State',          href: 'stage_report.html',        match: ['stage_report.html'] },
+    { icon: '🧩', label: 'Pattern',               href: 'ov2layer/intelligent.html', match: ['ov2layer/intelligent.html'] },
     { icon: '📈', label: 'Sector Rotation',       href: 'sector_rotation.html',     match: ['sector_rotation.html'] },
     { icon: '💼', label: 'Fundamental & Sentiment', href: 'fund_sentiment_main.html', match: ['fund_sentiment_main.html'] },
     { icon: '📑', label: 'EPS Trend & Revision',  href: 'eps_report.html',          match: ['eps_report.html'] },
