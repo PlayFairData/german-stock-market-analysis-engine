@@ -1,6 +1,6 @@
 {
- "date": "2026-12-10",
- "generated": "2026-12-10 20:41:42",
+ "date": "2026-12-11",
+ "generated": "2026-12-11 18:52:13",
  "schema": 1,
  "indexes": [
   "DAX",
@@ -9,23 +9,23 @@
   "SDAX"
  ],
  "counts": {
-  "BUY": 0,
+  "BUY": 1,
   "SELL": 0,
-  "HOLD": 1,
-  "INFO": 41
+  "HOLD": 0,
+  "INFO": 27
  },
  "by_index": {
   "DAX": {
    "BUY": 0,
    "SELL": 0,
-   "HOLD": 1,
-   "INFO": 19
+   "HOLD": 0,
+   "INFO": 10
   },
   "MDAX": {
    "BUY": 0,
    "SELL": 0,
    "HOLD": 0,
-   "INFO": 12
+   "INFO": 8
   },
   "PDAX": {
    "BUY": 0,
@@ -34,390 +34,264 @@
    "INFO": 2
   },
   "SDAX": {
-   "BUY": 0,
+   "BUY": 1,
    "SELL": 0,
    "HOLD": 0,
-   "INFO": 8
+   "INFO": 7
   }
  },
- "total": 42,
+ "total": 28,
  "items": [
   {
    "index": "DAX",
-   "code": "BMW",
-   "date": "2026-12-10",
+   "code": "CON",
+   "date": "2026-12-11",
    "sentiment": "INFO",
-   "news": "WDH/ROUNDUP: Audi-Werk in den USA - VW will vor Weihnachten entscheiden",
-   "link": "https://www.onvista.de/news/2026/12-10-wdh-roundup-audi-werk-in-den-usa-vw-will-vor-weihnachten-entscheiden-0-10-26590370",
-   "source": "dpa-AFX"
-  },
-  {
-   "index": "DAX",
-   "code": "DHL",
-   "date": "2026-12-10",
-   "sentiment": "INFO",
-   "news": "DHL meldet illegalen Zugriff auf interne Systeme",
-   "link": "https://www.onvista.de/news/2026/12-10-dhl-meldet-illegalen-zugriff-auf-interne-systeme-0-10-26590376",
-   "source": "dpa-AFX"
-  },
-  {
-   "index": "DAX",
-   "code": "DTE",
-   "date": "2026-12-10",
-   "sentiment": "INFO",
-   "news": "Mobilfunkfoerderung: 100 Funkmasten errichtet",
-   "link": "https://www.onvista.de/news/2026/12-10-mobilfunkfoerderung-100-funkmasten-errichtet-0-10-26589878",
-   "source": "dpa-AFX"
-  },
-  {
-   "index": "DAX",
-   "code": "HEN3",
-   "date": "2026-12-10",
-   "sentiment": "HOLD",
-   "news": "ANALYSE-FLASH: DZ Bank senkt Henkel auf 'Halten' und hebt fairen Wert 86 Euro",
-   "link": "https://www.onvista.de/news/2026/12-10-analyse-flash-dz-bank-senkt-henkel-auf-halten-und-hebt-fairen-wert-86-euro-0-10-26590244",
-   "source": "dpa-AFX"
-  },
-  {
-   "index": "DAX",
-   "code": "HOT",
-   "date": "2026-12-10",
-   "sentiment": "INFO",
-   "news": "ROUNDUP: Bundestag beschliesst neues Baurecht",
-   "link": "https://www.onvista.de/news/2026/12-10-roundup-bundestag-beschliesst-neues-baurecht-0-10-26589967",
-   "source": "dpa-AFX"
-  },
-  {
-   "index": "DAX",
-   "code": "G1A",
-   "date": "2026-12-10",
-   "sentiment": "INFO",
-   "news": "EQS-News: Korrektur der Veroeffentlichung vom 10.12.2026, 17:02",
-   "link": "https://www.onvista.de/news/2026/12-10-eqs-news-korrektur-der-veroeffentlichung-vom-10-12-2026-17-02-uhr-cet-cest-andreas-renschler-soll-neuer-aufsichtsratsvo",
+   "news": "EQS-PVR: Continental AG: Veroeffentlichung gemaess § 40 Abs. 1 WpHG mit dem Ziel der europaweiten Verbr",
+   "link": "https://www.onvista.de/news/2026/12-11-eqs-pvr-continental-ag-veroeffentlichung-gemaess-40-abs-1-wphg-mit-dem-ziel-der",
    "source": "EQS Group"
   },
   {
    "index": "DAX",
-   "code": "RHM",
-   "date": "2026-12-10",
+   "code": "DHL",
+   "date": "2026-12-11",
    "sentiment": "INFO",
-   "news": "Deutsche Piloten haben ersten Flug mit neuen F-35 absolviert",
-   "link": "https://www.onvista.de/news/2026/12-10-deutsche-piloten-haben-ersten-flug-mit-neuen-f-35-absolviert-0-10-26589877",
+   "news": "EQS-PVR: DHL AG: Veroeffentlichung gemaess § 40 Abs. 1 WpHG mit dem Ziel der europaweiten Verbreitung",
+   "link": "https://www.onvista.de/news/2026/12-11-eqs-pvr-dhl-ag-veroeffentlichung-gemaess-40-abs-1-wphg-mit-dem-ziel-der-europawei",
+   "source": "EQS Group"
+  },
+  {
+   "index": "DAX",
+   "code": "DTE",
+   "date": "2026-12-11",
+   "sentiment": "INFO",
+   "news": "EQS-DD: Deutsche Telekom AG: Jan Hofmeyr, Kauf im Rahmen einer vertraglichen Investitionsverpflichtung",
+   "link": "https://www.onvista.de/news/2026/12-11-eqs-dd-deutsche-telekom-ag-jan-hofmeyr-kauf-im-rahmen-einer-vertraglichen-invest",
+   "source": "EQS Group"
+  },
+  {
+   "index": "DAX",
+   "code": "FME",
+   "date": "2026-12-11",
+   "sentiment": "INFO",
+   "news": "ANALYSE-FLASH: DZ Bank senkt FMC auf 'Halten' nach Vorwuerfen von Viceroy",
+   "link": "https://www.onvista.de/news/2026/12-11-analyse-flash-dz-bank-senkt-fmc-auf-halten-nach-vorwuerfen-von-viceroy-0-10-26590649",
    "source": "dpa-AFX"
   },
   {
    "index": "DAX",
    "code": "RWE",
-   "date": "2026-12-10",
+   "date": "2026-12-11",
    "sentiment": "INFO",
-   "news": "Laender wollen einheitliche Strompreiszone beibehalten",
-   "link": "https://www.onvista.de/news/2026/12-10-laender-wollen-einheitliche-strompreiszone-beibehalten-0-10-26590191",
-   "source": "dpa-AFX"
-  },
-  {
-   "index": "DAX",
-   "code": "MBG",
-   "date": "2026-12-10",
-   "sentiment": "INFO",
-   "news": "Mercedes-Chefs verzichten auf bis zu 20 Prozent Jahresbonus",
-   "link": "https://www.onvista.de/news/2026/12-10-mercedes-chefs-verzichten-auf-bis-zu-20-prozent-jahresbonus-0-10-26590419",
-   "source": "dpa-AFX"
-  },
-  {
-   "index": "DAX",
-   "code": "SIE",
-   "date": "2026-12-10",
-   "sentiment": "INFO",
-   "news": "Healthineers muss Siemens-Kredite nicht vollstaendig zurueckzahlen",
-   "link": "https://www.onvista.de/news/2026/12-10-healthineers-muss-siemens-kredite-nicht-vollstaendig-zurueckzahlen-0-20-26590303",
-   "source": "Reuters"
-  },
-  {
-   "index": "DAX",
-   "code": "HNR1",
-   "date": "2026-12-10",
-   "sentiment": "INFO",
-   "news": "ROUNDUP: Munich Re erwartet 2027 weniger Gewinn - Aktie eher unauffaellig",
-   "link": "https://www.onvista.de/news/2026/12-10-roundup-munich-re-erwartet-2027-weniger-gewinn-aktie-eher-unauffaellig-0-10-26589929",
-   "source": "dpa-AFX"
-  },
-  {
-   "index": "DAX",
-   "code": "ALV",
-   "date": "2026-12-10",
-   "sentiment": "INFO",
-   "news": "WDH: dpa-AFX-Ueberblick: UNTERNEHMEN vom 10.12.2026 - 15.15 Uhr",
-   "link": "https://www.onvista.de/news/2026/12-10-wdh-dpa-afx-ueberblick-unternehmen-vom-10-12-2026-15-15-uhr-0-10-26590213",
-   "source": "dpa-AFX"
-  },
-  {
-   "index": "DAX",
-   "code": "BNR",
-   "date": "2026-12-10",
-   "sentiment": "INFO",
-   "news": "EQS-PVR: Brenntag SE: Veroeffentlichung gemaess § 40 Abs. 1 WpHG mit dem Ziel der europaweiten Verbreitung",
-   "link": "https://www.onvista.de/news/2026/12-10-eqs-pvr-brenntag-se-veroeffentlichung-gemaess-40-abs-1-wphg-mit-dem-ziel-der",
+   "news": "EQS-PVR: RWE AG: Veroeffentlichung gemaess § 40 Abs. 1 WpHG mit dem Ziel der europaweiten Verbreitung",
+   "link": "https://www.onvista.de/news/2026/12-11-eqs-pvr-rwe-ag-veroeffentlichung-gemaess-40-abs-1-wphg-mit-dem-ziel-der-europawei",
    "source": "EQS Group"
   },
   {
    "index": "DAX",
-   "code": "VNA",
-   "date": "2026-12-10",
+   "code": "SAP",
+   "date": "2026-12-11",
    "sentiment": "INFO",
-   "news": "Vonovia wechselt 2027 Finanzchef aus",
-   "link": "https://www.onvista.de/news/2026/12-10-vonovia-wechselt-2027-finanzchef-aus-0-10-26590227",
+   "news": "EQS-DD: SAP SE: Muhammad Alam, Erhalt von 444 SAP-Aktien im Rahmen der Teilnahme a",
+   "link": "https://www.onvista.de/news/2026/12-11-eqs-dd-sap-se-muhammad-alam-erhalt-von-444-sap-aktien-im-rahmen-der-teilnahme-am-sap-mitarbeiterbete",
+   "source": "EQS Group"
+  },
+  {
+   "index": "DAX",
+   "code": "SIE",
+   "date": "2026-12-11",
+   "sentiment": "INFO",
+   "news": "EQS-DD: Siemens Akti",
+   "link": "https://www.onvista.de/news/2026/12-11-eqs-dd-siemens-aktiengesellschaft-oliver-hartmann-kauf-von-siemens-aktien-im-zusammenhang-mit-siemens-aktienprogrammen-1-kauf-im-wert-von-18-173-12-eur-zum-xetra-",
+   "source": "EQS Group"
+  },
+  {
+   "index": "DAX",
+   "code": "MUV2",
+   "date": "2026-12-11",
+   "sentiment": "INFO",
+   "news": "ANALYSE-FLASH: Berenberg belaesst Munich Re auf 'Hold' - Ziel 565 Euro",
+   "link": "https://www.onvista.de/news/2026/12-11-analyse-flash-berenberg-belaesst-munich-re-auf-hold-ziel-565-euro-0-10-26590658",
    "source": "dpa-AFX"
   },
   {
    "index": "DAX",
-   "code": "BAYN",
-   "date": "2026-12-10",
+   "code": "G24",
+   "date": "2026-12-11",
    "sentiment": "INFO",
-   "news": "Streit um Bayer-Medikament Kerendia: Aerzte warnen vor Versorgungsluecke",
-   "link": "https://www.onvista.de/news/2026/12-10-streit-um-bayer-medikament-kerendia-aerzte-warnen-vor-versorgungsluecke-0-20-26590126",
-   "source": "Reuters"
+   "news": "EQS-PVR: Scout24 SE: Veroeffentlichung ueber Erwerb oder Veraeusserung eigener Aktien nach § 40 Ab",
+   "link": "https://www.onvista.de/news/2026/12-11-eqs-pvr-scout24-se-veroeffentlichung-ueber-erwerb-oder-veraeusserung-eigener-aktien-",
+   "source": "EQS Group"
   },
   {
    "index": "DAX",
    "code": "CBK",
-   "date": "2026-12-10",
+   "date": "2026-12-11",
    "sentiment": "INFO",
-   "news": "Staatsanwaltschaft fordert 13 Jahre Haft fuer Ex-Wirecard-Chef",
-   "link": "https://www.onvista.de/news/2026/12-10-staatsanwaltschaft-fordert-13-jahre-haft-fuer-ex-wirecard-chef-0-20-26590249",
+   "news": "Unicredit verschafft sich Zugriff auf Commerzbank-Mehrheit",
+   "link": "https://www.onvista.de/news/2026/12-11-unicredit-verschafft-sich-zugriff-auf-commerzbank-mehrheit-0-20-26590713",
    "source": "Reuters"
   },
   {
-   "index": "DAX",
-   "code": "DTG",
-   "date": "2026-12-10",
+   "index": "MDAX",
+   "code": "EVD",
+   "date": "2026-12-11",
    "sentiment": "INFO",
-   "news": "Mercedes-Benz: CFO-Wechsel und Verkleinerung des Vorstands",
-   "link": "https://www.onvista.de/news/2026/12-10-mercedes-benz-cfo-wechsel-und-verkleinerung-des-vorstands-0-20-26589898",
-   "source": "Reuters"
-  },
-  {
-   "index": "DAX",
-   "code": "EOAN",
-   "date": "2026-12-10",
-   "sentiment": "INFO",
-   "news": "ROUNDUP 2: Bundestag beschliesst neue Regeln fuer Wind- und Solarstrom",
-   "link": "https://www.onvista.de/news/2026/12-10-roundup-2-bundestag-beschliesst-neue-regeln-fuer-wind-und-solarstrom-0-10-26590283",
-   "source": "dpa-AFX"
-  },
-  {
-   "index": "DAX",
-   "code": "FRE",
-   "date": "2026-12-10",
-   "sentiment": "INFO",
-   "news": "Fresenius will im US-Markt fuer klinische Ernaehrung stark wachsen",
-   "link": "https://www.onvista.de/news/2026/12-10-fresenius-will-im-us-markt-fuer-klinische-ernaehrung-stark-wachsen-0-10-26590122",
-   "source": "dpa-AFX"
-  },
-  {
-   "index": "DAX",
-   "code": "SHL",
-   "date": "2026-12-10",
-   "sentiment": "INFO",
-   "news": "Healthineers muss Siemens-Kredite nicht vollstaendig zurueckzahlen",
-   "link": "https://www.onvista.de/news/2026/12-10-healthineers-muss-siemens-kredite-nicht-vollstaendig-zurueckzahlen-0-20-26590303",
-   "source": "Reuters"
+   "news": "CTS EVENTIM: Unipol Dome gewinnt Prix Versailles 2026",
+   "link": "https://www.onvista.de/news/2026/12-11-cts-eventim-unipol-dome-gewinnt-prix-versailles-2026-0-37-26590663",
+   "source": "EQS Group"
   },
   {
    "index": "MDAX",
    "code": "FRA",
-   "date": "2026-12-10",
+   "date": "2026-12-11",
    "sentiment": "INFO",
-   "news": "Hessen zahlt Kommunen am Flughafen Frankfurt weiter Laermausgleich",
-   "link": "https://www.onvista.de/news/2026/12-10-hessen-zahlt-kommunen-am-flughafen-frankfurt-weiter-laermausgleich-0-10-26590178",
+   "news": "Auto- und Luftfahrt-Aktien steigen gegen den Trend",
+   "link": "https://www.onvista.de/news/2026/12-11-aktien-im-fokus-auto-und-luftfahrt-aktien-gegen-trend-stark-oelpreise-fallen-0-10-26590864",
    "source": "dpa-AFX"
   },
   {
    "index": "MDAX",
-   "code": "SAX",
-   "date": "2026-12-10",
+   "code": "TKA",
+   "date": "2026-12-11",
    "sentiment": "INFO",
-   "news": "EQS-PVR: Stroeer SE & Co. KGaA: Veroeffentlichung gemaess § 40 Abs. 1 WpHG mit dem Ziel der europaw",
-   "link": "https://www.onvista.de/news/2026/12-10-eqs-pvr-stroeer-se-co-kgaa-veroeffentlichung-gemaess-40-abs-1-wphg-mit-dem-ziel-der",
+   "news": "thyssenkrupp nucera liefert scalum®-Elektrolyseurmodule mit insgesamt 150 MW fuer Repso",
+   "link": "https://www.onvista.de/news/2026/12-11-thyssenkrupp-nucera-liefert-scalum-elektrolyseurmodule-mit-insgesamt-150-mw-fuer-repsol-und-ena",
    "source": "EQS Group"
   },
   {
    "index": "MDAX",
    "code": "AIXA",
-   "date": "2026-12-10",
+   "date": "2026-12-11",
    "sentiment": "INFO",
-   "news": "Broadcom legt vorboerslich zu - Stimmung im Chipsektor bleibt mau",
-   "link": "https://www.onvista.de/news/2026/12-10-aktie-im-fokus-broadcom-legt-vorboerslich-zu-stimmung-im-chipsektor-bleibt-mau-0-10-26590061",
+   "news": "ROUNDUP/Aktien Frankfurt Schluss: Dax bremst die Talfahrt - Miese Wochenbilanz",
+   "link": "https://www.onvista.de/news/2026/12-11-roundup-aktien-frankfurt-schluss-dax-bremst-die-talfahrt-miese-wochenbilanz-0-10-26590940",
    "source": "dpa-AFX"
   },
   {
    "index": "MDAX",
-   "code": "FNTN",
-   "date": "2026-12-10",
-   "sentiment": "INFO",
-   "news": "EQS-NVR: freenet AG: Veroeffentlichung der Gesamtzahl der Stimmrechte nach § 41 WpHG",
-   "link": "https://www.onvista.de/news/2026/12-10-eqs-nvr-freenet-ag-veroeffentlichung-der-gesamtzahl-der-stimmrechte-nach-41-wphg-mit-dem-ziel-der",
-   "source": "EQS Group"
-  },
-  {
-   "index": "MDAX",
-   "code": "DHER",
-   "date": "2026-12-10",
-   "sentiment": "INFO",
-   "news": "EQS-PVR: Delivery Hero SE: Veroeffentlichung gemaess § 40 Abs. 1 WpHG mit dem Ziel der europaweiten V",
-   "link": "https://www.onvista.de/news/2026/12-10-eqs-pvr-delivery-hero-se-veroeffentlichung-gemaess-40-abs-1-wphg-mit-dem-ziel-der",
-   "source": "EQS Group"
-  },
-  {
-   "index": "MDAX",
    "code": "FPE3",
-   "date": "2026-12-10",
+   "date": "2026-12-11",
    "sentiment": "INFO",
-   "news": "EQS-News: Wialon reveals its GPS Hardware Manufacturers Top 10 for 2026",
-   "link": "https://www.onvista.de/news/2026/12-10-eqs-news-wialon-reveals-its-gps-hardware-manufacturers-top-10-for-2026-0-37-26590421",
-   "source": "EQS Group"
+   "news": "ROUNDUP/Aktien Europa Schluss: Verluste verringert dank Erholung in den USA",
+   "link": "https://www.onvista.de/news/2026/12-11-roundup-aktien-europa-schluss-verluste-verringert-dank-erholung-in-den-usa-0-10-26590947",
+   "source": "dpa-AFX"
   },
   {
    "index": "MDAX",
-   "code": "AMV0",
-   "date": "2026-12-10",
+   "code": "EVK",
+   "date": "2026-12-11",
    "sentiment": "INFO",
-   "news": "ROUNDUP/Aktien Frankfurt Schluss: Zins- und KI-Sorgen belasten den Dax schwer",
-   "link": "https://www.onvista.de/news/2026/12-10-roundup-aktien-frankfurt-schluss-zins-und-ki-sorgen-belasten-den-dax-schwer-0-10-26590336",
+   "news": "Evonik will Raketentreibstoff-Komponente herstellen",
+   "link": "https://www.onvista.de/news/2026/12-11-evonik-will-raketentreibstoff-komponente-herstellen-0-10-26590891",
    "source": "dpa-AFX"
   },
   {
    "index": "MDAX",
    "code": "HAG",
-   "date": "2026-12-10",
+   "date": "2026-12-11",
    "sentiment": "INFO",
-   "news": "EQS-PVR: HENSOLDT AG: Veroeffentlichung gemaess § 40 Abs. 1 WpHG mit dem Ziel der europaweiten Verbreitung",
-   "link": "https://www.onvista.de/news/2026/12-10-eqs-pvr-hensoldt-ag-veroeffentlichung-gemaess-40-abs-1-wphg-mit-dem-ziel-der",
-   "source": "EQS Group"
-  },
-  {
-   "index": "MDAX",
-   "code": "R3NK",
-   "date": "2026-12-10",
-   "sentiment": "INFO",
-   "news": "GNW-Stimmrechte: Renk Group AG: Veroeffentlichung gemaess § 40 Abs. 1 WpHG mit dem Ziel der euro",
-   "link": "https://www.onvista.de/news/2026/12-10-gnw-stimmrechte-renk-group-ag-veroeffentlichung-gemaess-40-abs-1-wphg-mit-dem-ziel-der",
+   "news": "Trump: Putin stimmt zwei zeitlich begrenzten Waffenruhen zu",
+   "link": "https://www.onvista.de/news/2026/12-11-trump-putin-stimmt-zwei-zeitlich-begrenzten-waffenruhen-zu-0-10-26590949",
    "source": "dpa-AFX"
   },
   {
    "index": "MDAX",
-   "code": "WAF",
-   "date": "2026-12-10",
+   "code": "SDF",
+   "date": "2026-12-11",
    "sentiment": "INFO",
-   "news": "EQS-PVR: S",
-   "link": "https://www.onvista.de/news/2026/12-10-eqs-pvr-siltronic-ag-veroeffentl-gem-40-abs-1-wphg-mit-d-ziel-der-europaw-verbreitung-hal-trust-wegfall-der-zurechnung-von-stimmrechten-auf-grund-einer-umstrukturierung-kei",
-   "source": "EQS Group"
-  },
-  {
-   "index": "MDAX",
-   "code": "WCH",
-   "date": "2026-12-10",
-   "sentiment": "INFO",
-   "news": "Aktien Frankfurt: Dax schwaechelt nach gutem Vortag - US-Vorgaben belasten",
-   "link": "https://www.onvista.de/news/2026/12-10-aktien-frankfurt-dax-schwaechelt-nach-gutem-vortag-us-vorgaben-belasten-0-10-26590044",
-   "source": "dpa-AFX"
-  },
-  {
-   "index": "MDAX",
-   "code": "AT1",
-   "date": "2026-12-10",
-   "sentiment": "INFO",
-   "news": "Naturschuetzer kritisieren neues Baurecht",
-   "link": "https://www.onvista.de/news/2026/12-10-naturschuetzer-kritisieren-neues-baurecht-0-10-26589760",
-   "source": "dpa-AFX"
-  },
-  {
-   "index": "SDAX",
-   "code": "KTN",
-   "date": "2026-12-10",
-   "sentiment": "INFO",
-   "news": "EQS-DD: Kontron AG: Hannes Niederhauser, Kauf",
-   "link": "https://www.onvista.de/news/2026/12-10-eqs-dd-kontron-ag-hannes-niederhauser-kauf-0-37-26589806",
+   "news": "EQS-DD: K+S Aktiengesellschaft: Carl-Albrecht Bartmer, Verkauf",
+   "link": "https://www.onvista.de/news/2026/12-11-eqs-dd-k-s-aktiengesellschaft-carl-albrecht-bartmer-verkauf-0-37-26590938",
    "source": "EQS Group"
   },
   {
    "index": "SDAX",
    "code": "1U1",
-   "date": "2026-12-10",
+   "date": "2026-12-11",
    "sentiment": "INFO",
    "news": "TAGESVORSCHAU: Termine am 11. Dezember 2026",
-   "link": "https://www.onvista.de/news/2026/12-10-tagesvorschau-termine-am-11-dezember-2026-0-10-26590327",
+   "link": "https://www.onvista.de/news/2026/12-11-tagesvorschau-termine-am-11-dezember-2026-0-10-26590525",
+   "source": "dpa-AFX"
+  },
+  {
+   "index": "SDAX",
+   "code": "LPK",
+   "date": "2026-12-11",
+   "sentiment": "INFO",
+   "news": "AKTIEN IM FOKUS 2: Halbleiter- und andere KI-Titel schwach - Finanzierungssorgen",
+   "link": "https://www.onvista.de/news/2026/12-11-aktien-im-fokus-2-halbleiter-und-andere-ki-titel-schwach-finanzierungssorgen-0-10-26590694",
+   "source": "dpa-AFX"
+  },
+  {
+   "index": "SDAX",
+   "code": "MLP",
+   "date": "2026-12-11",
+   "sentiment": "INFO",
+   "news": "MLP-Gruender Manfred Lautenschlaeger ist tot",
+   "link": "https://www.onvista.de/news/2026/12-11-mlp-gruender-manfred-lautenschlaeger-ist-tot-0-10-26590719",
    "source": "dpa-AFX"
   },
   {
    "index": "SDAX",
    "code": "PNE3",
-   "date": "2026-12-10",
+   "date": "2026-12-11",
    "sentiment": "INFO",
-   "news": "EQS-News: PNE-Gruppe erhaelt Genehmigungen fuer vier Windenergieprojekte mit rund 115 MW in Deutschland",
-   "link": "https://www.onvista.de/news/2026/12-10-eqs-news-pne-gruppe-erhaelt-genehmigungen-fuer-vier-windenergieprojekte-mit-run",
+   "news": "EQS-News: PNE begruesst die Verabschiedung der EEG-Novelle und des Netzpakets und fordert schnelle U",
+   "link": "https://www.onvista.de/news/2026/12-11-eqs-news-pne-begruesst-die-verabschiedung-der-eeg-novelle-und-des-netzpakets-und-f",
    "source": "EQS Group"
   },
   {
    "index": "SDAX",
-   "code": "ILM1",
-   "date": "2026-12-10",
+   "code": "HFG",
+   "date": "2026-12-11",
    "sentiment": "INFO",
-   "news": "EQS-NVR: Medios AG: Veroeffentlichung der Gesamtzahl der Stimmrechte nach § 41 WpHG mi",
-   "link": "https://www.onvista.de/news/2026/12-10-eqs-nvr-medios-ag-veroeffentlichung-der-gesamtzahl-der-stimmrechte-nach-41-wphg-mit-dem-ziel-der",
+   "news": "EQS-DD: HelloFresh SE: Acti",
+   "link": "https://www.onvista.de/news/2026/12-11-eqs-dd-hellofresh-se-active-ownership-fund-sicav-sif-scs-1-kauf-bestehender-put-optionspositionen-basisinstrument-de000a161408-basispreis-eur-4-40-bezugsve",
    "source": "EQS Group"
   },
   {
    "index": "SDAX",
-   "code": "BOSS",
-   "date": "2026-12-10",
+   "code": "NOEJ",
+   "date": "2026-12-11",
    "sentiment": "INFO",
-   "news": "Handelskonzern Frasers nach Hugo-Boss-Uebernahme auf Rekordkurs",
-   "link": "https://www.onvista.de/news/2026/12-10-handelskonzern-frasers-nach-hugo-boss-uebernahme-auf-rekordkurs-0-20-26589895",
-   "source": "Reuters"
+   "news": "EQS-DD: NORMA Group SE: Birgit Seeger, Kauf",
+   "link": "https://www.onvista.de/news/2026/12-11-eqs-dd-norma-group-se-birgit-seeger-kauf-0-37-26590885",
+   "source": "EQS Group"
   },
   {
    "index": "SDAX",
-   "code": "TMV",
-   "date": "2026-12-10",
-   "sentiment": "INFO",
-   "news": "Adobe truebt Stimmung im Softwaresektor",
-   "link": "https://www.onvista.de/news/2026/12-10-aktien-im-fokus-adobe-truebt-stimmung-im-softwaresektor-sap-dax-schlusslicht-0-10-26590014",
+   "code": "SPG",
+   "date": "2026-12-11",
+   "sentiment": "BUY",
+   "news": "ANALYSE-FLASH: JPMorgan hebt Ziel fuer Springer Nature auf 34 Euro - 'Overweight'",
+   "link": "https://www.onvista.de/news/2026/12-11-analyse-flash-jpmorgan-hebt-ziel-fuer-springer-nature-auf-34-euro-overweight-0-10-26590613",
    "source": "dpa-AFX"
   },
   {
    "index": "SDAX",
-   "code": "DOU",
-   "date": "2026-12-10",
+   "code": "BFSA",
+   "date": "2026-12-11",
    "sentiment": "INFO",
-   "news": "Neuer Douglas-Chef will Kette profitabler machen",
-   "link": "https://www.onvista.de/news/2026/12-10-neuer-douglas-chef-will-kette-profitabler-machen-0-20-26590021",
-   "source": "Reuters"
-  },
-  {
-   "index": "SDAX",
-   "code": "RDC",
-   "date": "2026-12-10",
-   "sentiment": "INFO",
-   "news": "EQS-News: Vielfach ausgezeichnet: Warum Millionen Menschen Shop Apotheke vertrauen.",
-   "link": "https://www.onvista.de/news/2026/12-10-eqs-news-vielfach-ausgezeichnet-warum-millionen-menschen-shop-apotheke-vertrauen-0-37-26589978",
+   "news": "EQS-AFR: Befesa S.A.: Vorabbekanntmachung ueber die Veroeffentlichung von Finanzberichten gemaes",
+   "link": "https://www.onvista.de/news/2026/12-11-eqs-afr-befesa-s-a-vorabbekanntmachung-ueber-die-veroeffentlichung-von-finanzberichten",
    "source": "EQS Group"
   },
   {
    "index": "PDAX",
-   "code": "BVB",
-   "date": "2026-12-10",
+   "code": "PCZ",
+   "date": "2026-12-11",
    "sentiment": "INFO",
-   "news": "Ein Monat Pause: BVB-Torwart Gregor Kobel am Knie operiert",
-   "link": "https://www.onvista.de/news/2026/12-10-ein-monat-pause-bvb-torwart-gregor-kobel-am-knie-operiert-0-10-26590089",
-   "source": "dpa-AFX"
+   "news": "EQS-DD: ProCredit Holding AG: Christoph Beeck, Kauf",
+   "link": "https://www.onvista.de/news/2026/12-11-eqs-dd-procredit-holding-ag-christoph-beeck-kauf-0-37-26590906",
+   "source": "EQS Group"
   },
   {
    "index": "PDAX",
-   "code": "BRNK",
-   "date": "2026-12-10",
+   "code": "NCH2",
+   "date": "2026-12-11",
    "sentiment": "INFO",
-   "news": "EQS-News: Branicks veraeussert Nahversorgungszentrum in Halle (Saale)",
-   "link": "https://www.onvista.de/news/2026/12-10-eqs-news-branicks-veraeussert-nahversorgungszentrum-in-halle-saale-0-37-26589884",
+   "news": "thyssenkrupp nucera liefert scalum®-Elektrolyseurmodule mit insgesamt 150 MW fuer Repso",
+   "link": "https://www.onvista.de/news/2026/12-11-thyssenkrupp-nucera-liefert-scalum-elektrolyseurmodule-mit-insgesamt-150-mw-fuer-repsol-und-ena",
    "source": "EQS Group"
   }
  ]

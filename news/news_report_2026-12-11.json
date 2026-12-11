@@ -1,0 +1,298 @@
+{
+ "date": "2026-12-11",
+ "generated": "2026-12-11 18:52:13",
+ "schema": 1,
+ "indexes": [
+  "DAX",
+  "MDAX",
+  "PDAX",
+  "SDAX"
+ ],
+ "counts": {
+  "BUY": 1,
+  "SELL": 0,
+  "HOLD": 0,
+  "INFO": 27
+ },
+ "by_index": {
+  "DAX": {
+   "BUY": 0,
+   "SELL": 0,
+   "HOLD": 0,
+   "INFO": 10
+  },
+  "MDAX": {
+   "BUY": 0,
+   "SELL": 0,
+   "HOLD": 0,
+   "INFO": 8
+  },
+  "PDAX": {
+   "BUY": 0,
+   "SELL": 0,
+   "HOLD": 0,
+   "INFO": 2
+  },
+  "SDAX": {
+   "BUY": 1,
+   "SELL": 0,
+   "HOLD": 0,
+   "INFO": 7
+  }
+ },
+ "total": 28,
+ "items": [
+  {
+   "index": "DAX",
+   "code": "CON",
+   "date": "2026-12-11",
+   "sentiment": "INFO",
+   "news": "EQS-PVR: Continental AG: Veroeffentlichung gemaess § 40 Abs. 1 WpHG mit dem Ziel der europaweiten Verbr",
+   "link": "https://www.onvista.de/news/2026/12-11-eqs-pvr-continental-ag-veroeffentlichung-gemaess-40-abs-1-wphg-mit-dem-ziel-der",
+   "source": "EQS Group"
+  },
+  {
+   "index": "DAX",
+   "code": "DHL",
+   "date": "2026-12-11",
+   "sentiment": "INFO",
+   "news": "EQS-PVR: DHL AG: Veroeffentlichung gemaess § 40 Abs. 1 WpHG mit dem Ziel der europaweiten Verbreitung",
+   "link": "https://www.onvista.de/news/2026/12-11-eqs-pvr-dhl-ag-veroeffentlichung-gemaess-40-abs-1-wphg-mit-dem-ziel-der-europawei",
+   "source": "EQS Group"
+  },
+  {
+   "index": "DAX",
+   "code": "DTE",
+   "date": "2026-12-11",
+   "sentiment": "INFO",
+   "news": "EQS-DD: Deutsche Telekom AG: Jan Hofmeyr, Kauf im Rahmen einer vertraglichen Investitionsverpflichtung",
+   "link": "https://www.onvista.de/news/2026/12-11-eqs-dd-deutsche-telekom-ag-jan-hofmeyr-kauf-im-rahmen-einer-vertraglichen-invest",
+   "source": "EQS Group"
+  },
+  {
+   "index": "DAX",
+   "code": "FME",
+   "date": "2026-12-11",
+   "sentiment": "INFO",
+   "news": "ANALYSE-FLASH: DZ Bank senkt FMC auf 'Halten' nach Vorwuerfen von Viceroy",
+   "link": "https://www.onvista.de/news/2026/12-11-analyse-flash-dz-bank-senkt-fmc-auf-halten-nach-vorwuerfen-von-viceroy-0-10-26590649",
+   "source": "dpa-AFX"
+  },
+  {
+   "index": "DAX",
+   "code": "RWE",
+   "date": "2026-12-11",
+   "sentiment": "INFO",
+   "news": "EQS-PVR: RWE AG: Veroeffentlichung gemaess § 40 Abs. 1 WpHG mit dem Ziel der europaweiten Verbreitung",
+   "link": "https://www.onvista.de/news/2026/12-11-eqs-pvr-rwe-ag-veroeffentlichung-gemaess-40-abs-1-wphg-mit-dem-ziel-der-europawei",
+   "source": "EQS Group"
+  },
+  {
+   "index": "DAX",
+   "code": "SAP",
+   "date": "2026-12-11",
+   "sentiment": "INFO",
+   "news": "EQS-DD: SAP SE: Muhammad Alam, Erhalt von 444 SAP-Aktien im Rahmen der Teilnahme a",
+   "link": "https://www.onvista.de/news/2026/12-11-eqs-dd-sap-se-muhammad-alam-erhalt-von-444-sap-aktien-im-rahmen-der-teilnahme-am-sap-mitarbeiterbete",
+   "source": "EQS Group"
+  },
+  {
+   "index": "DAX",
+   "code": "SIE",
+   "date": "2026-12-11",
+   "sentiment": "INFO",
+   "news": "EQS-DD: Siemens Akti",
+   "link": "https://www.onvista.de/news/2026/12-11-eqs-dd-siemens-aktiengesellschaft-oliver-hartmann-kauf-von-siemens-aktien-im-zusammenhang-mit-siemens-aktienprogrammen-1-kauf-im-wert-von-18-173-12-eur-zum-xetra-",
+   "source": "EQS Group"
+  },
+  {
+   "index": "DAX",
+   "code": "MUV2",
+   "date": "2026-12-11",
+   "sentiment": "INFO",
+   "news": "ANALYSE-FLASH: Berenberg belaesst Munich Re auf 'Hold' - Ziel 565 Euro",
+   "link": "https://www.onvista.de/news/2026/12-11-analyse-flash-berenberg-belaesst-munich-re-auf-hold-ziel-565-euro-0-10-26590658",
+   "source": "dpa-AFX"
+  },
+  {
+   "index": "DAX",
+   "code": "G24",
+   "date": "2026-12-11",
+   "sentiment": "INFO",
+   "news": "EQS-PVR: Scout24 SE: Veroeffentlichung ueber Erwerb oder Veraeusserung eigener Aktien nach § 40 Ab",
+   "link": "https://www.onvista.de/news/2026/12-11-eqs-pvr-scout24-se-veroeffentlichung-ueber-erwerb-oder-veraeusserung-eigener-aktien-",
+   "source": "EQS Group"
+  },
+  {
+   "index": "DAX",
+   "code": "CBK",
+   "date": "2026-12-11",
+   "sentiment": "INFO",
+   "news": "Unicredit verschafft sich Zugriff auf Commerzbank-Mehrheit",
+   "link": "https://www.onvista.de/news/2026/12-11-unicredit-verschafft-sich-zugriff-auf-commerzbank-mehrheit-0-20-26590713",
+   "source": "Reuters"
+  },
+  {
+   "index": "MDAX",
+   "code": "EVD",
+   "date": "2026-12-11",
+   "sentiment": "INFO",
+   "news": "CTS EVENTIM: Unipol Dome gewinnt Prix Versailles 2026",
+   "link": "https://www.onvista.de/news/2026/12-11-cts-eventim-unipol-dome-gewinnt-prix-versailles-2026-0-37-26590663",
+   "source": "EQS Group"
+  },
+  {
+   "index": "MDAX",
+   "code": "FRA",
+   "date": "2026-12-11",
+   "sentiment": "INFO",
+   "news": "Auto- und Luftfahrt-Aktien steigen gegen den Trend",
+   "link": "https://www.onvista.de/news/2026/12-11-aktien-im-fokus-auto-und-luftfahrt-aktien-gegen-trend-stark-oelpreise-fallen-0-10-26590864",
+   "source": "dpa-AFX"
+  },
+  {
+   "index": "MDAX",
+   "code": "TKA",
+   "date": "2026-12-11",
+   "sentiment": "INFO",
+   "news": "thyssenkrupp nucera liefert scalum®-Elektrolyseurmodule mit insgesamt 150 MW fuer Repso",
+   "link": "https://www.onvista.de/news/2026/12-11-thyssenkrupp-nucera-liefert-scalum-elektrolyseurmodule-mit-insgesamt-150-mw-fuer-repsol-und-ena",
+   "source": "EQS Group"
+  },
+  {
+   "index": "MDAX",
+   "code": "AIXA",
+   "date": "2026-12-11",
+   "sentiment": "INFO",
+   "news": "ROUNDUP/Aktien Frankfurt Schluss: Dax bremst die Talfahrt - Miese Wochenbilanz",
+   "link": "https://www.onvista.de/news/2026/12-11-roundup-aktien-frankfurt-schluss-dax-bremst-die-talfahrt-miese-wochenbilanz-0-10-26590940",
+   "source": "dpa-AFX"
+  },
+  {
+   "index": "MDAX",
+   "code": "FPE3",
+   "date": "2026-12-11",
+   "sentiment": "INFO",
+   "news": "ROUNDUP/Aktien Europa Schluss: Verluste verringert dank Erholung in den USA",
+   "link": "https://www.onvista.de/news/2026/12-11-roundup-aktien-europa-schluss-verluste-verringert-dank-erholung-in-den-usa-0-10-26590947",
+   "source": "dpa-AFX"
+  },
+  {
+   "index": "MDAX",
+   "code": "EVK",
+   "date": "2026-12-11",
+   "sentiment": "INFO",
+   "news": "Evonik will Raketentreibstoff-Komponente herstellen",
+   "link": "https://www.onvista.de/news/2026/12-11-evonik-will-raketentreibstoff-komponente-herstellen-0-10-26590891",
+   "source": "dpa-AFX"
+  },
+  {
+   "index": "MDAX",
+   "code": "HAG",
+   "date": "2026-12-11",
+   "sentiment": "INFO",
+   "news": "Trump: Putin stimmt zwei zeitlich begrenzten Waffenruhen zu",
+   "link": "https://www.onvista.de/news/2026/12-11-trump-putin-stimmt-zwei-zeitlich-begrenzten-waffenruhen-zu-0-10-26590949",
+   "source": "dpa-AFX"
+  },
+  {
+   "index": "MDAX",
+   "code": "SDF",
+   "date": "2026-12-11",
+   "sentiment": "INFO",
+   "news": "EQS-DD: K+S Aktiengesellschaft: Carl-Albrecht Bartmer, Verkauf",
+   "link": "https://www.onvista.de/news/2026/12-11-eqs-dd-k-s-aktiengesellschaft-carl-albrecht-bartmer-verkauf-0-37-26590938",
+   "source": "EQS Group"
+  },
+  {
+   "index": "SDAX",
+   "code": "1U1",
+   "date": "2026-12-11",
+   "sentiment": "INFO",
+   "news": "TAGESVORSCHAU: Termine am 11. Dezember 2026",
+   "link": "https://www.onvista.de/news/2026/12-11-tagesvorschau-termine-am-11-dezember-2026-0-10-26590525",
+   "source": "dpa-AFX"
+  },
+  {
+   "index": "SDAX",
+   "code": "LPK",
+   "date": "2026-12-11",
+   "sentiment": "INFO",
+   "news": "AKTIEN IM FOKUS 2: Halbleiter- und andere KI-Titel schwach - Finanzierungssorgen",
+   "link": "https://www.onvista.de/news/2026/12-11-aktien-im-fokus-2-halbleiter-und-andere-ki-titel-schwach-finanzierungssorgen-0-10-26590694",
+   "source": "dpa-AFX"
+  },
+  {
+   "index": "SDAX",
+   "code": "MLP",
+   "date": "2026-12-11",
+   "sentiment": "INFO",
+   "news": "MLP-Gruender Manfred Lautenschlaeger ist tot",
+   "link": "https://www.onvista.de/news/2026/12-11-mlp-gruender-manfred-lautenschlaeger-ist-tot-0-10-26590719",
+   "source": "dpa-AFX"
+  },
+  {
+   "index": "SDAX",
+   "code": "PNE3",
+   "date": "2026-12-11",
+   "sentiment": "INFO",
+   "news": "EQS-News: PNE begruesst die Verabschiedung der EEG-Novelle und des Netzpakets und fordert schnelle U",
+   "link": "https://www.onvista.de/news/2026/12-11-eqs-news-pne-begruesst-die-verabschiedung-der-eeg-novelle-und-des-netzpakets-und-f",
+   "source": "EQS Group"
+  },
+  {
+   "index": "SDAX",
+   "code": "HFG",
+   "date": "2026-12-11",
+   "sentiment": "INFO",
+   "news": "EQS-DD: HelloFresh SE: Acti",
+   "link": "https://www.onvista.de/news/2026/12-11-eqs-dd-hellofresh-se-active-ownership-fund-sicav-sif-scs-1-kauf-bestehender-put-optionspositionen-basisinstrument-de000a161408-basispreis-eur-4-40-bezugsve",
+   "source": "EQS Group"
+  },
+  {
+   "index": "SDAX",
+   "code": "NOEJ",
+   "date": "2026-12-11",
+   "sentiment": "INFO",
+   "news": "EQS-DD: NORMA Group SE: Birgit Seeger, Kauf",
+   "link": "https://www.onvista.de/news/2026/12-11-eqs-dd-norma-group-se-birgit-seeger-kauf-0-37-26590885",
+   "source": "EQS Group"
+  },
+  {
+   "index": "SDAX",
+   "code": "SPG",
+   "date": "2026-12-11",
+   "sentiment": "BUY",
+   "news": "ANALYSE-FLASH: JPMorgan hebt Ziel fuer Springer Nature auf 34 Euro - 'Overweight'",
+   "link": "https://www.onvista.de/news/2026/12-11-analyse-flash-jpmorgan-hebt-ziel-fuer-springer-nature-auf-34-euro-overweight-0-10-26590613",
+   "source": "dpa-AFX"
+  },
+  {
+   "index": "SDAX",
+   "code": "BFSA",
+   "date": "2026-12-11",
+   "sentiment": "INFO",
+   "news": "EQS-AFR: Befesa S.A.: Vorabbekanntmachung ueber die Veroeffentlichung von Finanzberichten gemaes",
+   "link": "https://www.onvista.de/news/2026/12-11-eqs-afr-befesa-s-a-vorabbekanntmachung-ueber-die-veroeffentlichung-von-finanzberichten",
+   "source": "EQS Group"
+  },
+  {
+   "index": "PDAX",
+   "code": "PCZ",
+   "date": "2026-12-11",
+   "sentiment": "INFO",
+   "news": "EQS-DD: ProCredit Holding AG: Christoph Beeck, Kauf",
+   "link": "https://www.onvista.de/news/2026/12-11-eqs-dd-procredit-holding-ag-christoph-beeck-kauf-0-37-26590906",
+   "source": "EQS Group"
+  },
+  {
+   "index": "PDAX",
+   "code": "NCH2",
+   "date": "2026-12-11",
+   "sentiment": "INFO",
+   "news": "thyssenkrupp nucera liefert scalum®-Elektrolyseurmodule mit insgesamt 150 MW fuer Repso",
+   "link": "https://www.onvista.de/news/2026/12-11-thyssenkrupp-nucera-liefert-scalum-elektrolyseurmodule-mit-insgesamt-150-mw-fuer-repsol-und-ena",
+   "source": "EQS Group"
+  }
+ ]
+}
