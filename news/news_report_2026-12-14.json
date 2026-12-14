@@ -1,0 +1,424 @@
+{
+ "date": "2026-12-14",
+ "generated": "2026-12-14 19:06:42",
+ "schema": 1,
+ "indexes": [
+  "DAX",
+  "MDAX",
+  "PDAX",
+  "SDAX"
+ ],
+ "counts": {
+  "BUY": 1,
+  "SELL": 1,
+  "HOLD": 0,
+  "INFO": 40
+ },
+ "by_index": {
+  "DAX": {
+   "BUY": 0,
+   "SELL": 0,
+   "HOLD": 0,
+   "INFO": 22
+  },
+  "MDAX": {
+   "BUY": 1,
+   "SELL": 0,
+   "HOLD": 0,
+   "INFO": 12
+  },
+  "PDAX": {
+   "BUY": 0,
+   "SELL": 0,
+   "HOLD": 0,
+   "INFO": 2
+  },
+  "SDAX": {
+   "BUY": 0,
+   "SELL": 1,
+   "HOLD": 0,
+   "INFO": 4
+  }
+ },
+ "total": 42,
+ "items": [
+  {
+   "index": "DAX",
+   "code": "DBK",
+   "date": "2026-12-14",
+   "sentiment": "INFO",
+   "news": "ANALYSE-FLASH: Deutsche Bank senkt Danone auf 'Sell' - Ziel hoch auf 60 Euro",
+   "link": "https://www.onvista.de/news/2026/12-14-analyse-flash-deutsche-bank-senkt-danone-auf-sell-ziel-hoch-auf-60-euro-0-10-26591738",
+   "source": "dpa-AFX"
+  },
+  {
+   "index": "DAX",
+   "code": "BEI",
+   "date": "2026-12-14",
+   "sentiment": "INFO",
+   "news": "EQS-CMS: Beiersdorf Aktiengesellsc",
+   "link": "https://www.onvista.de/news/2026/12-14-eqs-cms-beiersdorf-aktiengesellschaft-bekanntmachung-gemaess-art-5-abs-1-lit-b-der-verordnung-eu-nr-596-2014-und-art-2-abs-2-und-3-der-delegierten-v",
+   "source": "EQS Group"
+  },
+  {
+   "index": "DAX",
+   "code": "CON",
+   "date": "2026-12-14",
+   "sentiment": "INFO",
+   "news": "Continental naehern sich Jahreshoch - Jefferies-Favorit fuer 2027",
+   "link": "https://www.onvista.de/news/2026/12-14-aktie-im-fokus-continental-naehern-sich-jahreshoch-jefferies-favorit-fuer-2027-0-10-26591698",
+   "source": "dpa-AFX"
+  },
+  {
+   "index": "DAX",
+   "code": "DHL",
+   "date": "2026-12-14",
+   "sentiment": "INFO",
+   "news": "EQS-CMS: DHL AG: Veroeffentlichung einer Kapitalmarktinformation",
+   "link": "https://www.onvista.de/news/2026/12-14-eqs-cms-dhl-ag-veroeffentlichung-einer-kapitalmarktinformation-0-37-26591660",
+   "source": "EQS Group"
+  },
+  {
+   "index": "DAX",
+   "code": "DTE",
+   "date": "2026-12-14",
+   "sentiment": "INFO",
+   "news": "Telekom schaltet KI-Assistenten in Handytelefonate",
+   "link": "https://www.onvista.de/news/2026/12-14-telekom-schaltet-ki-assistenten-in-handytelefonate-0-10-26591536",
+   "source": "dpa-AFX"
+  },
+  {
+   "index": "DAX",
+   "code": "FME",
+   "date": "2026-12-14",
+   "sentiment": "INFO",
+   "news": "dpa-AFX-Ueberblick: UNTERNEHMEN vom 14.12.2026 - 15.15 Uhr",
+   "link": "https://www.onvista.de/news/2026/12-14-dpa-afx-ueberblick-unternehmen-vom-14-12-2026-15-15-uhr-0-10-26591920",
+   "source": "dpa-AFX"
+  },
+  {
+   "index": "DAX",
+   "code": "G1A",
+   "date": "2026-12-14",
+   "sentiment": "INFO",
+   "news": "EQS-CMS: GEA Group Aktiengesellschaft: Veroeffentlichung einer Kapitalmarktinformation",
+   "link": "https://www.onvista.de/news/2026/12-14-eqs-cms-gea-group-aktiengesellschaft-veroeffentlichung-einer-kapitalmarktinformation-0-37-265918",
+   "source": "EQS Group"
+  },
+  {
+   "index": "DAX",
+   "code": "RWE",
+   "date": "2026-12-14",
+   "sentiment": "INFO",
+   "news": "EQS-DD: RWE AG: Ute Gerbaulet, Kauf",
+   "link": "https://www.onvista.de/news/2026/12-14-eqs-dd-rwe-ag-ute-gerbaulet-kauf-0-37-26591821",
+   "source": "EQS Group"
+  },
+  {
+   "index": "DAX",
+   "code": "SAP",
+   "date": "2026-12-14",
+   "sentiment": "INFO",
+   "news": "Medien: SAP meldet Rekordzahl von Sicherheitshinweisen",
+   "link": "https://www.onvista.de/news/2026/12-14-medien-sap-meldet-rekordzahl-von-sicherheitshinweisen-0-20-26591851",
+   "source": "Reuters"
+  },
+  {
+   "index": "DAX",
+   "code": "SIE",
+   "date": "2026-12-14",
+   "sentiment": "INFO",
+   "news": "EQS-CMS: Siemens Healthineers AG: Veroeffentlichung einer Kapitalmarktinformation",
+   "link": "https://www.onvista.de/news/2026/12-14-eqs-cms-siemens-healthineers-ag-veroeffentlichung-einer-kapitalmarktinformation-0-37-26592030",
+   "source": "EQS Group"
+  },
+  {
+   "index": "DAX",
+   "code": "MUV2",
+   "date": "2026-12-14",
+   "sentiment": "INFO",
+   "news": "EQS-PVR: Muenchener Rueckversicheru",
+   "link": "https://www.onvista.de/news/2026/12-14-eqs-pvr-muenchener-rueckversicherungs-gesellschaft-aktiengesellschaft-in-muenchen-veroeffentlichung-ueber-erwerb-oder-veraeusserung-eigener-aktien-",
+   "source": "EQS Group"
+  },
+  {
+   "index": "DAX",
+   "code": "G24",
+   "date": "2026-12-14",
+   "sentiment": "INFO",
+   "news": "EQS-PVR: Scout24 SE: Veroeffentlichung gemaess § 40 Abs. 1 WpHG mit dem Ziel der europaweiten Verbreitung",
+   "link": "https://www.onvista.de/news/2026/12-14-eqs-pvr-scout24-se-veroeffentlichung-gemaess-40-abs-1-wphg-mit-dem-ziel-der-e",
+   "source": "EQS Group"
+  },
+  {
+   "index": "DAX",
+   "code": "ADS",
+   "date": "2026-12-14",
+   "sentiment": "INFO",
+   "news": "Adidas erweitert Vorstand um IT-Chef",
+   "link": "https://www.onvista.de/news/2026/12-14-adidas-erweitert-vorstand-um-it-chef-0-20-26592018",
+   "source": "Reuters"
+  },
+  {
+   "index": "DAX",
+   "code": "BAS",
+   "date": "2026-12-14",
+   "sentiment": "INFO",
+   "news": "EQS-CMS: BASF SE: Veroeffentlichung einer Kapitalmarktinformation",
+   "link": "https://www.onvista.de/news/2026/12-14-eqs-cms-basf-se-veroeffentlichung-einer-kapitalmarktinformation-0-37-26591897",
+   "source": "EQS Group"
+  },
+  {
+   "index": "DAX",
+   "code": "BAYN",
+   "date": "2026-12-14",
+   "sentiment": "INFO",
+   "news": "ROUNDUP/Aktien Frankfurt Schluss: Dax nur wenig erholt vor Zinsentscheidungen",
+   "link": "https://www.onvista.de/news/2026/12-14-roundup-aktien-frankfurt-schluss-dax-nur-wenig-erholt-vor-zinsentscheidungen-0-10-26592045",
+   "source": "dpa-AFX"
+  },
+  {
+   "index": "DAX",
+   "code": "DTG",
+   "date": "2026-12-14",
+   "sentiment": "INFO",
+   "news": "Autobauer weiter erholt mit positivem Barclays-Ausblick",
+   "link": "https://www.onvista.de/news/2026/12-14-aktien-im-fokus-autobauer-weiter-erholt-mit-positivem-barclays-ausblick-0-10-26591856",
+   "source": "dpa-AFX"
+  },
+  {
+   "index": "DAX",
+   "code": "EOAN",
+   "date": "2026-12-14",
+   "sentiment": "INFO",
+   "news": "Aktien Frankfurt: Gewinne vor wichtigen Zinsentscheidungen",
+   "link": "https://www.onvista.de/news/2026/12-14-aktien-frankfurt-gewinne-vor-wichtigen-zinsentscheidungen-0-10-26591909",
+   "source": "dpa-AFX"
+  },
+  {
+   "index": "DAX",
+   "code": "ENR",
+   "date": "2026-12-14",
+   "sentiment": "INFO",
+   "news": "ROUNDUP: Frankfurter Versorger steigt aus der Kohle aus - mit Gas",
+   "link": "https://www.onvista.de/news/2026/12-14-roundup-frankfurter-versorger-steigt-aus-der-kohle-aus-mit-gas-0-10-26591975",
+   "source": "dpa-AFX"
+  },
+  {
+   "index": "DAX",
+   "code": "SHL",
+   "date": "2026-12-14",
+   "sentiment": "INFO",
+   "news": "EQS-CMS: Siemens Healthineers AG: Veroeffentlichung einer Kapitalmarktinformation",
+   "link": "https://www.onvista.de/news/2026/12-14-eqs-cms-siemens-healthineers-ag-veroeffentlichung-einer-kapitalmarktinformation-0-37-26592030",
+   "source": "EQS Group"
+  },
+  {
+   "index": "DAX",
+   "code": "SY1",
+   "date": "2026-12-14",
+   "sentiment": "INFO",
+   "news": "EQS-PVR: Symrise AG: Veroeffentlichung gemaess § 40 Abs. 1 WpHG mit dem Ziel der europaweiten Verbreitung",
+   "link": "https://www.onvista.de/news/2026/12-14-eqs-pvr-symrise-ag-veroeffentlichung-gemaess-40-abs-1-wphg-mit-dem-ziel-der-e",
+   "source": "EQS Group"
+  },
+  {
+   "index": "DAX",
+   "code": "ZAL",
+   "date": "2026-12-14",
+   "sentiment": "INFO",
+   "news": "EQS-DD: Zalando SE: Dr. Astrid Arndt, Erwerb von 3857 Aktien durc",
+   "link": "https://www.onvista.de/news/2026/12-14-eqs-dd-zalando-se-dr-astrid-arndt-erwerb-von-3857-aktien-durch-ausuebung-von-virtuellen-performance-shares-aus-dem-za",
+   "source": "EQS Group"
+  },
+  {
+   "index": "DAX",
+   "code": "AIR",
+   "date": "2026-12-14",
+   "sentiment": "INFO",
+   "news": "'Spiegel': Bund bestellt Bombardier-Regierungsjets fuer 595 Millionen Euro",
+   "link": "https://www.onvista.de/news/2026/12-14-spiegel-bund-bestellt-bombardier-regierungsjets-fuer-595-millionen-euro-0-10-26591998",
+   "source": "dpa-AFX"
+  },
+  {
+   "index": "MDAX",
+   "code": "EVD",
+   "date": "2026-12-14",
+   "sentiment": "INFO",
+   "news": "CTS EVENTIM und Google bauen Partnerschaft aus: Live Events mit Gemini entdecken",
+   "link": "https://www.onvista.de/news/2026/12-14-cts-eventim-und-google-bauen-partnerschaft-aus-live-events-mit-gemini-entdecken-0-37-26591788",
+   "source": "EQS Group"
+  },
+  {
+   "index": "MDAX",
+   "code": "ELG",
+   "date": "2026-12-14",
+   "sentiment": "INFO",
+   "news": "EQS-News: Proven Today. Ready for Tomorrow: E",
+   "link": "https://www.onvista.de/news/2026/12-14-eqs-news-proven-today-ready-for-tomorrow-elmos-semiconductor-se-zeigt-zukunftsweisende-technologien-fuer-mobilitaet-und-robotik-waehrend-",
+   "source": "EQS Group"
+  },
+  {
+   "index": "MDAX",
+   "code": "FRA",
+   "date": "2026-12-14",
+   "sentiment": "INFO",
+   "news": "DLR-Studie: Regionalflughaefen koennen mehr",
+   "link": "https://www.onvista.de/news/2026/12-14-dlr-studie-regionalflughaefen-koennen-mehr-0-10-26591558",
+   "source": "dpa-AFX"
+  },
+  {
+   "index": "MDAX",
+   "code": "DEZ",
+   "date": "2026-12-14",
+   "sentiment": "INFO",
+   "news": "EQS-DD: Deutz AG: Dr. Sebastian C. Schulte, Kauf",
+   "link": "https://www.onvista.de/news/2026/12-14-eqs-dd-deutz-ag-dr-sebastian-c-schulte-kauf-0-37-26591835",
+   "source": "EQS Group"
+  },
+  {
+   "index": "MDAX",
+   "code": "TKA",
+   "date": "2026-12-14",
+   "sentiment": "INFO",
+   "news": "Anthropic und SpaceX ueberstrahlen Boersengangs-Jahr",
+   "link": "https://www.onvista.de/news/2026/12-14-anthropic-und-spacex-ueberstrahlen-boersengangs-jahr-deutschland-hofft-auf-2027-0-20-26591863",
+   "source": "Reuters"
+  },
+  {
+   "index": "MDAX",
+   "code": "LHA",
+   "date": "2026-12-14",
+   "sentiment": "INFO",
+   "news": "Boeing und GE erleiden Rueckschlag bei 777X-Triebwerk",
+   "link": "https://www.onvista.de/news/2026/12-14-boeing-und-ge-erleiden-rueckschlag-bei-777x-triebwerk-aktien-sacken-ab-0-10-26591972",
+   "source": "dpa-AFX"
+  },
+  {
+   "index": "MDAX",
+   "code": "FPE3",
+   "date": "2026-12-14",
+   "sentiment": "INFO",
+   "news": "Schwesig raet zu Gelassenheit in SPD-Fuehrungsdebatte",
+   "link": "https://www.onvista.de/news/2026/12-14-schwesig-raet-zu-gelassenheit-in-spd-fuehrungsdebatte-0-10-26592047",
+   "source": "dpa-AFX"
+  },
+  {
+   "index": "MDAX",
+   "code": "FTK",
+   "date": "2026-12-14",
+   "sentiment": "INFO",
+   "news": "EQS-CMS: flatexDEGIRO SE: Veroeffentlichung einer Kapitalmarktinformation",
+   "link": "https://www.onvista.de/news/2026/12-14-eqs-cms-flatexdegiro-se-veroeffentlichung-einer-kapitalmarktinformation-0-37-26591686",
+   "source": "EQS Group"
+  },
+  {
+   "index": "MDAX",
+   "code": "HAG",
+   "date": "2026-12-14",
+   "sentiment": "INFO",
+   "news": "EQS-PVR: HENSOLDT AG: Veroeffentlichung gemaess § 40 Abs. 1 WpHG mit dem Ziel der europaweiten Verbreitung",
+   "link": "https://www.onvista.de/news/2026/12-14-eqs-pvr-hensoldt-ag-veroeffentlichung-gemaess-40-abs-1-wphg-mit-dem-ziel-der",
+   "source": "EQS Group"
+  },
+  {
+   "index": "MDAX",
+   "code": "SDF",
+   "date": "2026-12-14",
+   "sentiment": "INFO",
+   "news": "EQS-PVR: K+S Aktiengesellschaft: Veroeffentlichung gemaess § 40 Abs. 1 WpHG mit dem Ziel der eu",
+   "link": "https://www.onvista.de/news/2026/12-14-eqs-pvr-k-s-aktiengesellschaft-veroeffentlichung-gemaess-40-abs-1-wphg-mit-dem-ziel-der",
+   "source": "EQS Group"
+  },
+  {
+   "index": "MDAX",
+   "code": "R3NK",
+   "date": "2026-12-14",
+   "sentiment": "BUY",
+   "news": "GNW-DD: Renk Group AG: Dr. Alexander Sagel, Kauf",
+   "link": "https://www.onvista.de/news/2026/12-14-gnw-dd-renk-group-ag-dr-alexander-sagel-kauf-0-10-26591763",
+   "source": "dpa-AFX"
+  },
+  {
+   "index": "MDAX",
+   "code": "TUI1",
+   "date": "2026-12-14",
+   "sentiment": "INFO",
+   "news": "Tui: Antalya bei Sommerbuchungen vor Mallorca",
+   "link": "https://www.onvista.de/news/2026/12-14-tui-antalya-bei-sommerbuchungen-vor-mallorca-0-10-26591825",
+   "source": "dpa-AFX"
+  },
+  {
+   "index": "MDAX",
+   "code": "AT1",
+   "date": "2026-12-14",
+   "sentiment": "INFO",
+   "news": "ROUNDUP: Kommission empfiehlt Bussgeld nur bei stark ueberhoehter Miete",
+   "link": "https://www.onvista.de/news/2026/12-14-roundup-kommission-empfiehlt-bussgeld-nur-bei-stark-ueberhoehter-miete-0-10-26591743",
+   "source": "dpa-AFX"
+  },
+  {
+   "index": "SDAX",
+   "code": "AFX",
+   "date": "2026-12-14",
+   "sentiment": "SELL",
+   "news": "ANALYSE-FLASH: Bernstein senkt Carl Zeiss Meditec auf 'Underperform'",
+   "link": "https://www.onvista.de/news/2026/12-14-analyse-flash-bernstein-senkt-carl-zeiss-meditec-auf-underperform-0-10-26591719",
+   "source": "dpa-AFX"
+  },
+  {
+   "index": "SDAX",
+   "code": "CWC",
+   "date": "2026-12-14",
+   "sentiment": "INFO",
+   "news": "EQS-CMS: CEWE Stiftung & Co. KGaA: Veroeffentlichung einer Kapitalmarktinformation",
+   "link": "https://www.onvista.de/news/2026/12-14-eqs-cms-cewe-stiftung-co-kgaa-veroeffentlichung-einer-kapitalmarktinformation-0-37-26591710",
+   "source": "EQS Group"
+  },
+  {
+   "index": "SDAX",
+   "code": "DUE",
+   "date": "2026-12-14",
+   "sentiment": "INFO",
+   "news": "EQS-DD: Duerr Aktiengesellschaft: Dr. Lars Friedrich, Kauf",
+   "link": "https://www.onvista.de/news/2026/12-14-eqs-dd-duerr-aktiengesellschaft-dr-lars-friedrich-kauf-0-37-26591769",
+   "source": "EQS Group"
+  },
+  {
+   "index": "SDAX",
+   "code": "ILM1",
+   "date": "2026-12-14",
+   "sentiment": "INFO",
+   "news": "EQS-PVR: Medios AG: Veroeffentlichung ueber Erwerb oder Veraeusserung eigener Aktien nach § 40 Abs.",
+   "link": "https://www.onvista.de/news/2026/12-14-eqs-pvr-medios-ag-veroeffentlichung-ueber-erwerb-oder-veraeusserung-eigener-aktien-",
+   "source": "EQS Group"
+  },
+  {
+   "index": "SDAX",
+   "code": "DOU",
+   "date": "2026-12-14",
+   "sentiment": "INFO",
+   "news": "EQS-DD: Douglas AG: Jean-Marc Bellaiche, Kauf",
+   "link": "https://www.onvista.de/news/2026/12-14-eqs-dd-douglas-ag-jean-marc-bellaiche-kauf-0-37-26591866",
+   "source": "EQS Group"
+  },
+  {
+   "index": "PDAX",
+   "code": "BVB",
+   "date": "2026-12-14",
+   "sentiment": "INFO",
+   "news": "Matthaeus: BVB sollte selbstbewusst Meistertitel anstreben",
+   "link": "https://www.onvista.de/news/2026/12-14-matthaeus-bvb-sollte-selbstbewusst-meistertitel-anstreben-0-10-26591523",
+   "source": "dpa-AFX"
+  },
+  {
+   "index": "PDAX",
+   "code": "TTK",
+   "date": "2026-12-14",
+   "sentiment": "INFO",
+   "news": "EQS-AFR: TAKKT AG: Vorabbekanntmachung ueber die Veroeffentlichung von Finanzberichten gemaess §§",
+   "link": "https://www.onvista.de/news/2026/12-14-eqs-afr-takkt-ag-vorabbekanntmachung-ueber-die-veroeffentlichung-von-finanzberichten",
+   "source": "EQS Group"
+  }
+ ]
+}

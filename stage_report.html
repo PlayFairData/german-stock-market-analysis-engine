@@ -296,6 +296,7 @@ document.addEventListener('keydown', function (e) {
             ['POS', 'pos/pos_s_' + n + '.html']];
   }
   function indexChartLinks(idx) {
+    if (isExp(idx)) return [];   // PDAX / CDAX are pseudo indexes -- no chart pages
     var n = String(idx).toLowerCase();
     return [['Signal', 'macd/macd_pm_' + n + '.html'],
             ['POS', 'pos/pos_pm_' + n + '.html']];
