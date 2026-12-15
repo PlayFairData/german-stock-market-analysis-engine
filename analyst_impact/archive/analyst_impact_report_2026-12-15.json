@@ -1,0 +1,92 @@
+{
+ "date": "2026-12-15",
+ "generated": "2026-12-15 19:23:27",
+ "schema": 1,
+ "indexes": [
+  "DAX",
+  "MDAX",
+  "SDAX",
+  "PDAX",
+  "CDAX"
+ ],
+ "meta": {
+  "start_date": "2026-12-15",
+  "end_date": "2026-12-15",
+  "bank_filter": null,
+  "sentiment_filter": null,
+  "benchmark": false,
+  "count": 2
+ },
+ "records": [
+  {
+   "stock_code": "SY1",
+   "index": "DAX",
+   "event_date": "2026-12-15",
+   "analyst_bank": "Bernstein",
+   "sentiment": "HOLD",
+   "headline": "ANALYSE-FLASH: Bernstein hebt Ziel fuer Symrise auf 106 Euro - 'Market-Perform'",
+   "price_t0": 99.28,
+   "source": "bank",
+   "ret_d0": 0.0,
+   "ret_d1": null,
+   "ret_d3": null,
+   "ret_w1": null,
+   "ret_w2": null,
+   "ret_m1": null,
+   "ret_m3": null,
+   "ret_m6": null,
+   "ret_m12": null
+  },
+  {
+   "stock_code": "NEM",
+   "index": "MDAX",
+   "event_date": "2026-12-15",
+   "analyst_bank": "Jefferies",
+   "sentiment": "BUY",
+   "headline": "ANALYSE-FLASH: Jefferies senkt Ziel fuer Nemetschek auf 70 Euro - 'Buy'",
+   "price_t0": 53.25,
+   "source": "bank",
+   "ret_d0": 0.0,
+   "ret_d1": null,
+   "ret_d3": null,
+   "ret_w1": null,
+   "ret_w2": null,
+   "ret_m1": null,
+   "ret_m3": null,
+   "ret_m6": null,
+   "ret_m12": null
+  }
+ ],
+ "aggregates": {
+  "Bernstein": {
+   "HOLD": {
+    "n": 1,
+    "windows": {
+     "D+0": {
+      "n": 1,
+      "mean": 0.0,
+      "median": 0.0,
+      "hit_rate": 0.0,
+      "min": 0.0,
+      "max": 0.0
+     }
+    }
+   }
+  },
+  "Jefferies": {
+   "BUY": {
+    "n": 1,
+    "windows": {
+     "D+0": {
+      "n": 1,
+      "mean": 0.0,
+      "median": 0.0,
+      "hit_rate": 0.0,
+      "min": 0.0,
+      "max": 0.0
+     }
+    }
+   }
+  }
+ }
+}
