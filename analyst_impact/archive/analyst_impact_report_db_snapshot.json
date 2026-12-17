@@ -1,6 +1,6 @@
 {
- "date": "2026-12-16",
- "generated": "2026-12-16 20:20:18",
+ "date": "2026-12-17",
+ "generated": "2026-12-17 19:24:57",
  "schema": 1,
  "indexes": [
   "DAX",
@@ -11,13 +11,108 @@
  ],
  "meta": {
   "start_date": "2023-06-19",
-  "end_date": "2026-12-15",
+  "end_date": "2026-12-17",
   "bank_filter": null,
   "sentiment_filter": null,
   "benchmark": false,
-  "count": 1658
+  "count": 1663
  },
  "records": [
+  {
+   "stock_code": "TTK",
+   "index": "PDAX",
+   "event_date": "2026-12-17",
+   "analyst_bank": "Montega AG",
+   "sentiment": "BUY",
+   "headline": "Original-Research: TAKKT AG (von Montega AG): Kaufen",
+   "price_t0": 2.03,
+   "source": null,
+   "ret_d0": 0.0,
+   "ret_d1": null,
+   "ret_d3": null,
+   "ret_w1": null,
+   "ret_w2": null,
+   "ret_m1": null,
+   "ret_m3": null,
+   "ret_m6": null,
+   "ret_m12": null
+  },
+  {
+   "stock_code": "SIE",
+   "index": "DAX",
+   "event_date": "2026-12-17",
+   "analyst_bank": "UBS",
+   "sentiment": "BUY",
+   "headline": "ANALYSE-FLASH: UBS senkt Ziel fuer Siemens auf 325 Euro - 'Buy'",
+   "price_t0": 254.65,
+   "source": "bank",
+   "ret_d0": 0.0,
+   "ret_d1": null,
+   "ret_d3": null,
+   "ret_w1": null,
+   "ret_w2": null,
+   "ret_m1": null,
+   "ret_m3": null,
+   "ret_m6": null,
+   "ret_m12": null
+  },
+  {
+   "stock_code": "RDC",
+   "index": "SDAX",
+   "event_date": "2026-12-17",
+   "analyst_bank": "Jefferies",
+   "sentiment": "BUY",
+   "headline": "ANALYSE-FLASH: Jefferies belaesst Redcare Pharmacy auf 'Buy' - Ziel 97 Euro",
+   "price_t0": 62.6,
+   "source": "bank",
+   "ret_d0": 0.0,
+   "ret_d1": null,
+   "ret_d3": null,
+   "ret_w1": null,
+   "ret_w2": null,
+   "ret_m1": null,
+   "ret_m3": null,
+   "ret_m6": null,
+   "ret_m12": null
+  },
+  {
+   "stock_code": "NCH2",
+   "index": "PDAX",
+   "event_date": "2026-12-17",
+   "analyst_bank": "Deutsche Bank",
+   "sentiment": "HOLD",
+   "headline": "ANALYSE-FLASH: Deutsche Bank senkt Ziel fuer Thyssenkrupp Nucera - 'Hold'",
+   "price_t0": 7.36,
+   "source": "bank",
+   "ret_d0": 0.0,
+   "ret_d1": null,
+   "ret_d3": null,
+   "ret_w1": null,
+   "ret_w2": null,
+   "ret_m1": null,
+   "ret_m3": null,
+   "ret_m6": null,
+   "ret_m12": null
+  },
+  {
+   "stock_code": "DUE",
+   "index": "SDAX",
+   "event_date": "2026-12-17",
+   "analyst_bank": "Berenberg",
+   "sentiment": "HOLD",
+   "headline": "ANALYSE-FLASH: Berenberg senkt Ziel fuer Duerr auf 17 Euro - 'Hold'",
+   "price_t0": 13.46,
+   "source": "bank",
+   "ret_d0": 0.0,
+   "ret_d1": null,
+   "ret_d3": null,
+   "ret_w1": null,
+   "ret_w2": null,
+   "ret_m1": null,
+   "ret_m3": null,
+   "ret_m6": null,
+   "ret_m12": null
+  },
   {
    "stock_code": "SY1",
    "index": "DAX",
@@ -32217,10 +32312,10 @@
     }
    },
    "HOLD": {
-    "n": 61,
+    "n": 62,
     "windows": {
      "D+0": {
-      "n": 61,
+      "n": 62,
       "mean": 0.0,
       "median": 0.0,
       "hit_rate": 0.0,
@@ -32995,10 +33090,10 @@
     }
    },
    "HOLD": {
-    "n": 29,
+    "n": 30,
     "windows": {
      "D+0": {
-      "n": 29,
+      "n": 30,
       "mean": 0.0,
       "median": 0.0,
       "hit_rate": 0.0,
@@ -34399,10 +34494,10 @@
   },
   "Jefferies": {
    "BUY": {
-    "n": 79,
+    "n": 80,
     "windows": {
      "D+0": {
-      "n": 79,
+      "n": 80,
       "mean": 0.0,
       "median": 0.0,
       "hit_rate": 0.0,
@@ -35369,10 +35464,10 @@
   },
   "Montega AG": {
    "BUY": {
-    "n": 65,
+    "n": 66,
     "windows": {
      "D+0": {
-      "n": 65,
+      "n": 66,
       "mean": 0.0,
       "median": 0.0,
       "hit_rate": 0.0,
@@ -36948,10 +37043,10 @@
   },
   "UBS": {
    "BUY": {
-    "n": 49,
+    "n": 50,
     "windows": {
      "D+0": {
-      "n": 49,
+      "n": 50,
       "mean": 0.0,
       "median": 0.0,
       "hit_rate": 0.0,

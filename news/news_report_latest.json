@@ -1,6 +1,6 @@
 {
- "date": "2026-12-16",
- "generated": "2026-12-16 20:20:04",
+ "date": "2026-12-17",
+ "generated": "2026-12-17 19:24:42",
  "schema": 1,
  "indexes": [
   "DAX",
@@ -9,335 +9,362 @@
   "SDAX"
  ],
  "counts": {
-  "BUY": 0,
+  "BUY": 3,
   "SELL": 0,
-  "HOLD": 0,
-  "INFO": 33
+  "HOLD": 2,
+  "INFO": 31
  },
  "by_index": {
   "DAX": {
-   "BUY": 0,
+   "BUY": 1,
    "SELL": 0,
    "HOLD": 0,
-   "INFO": 13
+   "INFO": 14
   },
   "MDAX": {
    "BUY": 0,
    "SELL": 0,
    "HOLD": 0,
-   "INFO": 8
+   "INFO": 7
   },
   "PDAX": {
-   "BUY": 0,
+   "BUY": 1,
    "SELL": 0,
-   "HOLD": 0,
-   "INFO": 3
+   "HOLD": 1,
+   "INFO": 4
   },
   "SDAX": {
-   "BUY": 0,
+   "BUY": 1,
    "SELL": 0,
-   "HOLD": 0,
-   "INFO": 9
+   "HOLD": 1,
+   "INFO": 6
   }
  },
- "total": 33,
+ "total": 36,
  "items": [
   {
    "index": "DAX",
    "code": "DBK",
-   "date": "2026-12-16",
+   "date": "2026-12-17",
    "sentiment": "INFO",
-   "news": "Singulus wieder stark - Deutsche Bank untermauert Kursfantasie",
-   "link": "https://www.onvista.de/news/2026/12-16-aktie-im-fokus-singulus-wieder-stark-deutsche-bank-untermauert-kursfantasie-0-10-26593009",
+   "news": "BayernLB bekommt neuen Chef - Finanzvorstand uebernimmt",
+   "link": "https://www.onvista.de/news/2026/12-17-bayernlb-bekommt-neuen-chef-finanzvorstand-uebernimmt-0-10-26593936",
    "source": "dpa-AFX"
   },
   {
    "index": "DAX",
    "code": "BMW",
-   "date": "2026-12-16",
+   "date": "2026-12-17",
    "sentiment": "INFO",
-   "news": "ROUNDUP 2: Gruenes Licht fuer US-Werk von Audi - Hoffnung hierzulande",
-   "link": "https://www.onvista.de/news/2026/12-16-roundup-2-gruenes-licht-fuer-us-werk-von-audi-hoffnung-hierzulande-0-10-26593252",
+   "news": "ROUNDUP/800-Millionen-Investition: Audi plant neuen US-Gelaendewagen",
+   "link": "https://www.onvista.de/news/2026/12-17-roundup-800-millionen-investition-audi-plant-neuen-us-gelaendewagen-0-10-26593979",
    "source": "dpa-AFX"
   },
   {
    "index": "DAX",
-   "code": "BEI",
-   "date": "2026-12-16",
+   "code": "CON",
+   "date": "2026-12-17",
    "sentiment": "INFO",
-   "news": "ROUNDUP/Aktien Frankfurt Schluss: Dax rutscht weiter ab",
-   "link": "https://www.onvista.de/news/2026/12-16-roundup-aktien-frankfurt-schluss-dax-rutscht-weiter-ab-0-10-26593354",
-   "source": "dpa-AFX"
-  },
-  {
-   "index": "DAX",
-   "code": "DHL",
-   "date": "2026-12-16",
-   "sentiment": "INFO",
-   "news": "ROUNDUP: Piloten von DHL-Tochter EAT zu Warnstreik aufgerufen",
-   "link": "https://www.onvista.de/news/2026/12-16-roundup-piloten-von-dhl-tochter-eat-zu-warnstreik-aufgerufen-0-10-26593373",
-   "source": "dpa-AFX"
+   "news": "EQS-PVR: Continental AG: Veroeffentlichung gemaess § 40 Abs. 1 WpHG mit dem Ziel der europaweiten Verbr",
+   "link": "https://www.onvista.de/news/2026/12-17-eqs-pvr-continental-ag-veroeffentlichung-gemaess-40-abs-1-wphg-mit-dem-ziel-der",
+   "source": "EQS Group"
   },
   {
    "index": "DAX",
    "code": "DTE",
-   "date": "2026-12-16",
+   "date": "2026-12-17",
    "sentiment": "INFO",
-   "news": "ROUNDUP: Behoerde will Mobilfunk-Auktion nicht wiederholen",
-   "link": "https://www.onvista.de/news/2026/12-16-roundup-behoerde-will-mobilfunk-auktion-nicht-wiederholen-0-10-26593367",
+   "news": "Bundestag beschliesst Reform fuer schnelleren Glasfaserausbau",
+   "link": "https://www.onvista.de/news/2026/12-17-bundestag-beschliesst-reform-fuer-schnelleren-glasfaserausbau-0-10-26593796",
    "source": "dpa-AFX"
   },
   {
    "index": "DAX",
-   "code": "FME",
-   "date": "2026-12-16",
+   "code": "MRK",
+   "date": "2026-12-17",
    "sentiment": "INFO",
-   "news": "EQS-DD: Fresenius Medical Care AG: Dr. Joerg Haering, Kauf",
-   "link": "https://www.onvista.de/news/2026/12-16-eqs-dd-fresenius-medical-care-ag-dr-joerg-haering-kauf-0-37-26593343",
-   "source": "EQS Group"
+   "news": "WDH/AKTIEN IM FOKUS: Moderna gefragt, Merck fest - Positive Krebsimpfstoff-Daten",
+   "link": "https://www.onvista.de/news/2026/12-17-wdh-aktien-im-fokus-moderna-gefragt-merck-fest-positive-krebsimpfstoff-daten-0-10-26593908",
+   "source": "dpa-AFX"
+  },
+  {
+   "index": "DAX",
+   "code": "RHM",
+   "date": "2026-12-17",
+   "sentiment": "INFO",
+   "news": "Bundeswehr bestellt Munition fuer ueber eine Milliarde Euro bei Rheinmetall",
+   "link": "https://www.onvista.de/news/2026/12-17-bundeswehr-bestellt-munition-fuer-ueber-eine-milliarde-euro-bei-rheinmetall-0-20-26593938",
+   "source": "Reuters"
   },
   {
    "index": "DAX",
    "code": "RWE",
-   "date": "2026-12-16",
+   "date": "2026-12-17",
    "sentiment": "INFO",
-   "news": "EQS-DD: RWE AG: Mag. Dr. h.c. Monika Kircher, Kauf",
-   "link": "https://www.onvista.de/news/2026/12-16-eqs-dd-rwe-ag-mag-dr-h-c-monika-kircher-kauf-0-37-26592978",
-   "source": "EQS Group"
-  },
-  {
-   "index": "DAX",
-   "code": "VOW3",
-   "date": "2026-12-16",
-   "sentiment": "INFO",
-   "news": "Ministerpraesident Lies: Perspektive fuer VW-Werke zuegige mit Leben fuellen",
-   "link": "https://www.onvista.de/news/2026/12-16-ministerpraesident-lies-perspektive-fuer-vw-werke-zuegige-mit-leben-fuellen-0-10-26593346",
+   "news": "ROUNDUP: Peruaner sehen Flutgefahr - Neue 'Klimaklage' gegen RWE",
+   "link": "https://www.onvista.de/news/2026/12-17-roundup-peruaner-sehen-flutgefahr-neue-klimaklage-gegen-rwe-0-10-26593951",
    "source": "dpa-AFX"
   },
   {
    "index": "DAX",
-   "code": "ALV",
-   "date": "2026-12-16",
+   "code": "MBG",
+   "date": "2026-12-17",
    "sentiment": "INFO",
-   "news": "Swiss Re: Versicherer kommen bei Naturkatastrophen 2026 glimpflich davon",
-   "link": "https://www.onvista.de/news/2026/12-16-swiss-re-versicherer-kommen-bei-naturkatastrophen-2026-glimpflich-davon-0-10-26593027",
+   "news": "US-Kongress treibt Importverbot von China-Autos voran",
+   "link": "https://www.onvista.de/news/2026/12-17-us-kongress-treibt-importverbot-von-china-autos-voran-0-10-26593988",
+   "source": "dpa-AFX"
+  },
+  {
+   "index": "DAX",
+   "code": "SIE",
+   "date": "2026-12-17",
+   "sentiment": "BUY",
+   "news": "ANALYSE-FLASH: UBS senkt Ziel fuer Siemens auf 325 Euro - 'Buy'",
+   "link": "https://www.onvista.de/news/2026/12-17-analyse-flash-ubs-senkt-ziel-fuer-siemens-auf-325-euro-buy-0-10-26593857",
+   "source": "dpa-AFX"
+  },
+  {
+   "index": "DAX",
+   "code": "MUV2",
+   "date": "2026-12-17",
+   "sentiment": "INFO",
+   "news": "EQS-CMS: Muenchener Rueckversicherungs-Gesellschaft Aktiengesellschaft in Muen",
+   "link": "https://www.onvista.de/news/2026/12-17-eqs-cms-muenchener-rueckversicherungs-gesellschaft-aktiengesellschaft-in-muenchen-veroeffentlichung-eine",
+   "source": "EQS Group"
+  },
+  {
+   "index": "DAX",
+   "code": "G24",
+   "date": "2026-12-17",
+   "sentiment": "INFO",
+   "news": "EQS-News: Scout24 SE beschliesst dritte Aktienrueckkauftranche mit einem Volumen von bis zu 150 Mio. EUR",
+   "link": "https://www.onvista.de/news/2026/12-17-eqs-news-scout24-se-beschliesst-dritte-aktienrueckkauftranche-mit-einem-volume",
+   "source": "EQS Group"
+  },
+  {
+   "index": "DAX",
+   "code": "BAS",
+   "date": "2026-12-17",
+   "sentiment": "INFO",
+   "news": "dpa-AFX-Ueberblick: UNTERNEHMEN vom 17.12.2026 - 15.15 Uhr",
+   "link": "https://www.onvista.de/news/2026/12-17-dpa-afx-ueberblick-unternehmen-vom-17-12-2026-15-15-uhr-0-10-26593923",
    "source": "dpa-AFX"
   },
   {
    "index": "DAX",
    "code": "BAYN",
-   "date": "2026-12-16",
+   "date": "2026-12-17",
    "sentiment": "INFO",
-   "news": "Bayer staerkt Herz-Kreislauf-Pipeline mit Kooperation",
-   "link": "https://www.onvista.de/news/2026/12-16-bayer-staerkt-herz-kreislauf-pipeline-mit-kooperation-0-10-26592982",
+   "news": "EQS-PVR: Bayer AG: Veroeffentlichung gemaess § 40 Abs. 1 WpHG mit dem Ziel der europaweiten Verbreitung",
+   "link": "https://www.onvista.de/news/2026/12-17-eqs-pvr-bayer-ag-veroeffentlichung-gemaess-40-abs-1-wphg-mit-dem-ziel-der-europ",
+   "source": "EQS Group"
+  },
+  {
+   "index": "DAX",
+   "code": "CBK",
+   "date": "2026-12-17",
+   "sentiment": "INFO",
+   "news": "Anlegergemeinschaft SdK wirft Politik Wertvernichtung vor",
+   "link": "https://www.onvista.de/news/2026/12-17-anlegergemeinschaft-sdk-wirft-politik-wertvernichtung-vor-0-10-26593671",
    "source": "dpa-AFX"
   },
   {
    "index": "DAX",
    "code": "ENR",
-   "date": "2026-12-16",
+   "date": "2026-12-17",
    "sentiment": "INFO",
-   "news": "ROUNDUP: Deutschlands Energieverbrauch faellt auf Rekordtief",
-   "link": "https://www.onvista.de/news/2026/12-16-roundup-deutschlands-energieverbrauch-faellt-auf-rekordtief-0-10-26592885",
-   "source": "dpa-AFX"
-  },
-  {
-   "index": "DAX",
-   "code": "SY1",
-   "date": "2026-12-16",
-   "sentiment": "INFO",
-   "news": "EQS-PVR: Symrise AG: Veroeffentlichung gemaess § 40 Abs. 1 WpHG mit dem Ziel der europaweiten Verbreitung",
-   "link": "https://www.onvista.de/news/2026/12-16-eqs-pvr-symrise-ag-veroeffentlichung-gemaess-40-abs-1-wphg-mit-dem-ziel-der-e",
-   "source": "EQS Group"
-  },
-  {
-   "index": "DAX",
-   "code": "AIR",
-   "date": "2026-12-16",
-   "sentiment": "INFO",
-   "news": "IRW-News: Dr. Reuter Investor Relations: Prognose bis 2045: Was 43.000 neue Flugzeuge fuer FACC bedeuten",
-   "link": "https://www.onvista.de/news/2026/12-16-irw-news-dr-reuter-investor-relations-prognose-bis-2045-was-43-000-neue-flugze",
+   "news": "ROUNDUP/Aktien Europa Schluss: Deutliche Erholung vor allem im Tech-Sektor",
+   "link": "https://www.onvista.de/news/2026/12-17-roundup-aktien-europa-schluss-deutliche-erholung-vor-allem-im-tech-sektor-0-10-26594013",
    "source": "dpa-AFX"
   },
   {
    "index": "MDAX",
-   "code": "SAX",
-   "date": "2026-12-16",
+   "code": "EVD",
+   "date": "2026-12-17",
    "sentiment": "INFO",
-   "news": "EQS-PVR: Stroeer SE & Co. KGaA: Veroeffentlichung gemaess § 40 Abs. 1 WpHG mit dem Ziel der europaw",
-   "link": "https://www.onvista.de/news/2026/12-16-eqs-pvr-stroeer-se-co-kgaa-veroeffentlichung-gemaess-40-abs-1-wphg-mit-dem-ziel-der",
+   "news": "CTS EVENTIM: EVENTIM LIVE bestaetigt Position als weltweite Nummer zwei und gewinnt fuenf Branch",
+   "link": "https://www.onvista.de/news/2026/12-17-cts-eventim-eventim-live-bestaetigt-position-als-weltweite-nummer-zwei-und-gewinnt-fue",
    "source": "EQS Group"
   },
   {
    "index": "MDAX",
    "code": "TKA",
-   "date": "2026-12-16",
+   "date": "2026-12-17",
    "sentiment": "INFO",
-   "news": "Niederlaendische Damen-Werft geht mit Milliardenklage gegen Bund vor",
-   "link": "https://www.onvista.de/news/2026/12-16-blatt-niederlaendische-damen-werft-geht-mit-milliardenklage-gegen-den-bund-vor-0-20-26593150",
-   "source": "Reuters"
+   "news": "EQS-HV: thyssenkrupp AG: Bekanntmachung der Einb",
+   "link": "https://www.onvista.de/news/2026/12-17-eqs-hv-thyssenkrupp-ag-bekanntmachung-der-einberufung-zur-hauptversammlung-am-05-02-2027-in-virtuell-mit-dem-ziel-der-europaweiten-ver",
+   "source": "EQS Group"
   },
   {
    "index": "MDAX",
-   "code": "AG1",
-   "date": "2026-12-16",
+   "code": "AIXA",
+   "date": "2026-12-17",
    "sentiment": "INFO",
-   "news": "EQS-NVR: AUTO1 Group SE: Veroeffentlichung der Gesamtzahl der Stimmrechte nach §",
-   "link": "https://www.onvista.de/news/2026/12-16-eqs-nvr-auto1-group-se-veroeffentlichung-der-gesamtzahl-der-stimmrechte-nach-41-wphg-mit-dem-ziel-der",
-   "source": "EQS Group"
+   "news": "ROUNDUP/Aktien Frankfurt Schluss: Dax weiter erholt nach EZB-Zinserhoehung",
+   "link": "https://www.onvista.de/news/2026/12-17-roundup-aktien-frankfurt-schluss-dax-weiter-erholt-nach-ezb-zinserhoehung-0-10-26594006",
+   "source": "dpa-AFX"
+  },
+  {
+   "index": "MDAX",
+   "code": "HLE",
+   "date": "2026-12-17",
+   "sentiment": "INFO",
+   "news": "Aumovio auf Rekordtief nach Abstufung durch MPCM",
+   "link": "https://www.onvista.de/news/2026/12-17-aktie-im-fokus-aumovio-auf-rekordtief-nach-abstufung-durch-mpcm-0-10-26593607",
+   "source": "dpa-AFX"
   },
   {
    "index": "MDAX",
    "code": "FPE3",
-   "date": "2026-12-16",
+   "date": "2026-12-17",
    "sentiment": "INFO",
-   "news": "ROUNDUP: Oeltanker vor irakischer Kueste angegriffen",
-   "link": "https://www.onvista.de/news/2026/12-16-roundup-oeltanker-vor-irakischer-kueste-angegriffen-0-10-26593372",
+   "news": "IRW-News:",
+   "link": "https://www.onvista.de/news/2026/12-17-irw-news-pasinex-resources-ltd-pasinex-schliesst-2-199-m-umfassendes-untertagebohrprogramm-bei-sarikaya-ab-und-bestaetigt-fortsetzung-hochgradiger-zinksulfide-unterhalb-der",
    "source": "dpa-AFX"
   },
   {
    "index": "MDAX",
-   "code": "HAG",
-   "date": "2026-12-16",
+   "code": "LEG",
+   "date": "2026-12-17",
    "sentiment": "INFO",
-   "news": "TKMS rutschen weiter ab - auch andere Ruestungswerte schwach",
-   "link": "https://www.onvista.de/news/2026/12-16-aktie-im-fokus-tkms-rutschen-weiter-ab-nach-abstufung-0-10-26593070",
+   "news": "ROUNDUP: Strengere Regeln fuer Indexmietvertraege und Kurzzeitmiete",
+   "link": "https://www.onvista.de/news/2026/12-17-roundup-strengere-regeln-fuer-indexmietvertraege-und-kurzzeitmiete-0-10-26593729",
    "source": "dpa-AFX"
   },
   {
    "index": "MDAX",
-   "code": "SDF",
-   "date": "2026-12-16",
+   "code": "SHA0",
+   "date": "2026-12-17",
    "sentiment": "INFO",
-   "news": "EQS-PVR: K+S Aktiengesellschaft: Veroeffentlichung gemaess § 40 Abs. 1 WpHG mit dem Ziel der eu",
-   "link": "https://www.onvista.de/news/2026/12-16-eqs-pvr-k-s-aktiengesellschaft-veroeffentlichung-gemaess-40-abs-1-wphg-mit-dem-ziel-der",
-   "source": "EQS Group"
-  },
-  {
-   "index": "MDAX",
-   "code": "TLX",
-   "date": "2026-12-16",
-   "sentiment": "INFO",
-   "news": "Autoteile-Diebe seltener am Werk - doch Faelle werden teurer",
-   "link": "https://www.onvista.de/news/2026/12-16-autoteile-diebe-seltener-am-werk-doch-faelle-werden-teurer-0-10-26592862",
-   "source": "dpa-AFX"
-  },
-  {
-   "index": "MDAX",
-   "code": "AT1",
-   "date": "2026-12-16",
-   "sentiment": "INFO",
-   "news": "ROUNDUP: EU-Kommission erhoeht Druck auf Deutschland wegen Gebaeuderichtlinie",
-   "link": "https://www.onvista.de/news/2026/12-16-roundup-eu-kommission-erhoeht-druck-auf-deutschland-wegen-gebaeuderichtlinie-0-10-26593369",
+   "news": "AUSBLICK 2027/Deutsche Wirtschaft: Strohfeuer oder Staerkephase?",
+   "link": "https://www.onvista.de/news/2026/12-17-ausblick-2027-deutsche-wirtschaft-strohfeuer-oder-staerkephase-0-10-26593604",
    "source": "dpa-AFX"
   },
   {
    "index": "SDAX",
-   "code": "1U1",
-   "date": "2026-12-16",
+   "code": "SLYG",
+   "date": "2026-12-17",
    "sentiment": "INFO",
-   "news": "EQS-PVR: 1&1 AG: Veroeffentlichung gemaess § 40 Abs. 1 WpHG mit dem Ziel der europaweiten Verbreitung",
-   "link": "https://www.onvista.de/news/2026/12-16-eqs-pvr-1-1-ag-veroeffentlichung-gemaess-40-abs-1-wphg-mit-dem-ziel-der-europawei",
+   "news": "EQS-PVR: Shelly Group SE: Veroeffentlichung gemaess § 40 Abs. 1 WpHG mit dem Ziel der europaweiten Ver",
+   "link": "https://www.onvista.de/news/2026/12-17-eqs-pvr-shelly-group-se-veroeffentlichung-gemaess-40-abs-1-wphg-mit-dem-ziel-der",
    "source": "EQS Group"
   },
   {
    "index": "SDAX",
-   "code": "OHB",
-   "date": "2026-12-16",
+   "code": "HYQ",
+   "date": "2026-12-17",
    "sentiment": "INFO",
-   "news": "EQS-News: ESA-Ministertreffen in Rom: Historische Weichenstellung fuer Europas Zukunft in der Raumfahrt",
-   "link": "https://www.onvista.de/news/2026/12-16-eqs-news-esa-ministertreffen-in-rom-historische-weichenstellung-fuer-europas-zu",
+   "news": "EQS-PVR: Hypoport SE: Veroeffentlichung gemaess § 40 Abs. 1 WpHG mit dem Ziel der europaweiten Verbreitung",
+   "link": "https://www.onvista.de/news/2026/12-17-eqs-pvr-hypoport-se-veroeffentlichung-gemaess-40-abs-1-wphg-mit-dem-ziel-der",
    "source": "EQS Group"
   },
   {
    "index": "SDAX",
-   "code": "HBH",
-   "date": "2026-12-16",
-   "sentiment": "INFO",
-   "news": "EQS-PVR: HORNBACH Holding AG & Co. KGaA: Veroeffentlichung gemaess § 40 Abs. 1 WpHG mit de",
-   "link": "https://www.onvista.de/news/2026/12-16-eqs-pvr-hornbach-holding-ag-co-kgaa-veroeffentlichung-gemaess-40-abs-1-wphg-mit-dem-ziel-der",
-   "source": "EQS Group"
-  },
-  {
-   "index": "SDAX",
-   "code": "MLP",
-   "date": "2026-12-16",
-   "sentiment": "INFO",
-   "news": "EQS-CMS: MLP SE: Veroeffentlichung einer Kapitalmarktinformation",
-   "link": "https://www.onvista.de/news/2026/12-16-eqs-cms-mlp-se-veroeffentlichung-einer-kapitalmarktinformation-0-37-26593192",
-   "source": "EQS Group"
-  },
-  {
-   "index": "SDAX",
-   "code": "YSN",
-   "date": "2026-12-16",
-   "sentiment": "INFO",
-   "news": "ROUNDUP/Aktien Frankfurt Eroeffnung: Dax ringt erneut um 25.000 Punkte",
-   "link": "https://www.onvista.de/news/2026/12-16-roundup-aktien-frankfurt-eroeffnung-dax-ringt-erneut-um-25-000-punkte-0-10-26593041",
+   "code": "DUE",
+   "date": "2026-12-17",
+   "sentiment": "HOLD",
+   "news": "ANALYSE-FLASH: Berenberg senkt Ziel fuer Duerr auf 17 Euro - 'Hold'",
+   "link": "https://www.onvista.de/news/2026/12-17-analyse-flash-berenberg-senkt-ziel-fuer-duerr-auf-17-euro-hold-0-10-26593772",
    "source": "dpa-AFX"
+  },
+  {
+   "index": "SDAX",
+   "code": "EUZ",
+   "date": "2026-12-17",
+   "sentiment": "INFO",
+   "news": "EQS-News: Eckert & Ziegler baut sein Lohnfertigungsgeschaeft mit dem Start der SeHCAT™-Produktion aus",
+   "link": "https://www.onvista.de/news/2026/12-17-eqs-news-eckert-ziegler-baut-sein-lohnfertigungsgeschaeft-mit-dem-start-der-sehca",
+   "source": "EQS Group"
+  },
+  {
+   "index": "SDAX",
+   "code": "SIX2",
+   "date": "2026-12-17",
+   "sentiment": "INFO",
+   "news": "EQS-AFR: Sixt SE: Vorabbekanntmachung ueber die Veroeffentlichung von Finanzberichten gemaess §§ 11",
+   "link": "https://www.onvista.de/news/2026/12-17-eqs-afr-sixt-se-vorabbekanntmachung-ueber-die-veroeffentlichung-von-finanzberichten",
+   "source": "EQS Group"
   },
   {
    "index": "SDAX",
    "code": "NOEJ",
-   "date": "2026-12-16",
+   "date": "2026-12-17",
    "sentiment": "INFO",
    "news": "EQS-PVR: NORMA Group SE: Veroeffentlichung gemaess § 40 Abs. 1 WpHG mit dem Ziel der europaweiten Verbr",
-   "link": "https://www.onvista.de/news/2026/12-16-eqs-pvr-norma-group-se-veroeffentlichung-gemaess-40-abs-1-wphg-mit-dem-ziel-der",
+   "link": "https://www.onvista.de/news/2026/12-17-eqs-pvr-norma-group-se-veroeffentlichung-gemaess-40-abs-1-wphg-mit-dem-ziel-der",
    "source": "EQS Group"
   },
   {
    "index": "SDAX",
    "code": "MUX",
-   "date": "2026-12-16",
+   "date": "2026-12-17",
    "sentiment": "INFO",
-   "news": "EQS-DD: Mutares SE & Co. KGaA: Dr.  Lennart Schley, Ausuebung von Optionen aus dem Aktie",
-   "link": "https://www.onvista.de/news/2026/12-16-eqs-dd-mutares-se-co-kgaa-dr-lennart-schley-ausuebung-von-optionen-aus-dem-aktienoptionsplan-2",
-   "source": "EQS Group"
+   "news": "Aktien Frankfurt Ausblick: Dax wieder ueber 25.000 Punkte erwartet",
+   "link": "https://www.onvista.de/news/2026/12-17-aktien-frankfurt-ausblick-dax-wieder-ueber-25-000-punkte-erwartet-0-10-26593554",
+   "source": "dpa-AFX"
   },
   {
    "index": "SDAX",
-   "code": "DOU",
-   "date": "2026-12-16",
-   "sentiment": "INFO",
-   "news": "EQS-DD: Douglas AG: Lobelia Lux S.a r.l., Kauf",
-   "link": "https://www.onvista.de/news/2026/12-16-eqs-dd-douglas-ag-lobelia-lux-s-r-l-kauf-0-37-26593319",
-   "source": "EQS Group"
+   "code": "RDC",
+   "date": "2026-12-17",
+   "sentiment": "BUY",
+   "news": "ANALYSE-FLASH: Jefferies belaesst Redcare Pharmacy auf 'Buy' - Ziel 97 Euro",
+   "link": "https://www.onvista.de/news/2026/12-17-analyse-flash-jefferies-belaesst-redcare-pharmacy-auf-buy-ziel-97-euro-0-10-26593789",
+   "source": "dpa-AFX"
   },
   {
-   "index": "SDAX",
-   "code": "STM",
-   "date": "2026-12-16",
+   "index": "PDAX",
+   "code": "BVB",
+   "date": "2026-12-17",
    "sentiment": "INFO",
-   "news": "EQS-HV: Stabilus SE: Bekanntmachung der Einberufung z",
-   "link": "https://www.onvista.de/news/2026/12-16-eqs-hv-stabilus-se-bekanntmachung-der-einberufung-zur-hauptversammlung-am-03-02-2027-in-koblenz-mit-dem-ziel-der-europaweiten-ver",
+   "news": "BVB: Millionen-Investitionen in Signal Iduna Park",
+   "link": "https://www.onvista.de/news/2026/12-17-bvb-millionen-investitionen-in-signal-iduna-park-0-10-26593980",
+   "source": "dpa-AFX"
+  },
+  {
+   "index": "PDAX",
+   "code": "TTK",
+   "date": "2026-12-17",
+   "sentiment": "BUY",
+   "news": "Original-Research: TAKKT AG (von Montega AG): Kaufen",
+   "link": "https://www.onvista.de/news/2026/12-17-original-research-takkt-ag-von-montega-ag-kaufen-0-10-26593983",
+   "source": "dpa-AFX"
+  },
+  {
+   "index": "PDAX",
+   "code": "ADN1",
+   "date": "2026-12-17",
+   "sentiment": "INFO",
+   "news": "EQS-News: Stefan Latuski erweitert den Vors",
+   "link": "https://www.onvista.de/news/2026/12-17-eqs-news-stefan-latuski-erweitert-den-vorstand-der-adesso-se-zum-1-juli-2027-zusaetzliche-expertise-im-management-staerkt-das-adesso-transf",
    "source": "EQS Group"
   },
   {
    "index": "PDAX",
-   "code": "GXI",
-   "date": "2026-12-16",
+   "code": "FYB",
+   "date": "2026-12-17",
    "sentiment": "INFO",
-   "news": "EQS-PVR: Gerresheimer AG: Veroeffentlichung gemaess § 40 Abs. 1 WpHG mit dem Ziel der europaweiten Ver",
-   "link": "https://www.onvista.de/news/2026/12-16-eqs-pvr-gerresheimer-ag-veroeffentlichung-gemaess-40-abs-1-wphg-mit-dem-ziel-der",
+   "news": "EQS-News: Formycon und Zydus: Health Canada nimmt FYB206 als erstes oeffentl",
+   "link": "https://www.onvista.de/news/2026/12-17-eqs-news-formycon-und-zydus-health-canada-nimmt-fyb206-als-erstes-oeffentlich-bekannt-gegebenes-keytruda-b",
+   "source": "EQS Group"
+  },
+  {
+   "index": "PDAX",
+   "code": "BRNK",
+   "date": "2026-12-17",
+   "sentiment": "INFO",
+   "news": "EQS-News: Branicks veroeffentlicht Nachhaltigkeitsbericht 2025",
+   "link": "https://www.onvista.de/news/2026/12-17-eqs-news-branicks-veroeffentlicht-nachhaltigkeitsbericht-2025-0-37-26593576",
    "source": "EQS Group"
   },
   {
    "index": "PDAX",
    "code": "NCH2",
-   "date": "2026-12-16",
-   "sentiment": "INFO",
-   "news": "dpa-AFX-Ueberblick: UNTERNEHMEN vom 16.12.2026 - 15.15 Uhr",
-   "link": "https://www.onvista.de/news/2026/12-16-dpa-afx-ueberblick-unternehmen-vom-16-12-2026-15-15-uhr-0-10-26593246",
+   "date": "2026-12-17",
+   "sentiment": "HOLD",
+   "news": "ANALYSE-FLASH: Deutsche Bank senkt Ziel fuer Thyssenkrupp Nucera - 'Hold'",
+   "link": "https://www.onvista.de/news/2026/12-17-analyse-flash-deutsche-bank-senkt-ziel-fuer-thyssenkrupp-nucera-hold-0-10-26593762",
    "source": "dpa-AFX"
-  },
-  {
-   "index": "PDAX",
-   "code": "SBS",
-   "date": "2026-12-16",
-   "sentiment": "INFO",
-   "news": "EQS-PVR: STRATEC SE: Veroeffentlichung gemaess § 40 Abs. 1 WpHG mit dem Ziel der europaweiten Verbreitung",
-   "link": "https://www.onvista.de/news/2026/12-16-eqs-pvr-stratec-se-veroeffentlichung-gemaess-40-abs-1-wphg-mit-dem-ziel-der-e",
-   "source": "EQS Group"
   }
  ]
 }
