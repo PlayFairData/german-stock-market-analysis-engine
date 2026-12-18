@@ -1,0 +1,92 @@
+{
+ "date": "2026-12-18",
+ "generated": "2026-12-18 19:20:04",
+ "schema": 1,
+ "indexes": [
+  "DAX",
+  "MDAX",
+  "SDAX",
+  "PDAX",
+  "CDAX"
+ ],
+ "meta": {
+  "start_date": "2026-12-18",
+  "end_date": "2026-12-18",
+  "bank_filter": null,
+  "sentiment_filter": null,
+  "benchmark": false,
+  "count": 2
+ },
+ "records": [
+  {
+   "stock_code": "FRE",
+   "index": "DAX",
+   "event_date": "2026-12-18",
+   "analyst_bank": "JPMorgan",
+   "sentiment": "BUY",
+   "headline": "ANALYSE-FLASH: JPMorgan belaesst Fresenius auf 'Overweight' - Ziel 60,40 Euro",
+   "price_t0": 50.1,
+   "source": "bank",
+   "ret_d0": 0.0,
+   "ret_d1": null,
+   "ret_d3": null,
+   "ret_w1": null,
+   "ret_w2": null,
+   "ret_m1": null,
+   "ret_m3": null,
+   "ret_m6": null,
+   "ret_m12": null
+  },
+  {
+   "stock_code": "1SXP",
+   "index": "SDAX",
+   "event_date": "2026-12-18",
+   "analyst_bank": "Berenberg",
+   "sentiment": "BUY",
+   "headline": "ANALYSE-FLASH: Berenberg belaesst Schott Pharma auf 'Buy' - Ziel 27 Euro",
+   "price_t0": 21.3,
+   "source": "bank",
+   "ret_d0": 0.0,
+   "ret_d1": null,
+   "ret_d3": null,
+   "ret_w1": null,
+   "ret_w2": null,
+   "ret_m1": null,
+   "ret_m3": null,
+   "ret_m6": null,
+   "ret_m12": null
+  }
+ ],
+ "aggregates": {
+  "Berenberg": {
+   "BUY": {
+    "n": 1,
+    "windows": {
+     "D+0": {
+      "n": 1,
+      "mean": 0.0,
+      "median": 0.0,
+      "hit_rate": 0.0,
+      "min": 0.0,
+      "max": 0.0
+     }
+    }
+   }
+  },
+  "JPMorgan": {
+   "BUY": {
+    "n": 1,
+    "windows": {
+     "D+0": {
+      "n": 1,
+      "mean": 0.0,
+      "median": 0.0,
+      "hit_rate": 0.0,
+      "min": 0.0,
+      "max": 0.0
+     }
+    }
+   }
+  }
+ }
+}
