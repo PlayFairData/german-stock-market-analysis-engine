@@ -1,6 +1,6 @@
 {
- "date": "2026-12-18",
- "generated": "2026-12-18 19:20:04",
+ "date": "2026-12-21",
+ "generated": "2026-12-21 20:32:36",
  "schema": 1,
  "indexes": [
   "DAX",
@@ -11,13 +11,70 @@
  ],
  "meta": {
   "start_date": "2023-06-19",
-  "end_date": "2026-12-18",
+  "end_date": "2026-12-21",
   "bank_filter": null,
   "sentiment_filter": null,
   "benchmark": false,
-  "count": 1665
+  "count": 1668
  },
  "records": [
+  {
+   "stock_code": "SAP",
+   "index": "DAX",
+   "event_date": "2026-12-21",
+   "analyst_bank": "Jefferies",
+   "sentiment": "BUY",
+   "headline": "ANALYSE-FLASH: Jefferies belaesst SAP auf 'Buy'",
+   "price_t0": 190.16,
+   "source": "bank",
+   "ret_d0": 0.0,
+   "ret_d1": null,
+   "ret_d3": null,
+   "ret_w1": null,
+   "ret_w2": null,
+   "ret_m1": null,
+   "ret_m3": null,
+   "ret_m6": null,
+   "ret_m12": null
+  },
+  {
+   "stock_code": "MRK",
+   "index": "DAX",
+   "event_date": "2026-12-21",
+   "analyst_bank": "JPMorgan",
+   "sentiment": "BUY",
+   "headline": "ANALYSE-FLASH: JPMorgan belaesst Merck KGaA auf 'Overweight' - Ziel 180 Euro",
+   "price_t0": 152.25,
+   "source": "bank",
+   "ret_d0": 0.0,
+   "ret_d1": null,
+   "ret_d3": null,
+   "ret_w1": null,
+   "ret_w2": null,
+   "ret_m1": null,
+   "ret_m3": null,
+   "ret_m6": null,
+   "ret_m12": null
+  },
+  {
+   "stock_code": "KBX",
+   "index": "MDAX",
+   "event_date": "2026-12-21",
+   "analyst_bank": "Goldman Sachs",
+   "sentiment": "BUY",
+   "headline": "ANALYSE-FLASH: Goldman hebt Ziel fuer Knorr-Bremse auf 120 Euro - 'Buy'",
+   "price_t0": 97.15,
+   "source": "bank",
+   "ret_d0": 0.0,
+   "ret_d1": null,
+   "ret_d3": null,
+   "ret_w1": null,
+   "ret_w2": null,
+   "ret_m1": null,
+   "ret_m3": null,
+   "ret_m6": null,
+   "ret_m12": null
+  },
   {
    "stock_code": "FRE",
    "index": "DAX",
@@ -438,7 +495,7 @@
   },
   {
    "stock_code": "ILM1",
-   "index": "SDAX",
+   "index": "PDAX",
    "event_date": "2026-12-02",
    "analyst_bank": "Montega AG",
    "sentiment": "BUY",
@@ -970,7 +1027,7 @@
   },
   {
    "stock_code": "EKT",
-   "index": "SDAX",
+   "index": "PDAX",
    "event_date": "2026-11-20",
    "analyst_bank": "First Berlin Equity Research GmbH",
    "sentiment": "BUY",
@@ -1635,7 +1692,7 @@
   },
   {
    "stock_code": "ILM1",
-   "index": "SDAX",
+   "index": "PDAX",
    "event_date": "2026-11-11",
    "analyst_bank": "Montega AG",
    "sentiment": "BUY",
@@ -2091,7 +2148,7 @@
   },
   {
    "stock_code": "BFSA",
-   "index": "SDAX",
+   "index": "MDAX",
    "event_date": "2026-11-02",
    "analyst_bank": "Berenberg",
    "sentiment": "BUY",
@@ -2300,7 +2357,7 @@
   },
   {
    "stock_code": "SMHN",
-   "index": "MDAX",
+   "index": "SDAX",
    "event_date": "2026-10-28",
    "analyst_bank": "Deutsche Bank",
    "sentiment": "BUY",
@@ -2319,7 +2376,7 @@
   },
   {
    "stock_code": "BFSA",
-   "index": "SDAX",
+   "index": "MDAX",
    "event_date": "2026-10-28",
    "analyst_bank": "Jefferies",
    "sentiment": "BUY",
@@ -3117,7 +3174,7 @@
   },
   {
    "stock_code": "BFSA",
-   "index": "SDAX",
+   "index": "MDAX",
    "event_date": "2026-10-13",
    "analyst_bank": "UBS",
    "sentiment": "BUY",
@@ -3212,7 +3269,7 @@
   },
   {
    "stock_code": "SMHN",
-   "index": "MDAX",
+   "index": "SDAX",
    "event_date": "2026-10-08",
    "analyst_bank": "Deutsche Bank",
    "sentiment": "BUY",
@@ -3611,7 +3668,7 @@
   },
   {
    "stock_code": "ILM1",
-   "index": "SDAX",
+   "index": "PDAX",
    "event_date": "2026-10-02",
    "analyst_bank": "Montega AG",
    "sentiment": "BUY",
@@ -3630,7 +3687,7 @@
   },
   {
    "stock_code": "EKT",
-   "index": "SDAX",
+   "index": "PDAX",
    "event_date": "2026-10-02",
    "analyst_bank": "M.M. Warburg",
    "sentiment": "BUY",
@@ -4751,7 +4808,7 @@
   },
   {
    "stock_code": "SMHN",
-   "index": "MDAX",
+   "index": "SDAX",
    "event_date": "2026-08-28",
    "analyst_bank": "M.M. Warburg",
    "sentiment": "BUY",
@@ -5226,7 +5283,7 @@
   },
   {
    "stock_code": "EKT",
-   "index": "SDAX",
+   "index": "PDAX",
    "event_date": "2026-08-18",
    "analyst_bank": "First Berlin Equity Research GmbH",
    "sentiment": "BUY",
@@ -5644,7 +5701,7 @@
   },
   {
    "stock_code": "ILM1",
-   "index": "SDAX",
+   "index": "PDAX",
    "event_date": "2026-08-12",
    "analyst_bank": "Montega AG",
    "sentiment": "BUY",
@@ -6062,7 +6119,7 @@
   },
   {
    "stock_code": "SMHN",
-   "index": "MDAX",
+   "index": "SDAX",
    "event_date": "2026-08-06",
    "analyst_bank": "Jefferies",
    "sentiment": "BUY",
@@ -6518,7 +6575,7 @@
   },
   {
    "stock_code": "GXI",
-   "index": "PDAX",
+   "index": "SDAX",
    "event_date": "2026-07-29",
    "analyst_bank": "DZ Bank",
    "sentiment": "HOLD",
@@ -7943,7 +8000,7 @@
   },
   {
    "stock_code": "ILM1",
-   "index": "SDAX",
+   "index": "PDAX",
    "event_date": "2026-07-03",
    "analyst_bank": "Montega AG",
    "sentiment": "BUY",
@@ -8095,7 +8152,7 @@
   },
   {
    "stock_code": "GXI",
-   "index": "PDAX",
+   "index": "SDAX",
    "event_date": "2026-07-01",
    "analyst_bank": "Bernstein",
    "sentiment": "HOLD",
@@ -9349,7 +9406,7 @@
   },
   {
    "stock_code": "GXI",
-   "index": "PDAX",
+   "index": "SDAX",
    "event_date": "2026-05-19",
    "analyst_bank": "Jefferies",
    "sentiment": "HOLD",
@@ -9368,7 +9425,7 @@
   },
   {
    "stock_code": "EKT",
-   "index": "SDAX",
+   "index": "PDAX",
    "event_date": "2026-05-19",
    "analyst_bank": "First Berlin Equity Research GmbH",
    "sentiment": "BUY",
@@ -9406,7 +9463,7 @@
   },
   {
    "stock_code": "SMHN",
-   "index": "MDAX",
+   "index": "SDAX",
    "event_date": "2026-05-18",
    "analyst_bank": "Jefferies",
    "sentiment": "BUY",
@@ -10128,7 +10185,7 @@
   },
   {
    "stock_code": "SMHN",
-   "index": "MDAX",
+   "index": "SDAX",
    "event_date": "2026-05-08",
    "analyst_bank": "Deutsche Bank",
    "sentiment": "HOLD",
@@ -10907,7 +10964,7 @@
   },
   {
    "stock_code": "GXI",
-   "index": "PDAX",
+   "index": "SDAX",
    "event_date": "2026-04-28",
    "analyst_bank": "Barclays",
    "sentiment": "SELL",
@@ -11116,7 +11173,7 @@
   },
   {
    "stock_code": "BFSA",
-   "index": "SDAX",
+   "index": "MDAX",
    "event_date": "2026-04-23",
    "analyst_bank": "UBS",
    "sentiment": "BUY",
@@ -11724,7 +11781,7 @@
   },
   {
    "stock_code": "EKT",
-   "index": "SDAX",
+   "index": "PDAX",
    "event_date": "2026-04-10",
    "analyst_bank": "First Berlin Equity Research GmbH",
    "sentiment": "BUY",
@@ -11819,7 +11876,7 @@
   },
   {
    "stock_code": "ADN1",
-   "index": "PDAX",
+   "index": "SDAX",
    "event_date": "2026-04-09",
    "analyst_bank": "M.M. Warburg",
    "sentiment": "BUY",
@@ -12465,7 +12522,7 @@
   },
   {
    "stock_code": "ILM1",
-   "index": "SDAX",
+   "index": "PDAX",
    "event_date": "2026-03-27",
    "analyst_bank": "Montega AG",
    "sentiment": "BUY",
@@ -13434,7 +13491,7 @@
   },
   {
    "stock_code": "BFSA",
-   "index": "SDAX",
+   "index": "MDAX",
    "event_date": "2026-02-26",
    "analyst_bank": "UBS",
    "sentiment": "BUY",
@@ -13776,7 +13833,7 @@
   },
   {
    "stock_code": "GXI",
-   "index": "PDAX",
+   "index": "SDAX",
    "event_date": "2026-02-16",
    "analyst_bank": "Berenberg",
    "sentiment": "HOLD",
@@ -14099,7 +14156,7 @@
   },
   {
    "stock_code": "SMHN",
-   "index": "MDAX",
+   "index": "SDAX",
    "event_date": "2026-01-30",
    "analyst_bank": "UBS",
    "sentiment": "BUY",
@@ -14137,7 +14194,7 @@
   },
   {
    "stock_code": "BFSA",
-   "index": "SDAX",
+   "index": "MDAX",
    "event_date": "2026-01-22",
    "analyst_bank": "Berenberg",
    "sentiment": "BUY",
@@ -15182,7 +15239,7 @@
   },
   {
    "stock_code": "ILM1",
-   "index": "SDAX",
+   "index": "PDAX",
    "event_date": "2025-11-04",
    "analyst_bank": "Montega AG",
    "sentiment": "BUY",
@@ -15619,7 +15676,7 @@
   },
   {
    "stock_code": "GXI",
-   "index": "PDAX",
+   "index": "SDAX",
    "event_date": "2025-10-21",
    "analyst_bank": "Jefferies",
    "sentiment": "BUY",
@@ -15847,7 +15904,7 @@
   },
   {
    "stock_code": "GXI",
-   "index": "PDAX",
+   "index": "SDAX",
    "event_date": "2025-10-15",
    "analyst_bank": "Hauck Aufhäuser",
    "sentiment": "HOLD",
@@ -16056,7 +16113,7 @@
   },
   {
    "stock_code": "GXI",
-   "index": "PDAX",
+   "index": "SDAX",
    "event_date": "2025-10-13",
    "analyst_bank": "JPMorgan",
    "sentiment": "BUY",
@@ -16854,7 +16911,7 @@
   },
   {
    "stock_code": "EKT",
-   "index": "SDAX",
+   "index": "PDAX",
    "event_date": "2025-09-10",
    "analyst_bank": "M.M. Warburg",
    "sentiment": "BUY",
@@ -17595,7 +17652,7 @@
   },
   {
    "stock_code": "GXI",
-   "index": "PDAX",
+   "index": "SDAX",
    "event_date": "2025-07-08",
    "analyst_bank": "Barclays",
    "sentiment": "BUY",
@@ -17747,7 +17804,7 @@
   },
   {
    "stock_code": "SMHN",
-   "index": "MDAX",
+   "index": "SDAX",
    "event_date": "2025-05-15",
    "analyst_bank": "UBS",
    "sentiment": "HOLD",
@@ -18241,7 +18298,7 @@
   },
   {
    "stock_code": "SMHN",
-   "index": "MDAX",
+   "index": "SDAX",
    "event_date": "2025-03-26",
    "analyst_bank": "Hauck Aufhuser IB",
    "sentiment": "BUY",
@@ -18260,7 +18317,7 @@
   },
   {
    "stock_code": "SMHN",
-   "index": "MDAX",
+   "index": "SDAX",
    "event_date": "2025-03-26",
    "analyst_bank": "Hauck Aufhäuser",
    "sentiment": "BUY",
@@ -18488,7 +18545,7 @@
   },
   {
    "stock_code": "ILM1",
-   "index": "SDAX",
+   "index": "PDAX",
    "event_date": "2025-03-21",
    "analyst_bank": "Berenberg",
    "sentiment": "BUY",
@@ -19077,7 +19134,7 @@
   },
   {
    "stock_code": "GXI",
-   "index": "PDAX",
+   "index": "SDAX",
    "event_date": "2025-03-03",
    "analyst_bank": "M.M. Warburg",
    "sentiment": "BUY",
@@ -19115,7 +19172,7 @@
   },
   {
    "stock_code": "GXI",
-   "index": "PDAX",
+   "index": "SDAX",
    "event_date": "2025-02-26",
    "analyst_bank": "Bernstein",
    "sentiment": "BUY",
@@ -19381,7 +19438,7 @@
   },
   {
    "stock_code": "GXI",
-   "index": "PDAX",
+   "index": "SDAX",
    "event_date": "2025-02-10",
    "analyst_bank": "Unknown",
    "sentiment": "BUY",
@@ -19400,7 +19457,7 @@
   },
   {
    "stock_code": "GXI",
-   "index": "PDAX",
+   "index": "SDAX",
    "event_date": "2025-02-10",
    "analyst_bank": "Hauck Aufhäuser",
    "sentiment": "BUY",
@@ -19818,7 +19875,7 @@
   },
   {
    "stock_code": "SMHN",
-   "index": "MDAX",
+   "index": "SDAX",
    "event_date": "2025-01-22",
    "analyst_bank": "Berenberg",
    "sentiment": "BUY",
@@ -20350,7 +20407,7 @@
   },
   {
    "stock_code": "GXI",
-   "index": "PDAX",
+   "index": "SDAX",
    "event_date": "2025-01-07",
    "analyst_bank": "M.M. Warburg",
    "sentiment": "BUY",
@@ -23998,7 +24055,7 @@
   },
   {
    "stock_code": "GXI",
-   "index": "PDAX",
+   "index": "SDAX",
    "event_date": "2024-08-15",
    "analyst_bank": "Jefferies",
    "sentiment": "BUY",
@@ -25138,7 +25195,7 @@
   },
   {
    "stock_code": "ADN1",
-   "index": "PDAX",
+   "index": "SDAX",
    "event_date": "2024-07-17",
    "analyst_bank": "Unknown",
    "sentiment": "BUY",
@@ -25157,7 +25214,7 @@
   },
   {
    "stock_code": "ADN1",
-   "index": "PDAX",
+   "index": "SDAX",
    "event_date": "2024-07-17",
    "analyst_bank": "Hauck Aufhäuser",
    "sentiment": "BUY",
@@ -27361,7 +27418,7 @@
   },
   {
    "stock_code": "EKT",
-   "index": "SDAX",
+   "index": "PDAX",
    "event_date": "2024-04-08",
    "analyst_bank": "First Berlin Equity Research GmbH",
    "sentiment": "BUY",
@@ -28577,7 +28634,7 @@
   },
   {
    "stock_code": "GXI",
-   "index": "PDAX",
+   "index": "SDAX",
    "event_date": "2024-02-08",
    "analyst_bank": "JPMorgan",
    "sentiment": "BUY",
@@ -28634,7 +28691,7 @@
   },
   {
    "stock_code": "BFSA",
-   "index": "SDAX",
+   "index": "MDAX",
    "event_date": "2024-02-06",
    "analyst_bank": "Unknown",
    "sentiment": "BUY",
@@ -28653,7 +28710,7 @@
   },
   {
    "stock_code": "BFSA",
-   "index": "SDAX",
+   "index": "MDAX",
    "event_date": "2024-02-06",
    "analyst_bank": "Hauck Aufhäuser",
    "sentiment": "BUY",
@@ -30572,7 +30629,7 @@
   },
   {
    "stock_code": "GXI",
-   "index": "PDAX",
+   "index": "SDAX",
    "event_date": "2023-11-16",
    "analyst_bank": "Deutsche Bank",
    "sentiment": "BUY",
@@ -33598,10 +33655,10 @@
   },
   "Goldman Sachs": {
    "BUY": {
-    "n": 54,
+    "n": 55,
     "windows": {
      "D+0": {
-      "n": 54,
+      "n": 55,
       "mean": 0.0,
       "median": 0.0,
       "hit_rate": 0.0,
@@ -34299,10 +34356,10 @@
   },
   "JPMorgan": {
    "BUY": {
-    "n": 93,
+    "n": 94,
     "windows": {
      "D+0": {
-      "n": 93,
+      "n": 94,
       "mean": 0.0,
       "median": 0.0,
       "hit_rate": 0.0,
@@ -34532,10 +34589,10 @@
   },
   "Jefferies": {
    "BUY": {
-    "n": 80,
+    "n": 81,
     "windows": {
      "D+0": {
-      "n": 80,
+      "n": 81,
       "mean": 0.0,
       "median": 0.0,
       "hit_rate": 0.0,

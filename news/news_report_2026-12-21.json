@@ -1,0 +1,433 @@
+{
+ "date": "2026-12-21",
+ "generated": "2026-12-21 20:32:21",
+ "schema": 1,
+ "indexes": [
+  "DAX",
+  "MDAX",
+  "PDAX",
+  "SDAX"
+ ],
+ "counts": {
+  "BUY": 3,
+  "SELL": 0,
+  "HOLD": 0,
+  "INFO": 40
+ },
+ "by_index": {
+  "DAX": {
+   "BUY": 2,
+   "SELL": 0,
+   "HOLD": 0,
+   "INFO": 19
+  },
+  "MDAX": {
+   "BUY": 1,
+   "SELL": 0,
+   "HOLD": 0,
+   "INFO": 10
+  },
+  "PDAX": {
+   "BUY": 0,
+   "SELL": 0,
+   "HOLD": 0,
+   "INFO": 4
+  },
+  "SDAX": {
+   "BUY": 0,
+   "SELL": 0,
+   "HOLD": 0,
+   "INFO": 7
+  }
+ },
+ "total": 43,
+ "items": [
+  {
+   "index": "DAX",
+   "code": "DBK",
+   "date": "2026-12-21",
+   "sentiment": "INFO",
+   "news": "EQS-PVR: Deutsche Bank AG: Veroeffentlichung gemaess § 40 Abs. 1 WpHG mit dem Ziel der europaweiten V",
+   "link": "https://www.onvista.de/news/2026/12-21-eqs-pvr-deutsche-bank-ag-veroeffentlichung-gemaess-40-abs-1-wphg-mit-dem-ziel-der",
+   "source": "EQS Group"
+  },
+  {
+   "index": "DAX",
+   "code": "BMW",
+   "date": "2026-12-21",
+   "sentiment": "INFO",
+   "news": "ROUNDUP: Verbrenner-Aus und 'Made in Europe' bleiben 2027 auf Agenda",
+   "link": "https://www.onvista.de/news/2026/12-21-roundup-verbrenner-aus-und-made-in-europe-bleiben-2027-auf-agenda-0-10-26595469",
+   "source": "dpa-AFX"
+  },
+  {
+   "index": "DAX",
+   "code": "BEI",
+   "date": "2026-12-21",
+   "sentiment": "INFO",
+   "news": "EQS-CMS: Beiersdorf Aktiengesellsc",
+   "link": "https://www.onvista.de/news/2026/12-21-eqs-cms-beiersdorf-aktiengesellschaft-bekanntmachung-gemaess-art-5-abs-1-lit-b-der-verordnung-eu-nr-596-2014-und-art-2-abs-2-und-3-der-delegierten-v",
+   "source": "EQS Group"
+  },
+  {
+   "index": "DAX",
+   "code": "CON",
+   "date": "2026-12-21",
+   "sentiment": "INFO",
+   "news": "EQS-PVR: Continental AG: Veroeffentlichung gemaess § 40 Abs. 1 WpHG mit dem Ziel der europaweiten Verbr",
+   "link": "https://www.onvista.de/news/2026/12-21-eqs-pvr-continental-ag-veroeffentlichung-gemaess-40-abs-1-wphg-mit-dem-ziel-der",
+   "source": "EQS Group"
+  },
+  {
+   "index": "DAX",
+   "code": "DHL",
+   "date": "2026-12-21",
+   "sentiment": "INFO",
+   "news": "EQS-CMS: DHL AG: Veroeffentlichung einer Kapitalmarktinformation",
+   "link": "https://www.onvista.de/news/2026/12-21-eqs-cms-dhl-ag-veroeffentlichung-einer-kapitalmarktinformation-0-37-26595515",
+   "source": "EQS Group"
+  },
+  {
+   "index": "DAX",
+   "code": "DTE",
+   "date": "2026-12-21",
+   "sentiment": "INFO",
+   "news": "EQS-CMS: Deutsche Telekom AG: Veroeffentlichung einer Kapitalmarktinformation",
+   "link": "https://www.onvista.de/news/2026/12-21-eqs-cms-deutsche-telekom-ag-veroeffentlichung-einer-kapitalmarktinformation-0-37-26595607",
+   "source": "EQS Group"
+  },
+  {
+   "index": "DAX",
+   "code": "DB1",
+   "date": "2026-12-21",
+   "sentiment": "INFO",
+   "news": "Auswahlindizes: Borussia Dortmund kommt in den SDAX",
+   "link": "https://www.onvista.de/news/2026/12-21-deutsche-boerse-news-auswahlindizes-borussia-dortmund-kommt-in-den-sdax-0-10-26595506",
+   "source": "dpa-AFX"
+  },
+  {
+   "index": "DAX",
+   "code": "MRK",
+   "date": "2026-12-21",
+   "sentiment": "BUY",
+   "news": "ANALYSE-FLASH: JPMorgan belaesst Merck KGaA auf 'Overweight' - Ziel 180 Euro",
+   "link": "https://www.onvista.de/news/2026/12-21-analyse-flash-jpmorgan-belaesst-merck-kgaa-auf-overweight-ziel-180-euro-0-10-26595318",
+   "source": "dpa-AFX"
+  },
+  {
+   "index": "DAX",
+   "code": "G1A",
+   "date": "2026-12-21",
+   "sentiment": "INFO",
+   "news": "EQS-CMS: GEA Group Aktiengesellschaft: Veroeffentlichung einer Kapitalmarktinformation",
+   "link": "https://www.onvista.de/news/2026/12-21-eqs-cms-gea-group-aktiengesellschaft-veroeffentlichung-einer-kapitalmarktinformation-0-37-265955",
+   "source": "EQS Group"
+  },
+  {
+   "index": "DAX",
+   "code": "RHM",
+   "date": "2026-12-21",
+   "sentiment": "INFO",
+   "news": "dpa-AFX-Ueberblick: UNTERNEHMEN vom 21.12.2026 - 15.15 Uhr",
+   "link": "https://www.onvista.de/news/2026/12-21-dpa-afx-ueberblick-unternehmen-vom-21-12-2026-15-15-uhr-0-10-26595547",
+   "source": "dpa-AFX"
+  },
+  {
+   "index": "DAX",
+   "code": "RWE",
+   "date": "2026-12-21",
+   "sentiment": "INFO",
+   "news": "Windenergie-Managerin: 'Deutschland hat die duemmsten Netze'",
+   "link": "https://www.onvista.de/news/2026/12-21-windenergie-managerin-deutschland-hat-die-duemmsten-netze-0-10-26595200",
+   "source": "dpa-AFX"
+  },
+  {
+   "index": "DAX",
+   "code": "MBG",
+   "date": "2026-12-21",
+   "sentiment": "INFO",
+   "news": "ROUNDUP: Verbrenner-Aus und 'Made in Europe' bleiben 2027 auf Agenda",
+   "link": "https://www.onvista.de/news/2026/12-21-roundup-verbrenner-aus-und-made-in-europe-bleiben-2027-auf-agenda-0-10-26595469",
+   "source": "dpa-AFX"
+  },
+  {
+   "index": "DAX",
+   "code": "SAP",
+   "date": "2026-12-21",
+   "sentiment": "BUY",
+   "news": "ANALYSE-FLASH: Jefferies belaesst SAP auf 'Buy'",
+   "link": "https://www.onvista.de/news/2026/12-21-analyse-flash-jefferies-belaesst-sap-auf-buy-0-10-26595444",
+   "source": "dpa-AFX"
+  },
+  {
+   "index": "DAX",
+   "code": "SIE",
+   "date": "2026-12-21",
+   "sentiment": "INFO",
+   "news": "EQS-CMS: Siemens Healthineers AG: Veroeffentlichung einer Kapitalmarktinformation",
+   "link": "https://www.onvista.de/news/2026/12-21-eqs-cms-siemens-healthineers-ag-veroeffentlichung-einer-kapitalmarktinformation-0-37-26595641",
+   "source": "EQS Group"
+  },
+  {
+   "index": "DAX",
+   "code": "VOW3",
+   "date": "2026-12-21",
+   "sentiment": "INFO",
+   "news": "ROUNDUP 2/VW-Tarifstreit: IG Metall macht Weg fuer Warnstreiks frei",
+   "link": "https://www.onvista.de/news/2026/12-21-roundup-2-vw-tarifstreit-ig-metall-macht-weg-fuer-warnstreiks-frei-0-10-26595610",
+   "source": "dpa-AFX"
+  },
+  {
+   "index": "DAX",
+   "code": "G24",
+   "date": "2026-12-21",
+   "sentiment": "INFO",
+   "news": "EQS-CMS: Scout24 SE: Veroeffentlichung einer Kapitalmarktinformation",
+   "link": "https://www.onvista.de/news/2026/12-21-eqs-cms-scout24-se-veroeffentlichung-einer-kapitalmarktinformation-0-37-26595434",
+   "source": "EQS Group"
+  },
+  {
+   "index": "DAX",
+   "code": "BAS",
+   "date": "2026-12-21",
+   "sentiment": "INFO",
+   "news": "EQS-CMS: BASF SE: Veroeffentlichung einer Kapitalmarktinformation",
+   "link": "https://www.onvista.de/news/2026/12-21-eqs-cms-basf-se-veroeffentlichung-einer-kapitalmarktinformation-0-37-26595514",
+   "source": "EQS Group"
+  },
+  {
+   "index": "DAX",
+   "code": "EOAN",
+   "date": "2026-12-21",
+   "sentiment": "INFO",
+   "news": "Windenergie-Managerin: 'Deutschland hat die duemmsten Netze'",
+   "link": "https://www.onvista.de/news/2026/12-21-windenergie-managerin-deutschland-hat-die-duemmsten-netze-0-10-26595200",
+   "source": "dpa-AFX"
+  },
+  {
+   "index": "DAX",
+   "code": "ENR",
+   "date": "2026-12-21",
+   "sentiment": "INFO",
+   "news": "Aktien Frankfurt: Weihnachtsrally laeuft",
+   "link": "https://www.onvista.de/news/2026/12-21-aktien-frankfurt-weihnachtsrally-laeuft-0-10-26595519",
+   "source": "dpa-AFX"
+  },
+  {
+   "index": "DAX",
+   "code": "SHL",
+   "date": "2026-12-21",
+   "sentiment": "INFO",
+   "news": "EQS-CMS: Siemens Healthineers AG: Veroeffentlichung einer Kapitalmarktinformation",
+   "link": "https://www.onvista.de/news/2026/12-21-eqs-cms-siemens-healthineers-ag-veroeffentlichung-einer-kapitalmarktinformation-0-37-26595641",
+   "source": "EQS Group"
+  },
+  {
+   "index": "DAX",
+   "code": "SY1",
+   "date": "2026-12-21",
+   "sentiment": "INFO",
+   "news": "EQS-PVR: Symrise AG: Veroeffentlichung gemaess § 40 Abs. 1 WpHG mit dem Ziel der europaweiten Verbreitung",
+   "link": "https://www.onvista.de/news/2026/12-21-eqs-pvr-symrise-ag-veroeffentlichung-gemaess-40-abs-1-wphg-mit-dem-ziel-der-e",
+   "source": "EQS Group"
+  },
+  {
+   "index": "MDAX",
+   "code": "ELG",
+   "date": "2026-12-21",
+   "sentiment": "INFO",
+   "news": "EQS-News: 10 Jahre Elmos Stiftung: 10 Jahre Verantwortung und Engagement",
+   "link": "https://www.onvista.de/news/2026/12-21-eqs-news-10-jahre-elmos-stiftung-10-jahre-verantwortung-und-engagement-0-37-26595367",
+   "source": "EQS Group"
+  },
+  {
+   "index": "MDAX",
+   "code": "SAX",
+   "date": "2026-12-21",
+   "sentiment": "INFO",
+   "news": "EQS-PVR: Stroeer SE & Co. KGaA: Veroeffentlichung gemaess § 40 Abs. 1 WpHG mit dem Ziel der europaw",
+   "link": "https://www.onvista.de/news/2026/12-21-eqs-pvr-stroeer-se-co-kgaa-veroeffentlichung-gemaess-40-abs-1-wphg-mit-dem-ziel-der",
+   "source": "EQS Group"
+  },
+  {
+   "index": "MDAX",
+   "code": "NDX1",
+   "date": "2026-12-21",
+   "sentiment": "INFO",
+   "news": "Windenergie-Managerin: 'Deutschland hat die duemmsten Netze'",
+   "link": "https://www.onvista.de/news/2026/12-21-windenergie-managerin-deutschland-hat-die-duemmsten-netze-0-10-26595200",
+   "source": "dpa-AFX"
+  },
+  {
+   "index": "MDAX",
+   "code": "DHER",
+   "date": "2026-12-21",
+   "sentiment": "INFO",
+   "news": "EQS-PVR: Delivery Hero SE: Veroeffentlichung gemaess § 40 Abs. 1 WpHG mit dem Ziel der europaweiten V",
+   "link": "https://www.onvista.de/news/2026/12-21-eqs-pvr-delivery-hero-se-veroeffentlichung-gemaess-40-abs-1-wphg-mit-dem-ziel-der",
+   "source": "EQS Group"
+  },
+  {
+   "index": "MDAX",
+   "code": "IOS",
+   "date": "2026-12-21",
+   "sentiment": "INFO",
+   "news": "Telekom und Bayern planen KI-Gigafactory in Schweinfurt",
+   "link": "https://www.onvista.de/news/2026/12-21-telekom-und-bayern-planen-ki-gigafactory-in-schweinfurt-0-20-26595416",
+   "source": "Reuters"
+  },
+  {
+   "index": "MDAX",
+   "code": "FPE3",
+   "date": "2026-12-21",
+   "sentiment": "INFO",
+   "news": "OTS: KfW IPEX-Bank / KfW IPEX-Bank arrangiert Milliardenfinanzierung von vier ...",
+   "link": "https://www.onvista.de/news/2026/12-21-ots-kfw-ipex-bank-kfw-ipex-bank-arrangiert-milliardenfinanzierung-von-vier-0-10-26595659",
+   "source": "dpa-AFX"
+  },
+  {
+   "index": "MDAX",
+   "code": "FTK",
+   "date": "2026-12-21",
+   "sentiment": "INFO",
+   "news": "EQS-CMS: flatexDEGIRO SE: Veroeffentlichung einer Kapitalmarktinformation",
+   "link": "https://www.onvista.de/news/2026/12-21-eqs-cms-flatexdegiro-se-veroeffentlichung-einer-kapitalmarktinformation-0-37-26595597",
+   "source": "EQS Group"
+  },
+  {
+   "index": "MDAX",
+   "code": "KBX",
+   "date": "2026-12-21",
+   "sentiment": "BUY",
+   "news": "ANALYSE-FLASH: Goldman hebt Ziel fuer Knorr-Bremse auf 120 Euro - 'Buy'",
+   "link": "https://www.onvista.de/news/2026/12-21-analyse-flash-goldman-hebt-ziel-fuer-knorr-bremse-auf-120-euro-buy-0-10-26595492",
+   "source": "dpa-AFX"
+  },
+  {
+   "index": "MDAX",
+   "code": "P911",
+   "date": "2026-12-21",
+   "sentiment": "INFO",
+   "news": "ROUNDUP: Verbrenner-Aus und 'Made in Europe' bleiben 2027 auf Agenda",
+   "link": "https://www.onvista.de/news/2026/12-21-roundup-verbrenner-aus-und-made-in-europe-bleiben-2027-auf-agenda-0-10-26595469",
+   "source": "dpa-AFX"
+  },
+  {
+   "index": "MDAX",
+   "code": "8TRA",
+   "date": "2026-12-21",
+   "sentiment": "INFO",
+   "news": "ROUNDUP/Aktien Frankfurt Schluss: Die Weihnachtsrally laeuft",
+   "link": "https://www.onvista.de/news/2026/12-21-roundup-aktien-frankfurt-schluss-die-weihnachtsrally-laeuft-0-10-26595634",
+   "source": "dpa-AFX"
+  },
+  {
+   "index": "MDAX",
+   "code": "WAF",
+   "date": "2026-12-21",
+   "sentiment": "INFO",
+   "news": "EQS-AFR: Siltronic AG: Vorabbekanntmachung ueber die Veroeffentlichung von Finanzberichten gem",
+   "link": "https://www.onvista.de/news/2026/12-21-eqs-afr-siltronic-ag-vorabbekanntmachung-ueber-die-veroeffentlichung-von-finanzberichten",
+   "source": "EQS Group"
+  },
+  {
+   "index": "SDAX",
+   "code": "1AST",
+   "date": "2026-12-21",
+   "sentiment": "INFO",
+   "news": "EQS-NVR: K",
+   "link": "https://www.onvista.de/news/2026/12-21-eqs-nvr-korrektur-der-veroeffentlichung-vom-21-12-2026-12-00-uhr-cet-cest-asta-energy-solutions-ag-veroeffentlichung-der-gesamtzahl-der-stimmrechte-nach-41-wphg-mit-dem-zie",
+   "source": "EQS Group"
+  },
+  {
+   "index": "SDAX",
+   "code": "CWC",
+   "date": "2026-12-21",
+   "sentiment": "INFO",
+   "news": "EQS-CMS: CEWE Stiftung & Co. KGaA: Veroeffentlichung einer Kapitalmarktinformation",
+   "link": "https://www.onvista.de/news/2026/12-21-eqs-cms-cewe-stiftung-co-kgaa-veroeffentlichung-einer-kapitalmarktinformation-0-37-26595390",
+   "source": "EQS Group"
+  },
+  {
+   "index": "SDAX",
+   "code": "COK",
+   "date": "2026-12-21",
+   "sentiment": "INFO",
+   "news": "EQS-PVR: CANCOM SE: Veroeffentlichung gemaess § 40 Abs. 1 WpHG mit dem Ziel der europaweiten Verbreitung",
+   "link": "https://www.onvista.de/news/2026/12-21-eqs-pvr-cancom-se-veroeffentlichung-gemaess-40-abs-1-wphg-mit-dem-ziel-der-eur",
+   "source": "EQS Group"
+  },
+  {
+   "index": "SDAX",
+   "code": "PNE3",
+   "date": "2026-12-21",
+   "sentiment": "INFO",
+   "news": "EQS-News: PNE verkauft Windenergieprojekt „Heitzelberg“ und Umspannwerk „Netze“ an BLG-Gruppe",
+   "link": "https://www.onvista.de/news/2026/12-21-eqs-news-pne-verkauft-windenergieprojekt-heitzelberg-und-umspannwerk-netze-an-blg-gruppe-",
+   "source": "EQS Group"
+  },
+  {
+   "index": "SDAX",
+   "code": "1SXP",
+   "date": "2026-12-21",
+   "sentiment": "INFO",
+   "news": "EQS-News: Biologika schneller",
+   "link": "https://www.onvista.de/news/2026/12-21-eqs-news-biologika-schneller-auf-den-markt-bringen-schott-pharma-und-der-deutsche-spezial-cdmo-psm-intensivieren-partnerschaft-fuer-die-aseptische-abfuel",
+   "source": "EQS Group"
+  },
+  {
+   "index": "SDAX",
+   "code": "DOU",
+   "date": "2026-12-21",
+   "sentiment": "INFO",
+   "news": "EQS-DD: Douglas AG: Lobelia Lux S.a r.l., Kauf",
+   "link": "https://www.onvista.de/news/2026/12-21-eqs-dd-douglas-ag-lobelia-lux-s-r-l-kauf-0-37-26595279",
+   "source": "EQS Group"
+  },
+  {
+   "index": "SDAX",
+   "code": "SPG",
+   "date": "2026-12-21",
+   "sentiment": "INFO",
+   "news": "EQS-PVR: Springer Nature AG & Co. KGaA: Veroeffentlichung gemaess § 40 Abs. 1 WpHG mit dem",
+   "link": "https://www.onvista.de/news/2026/12-21-eqs-pvr-springer-nature-ag-co-kgaa-veroeffentlichung-gemaess-40-abs-1-wphg-mit-dem-ziel-der",
+   "source": "EQS Group"
+  },
+  {
+   "index": "PDAX",
+   "code": "BYW6",
+   "date": "2026-12-21",
+   "sentiment": "INFO",
+   "news": "WOCHENAUSBLICK: Letzte Chance fuer Dax-Endspurt - Feiertags-Schwankungen moeglich",
+   "link": "https://www.onvista.de/news/2026/12-21-wochenausblick-letzte-chance-fuer-dax-endspurt-feiertags-schwankungen-moeglich-0-10-26595183",
+   "source": "dpa-AFX"
+  },
+  {
+   "index": "PDAX",
+   "code": "EKT",
+   "date": "2026-12-21",
+   "sentiment": "INFO",
+   "news": "ROUNDUP/Aktien Frankfurt Eroeffnung: Weiter erholt - Chance auf Weihnachtsrally",
+   "link": "https://www.onvista.de/news/2026/12-21-roundup-aktien-frankfurt-eroeffnung-weiter-erholt-chance-auf-weihnachtsrally-0-10-26595317",
+   "source": "dpa-AFX"
+  },
+  {
+   "index": "PDAX",
+   "code": "BVB",
+   "date": "2026-12-21",
+   "sentiment": "INFO",
+   "news": "Auswahlindizes: Borussia Dortmund kommt in den SDAX",
+   "link": "https://www.onvista.de/news/2026/12-21-deutsche-boerse-news-auswahlindizes-borussia-dortmund-kommt-in-den-sdax-0-10-26595506",
+   "source": "dpa-AFX"
+  },
+  {
+   "index": "PDAX",
+   "code": "ILM1",
+   "date": "2026-12-21",
+   "sentiment": "INFO",
+   "news": "EQS-CMS: Medios AG: Aktienrueckkauf – 5. Zwischenmeldung",
+   "link": "https://www.onvista.de/news/2026/12-21-eqs-cms-medios-ag-aktienrueckkauf-5-zwischenmeldung-0-37-26595606",
+   "source": "EQS Group"
+  }
+ ]
+}

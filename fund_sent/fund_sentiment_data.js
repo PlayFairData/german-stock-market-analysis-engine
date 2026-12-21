@@ -3,17 +3,17 @@
 window.FUND_SENT_DATA = {
   "schema_version": 2,
   "source": "live",
-  "generated": "2026-12-11 21:01:43",
-  "as_of_date": "2026-12-11",
-  "baseline_date": "2026-11-13",
+  "generated": "2026-12-19 07:51:42",
+  "as_of_date": "2026-12-19",
+  "baseline_date": "2026-11-20",
   "baseline_days": 28,
-  "baseline_age_days": 28,
+  "baseline_age_days": 29,
   "indexes": {
     "DAX": {
       "index_name": "DAX",
       "stock_count": 40,
       "usable_count": 40,
-      "median_growth": 11.15,
+      "median_growth": 11.36,
       "dir_counts": {
         "STABLE": 32,
         "DETERIORATING": 5,
@@ -21,27 +21,27 @@ window.FUND_SENT_DATA = {
         "IMPROVING": 1
       },
       "stance_counts": {
-        "NEUTRAL": 14,
-        "PRESSURE": 7,
+        "NEUTRAL": 12,
+        "PRESSURE": 8,
         "SUPPORTIVE": 18,
-        "CONFLICT": 1
+        "CONFLICT": 2
       },
       "bias_counts": {
-        "INSUFFICIENT": 13,
-        "NEGATIVE": 3,
-        "POSITIVE": 19,
-        "NEUTRAL": 5
+        "INSUFFICIENT": 12,
+        "NEGATIVE": 4,
+        "POSITIVE": 20,
+        "NEUTRAL": 4
       },
       "reaction_counts": {
-        "UP": 17,
+        "UP": 18,
         "DOWN": 16,
-        "NONE": 7
+        "NONE": 6
       },
       "lead_lag_counts": {
         "STALE_REVISION": 23,
-        "SYNCHRONOUS": 6,
-        "FUNDAMENTALS_LEAD": 7,
-        "PRICE_LEADS": 4
+        "PRICE_LEADS": 4,
+        "FUNDAMENTALS_LEAD": 10,
+        "SYNCHRONOUS": 3
       },
       "html_file": "fund_sent/fund_sentiment_DAX.html"
     },
@@ -49,35 +49,35 @@ window.FUND_SENT_DATA = {
       "index_name": "MDAX",
       "stock_count": 50,
       "usable_count": 50,
-      "median_growth": 21.0,
+      "median_growth": 20.2,
       "dir_counts": {
-        "STABLE": 29,
-        "DETERIORATING": 5,
-        "GROWTH_SLOWING": 8,
-        "IMPROVING": 8
+        "GROWTH_SLOWING": 13,
+        "STABLE": 30,
+        "DETERIORATING": 3,
+        "IMPROVING": 4
       },
       "stance_counts": {
-        "SUPPORTIVE": 25,
+        "CONFLICT": 9,
+        "SUPPORTIVE": 20,
         "PRESSURE": 3,
-        "NEUTRAL": 16,
-        "CONFLICT": 6
+        "NEUTRAL": 18
       },
       "bias_counts": {
         "POSITIVE": 28,
-        "NEUTRAL": 10,
-        "INSUFFICIENT": 12
+        "NEUTRAL": 9,
+        "INSUFFICIENT": 13
       },
       "reaction_counts": {
-        "UP": 19,
-        "DOWN": 24,
-        "NONE": 3,
-        "MIXED": 4
+        "UP": 17,
+        "DOWN": 23,
+        "NONE": 4,
+        "MIXED": 6
       },
       "lead_lag_counts": {
-        "PRICE_LEADS": 16,
-        "FUNDAMENTALS_LEAD": 22,
-        "SYNCHRONOUS": 5,
-        "STALE_REVISION": 7
+        "PRICE_LEADS": 7,
+        "STALE_REVISION": 12,
+        "SYNCHRONOUS": 12,
+        "FUNDAMENTALS_LEAD": 19
       },
       "html_file": "fund_sent/fund_sentiment_MDAX.html"
     },
@@ -87,34 +87,34 @@ window.FUND_SENT_DATA = {
       "usable_count": 70,
       "median_growth": 17.44,
       "dir_counts": {
-        "STABLE": 46,
-        "GROWTH_SLOWING": 10,
-        "DETERIORATING": 7,
+        "STABLE": 43,
+        "DETERIORATING": 9,
+        "GROWTH_SLOWING": 11,
         "IMPROVING": 7
       },
       "stance_counts": {
-        "NEUTRAL": 33,
+        "NEUTRAL": 30,
         "SUPPORTIVE": 24,
-        "CONFLICT": 8,
-        "PRESSURE": 5
+        "PRESSURE": 7,
+        "CONFLICT": 9
       },
       "bias_counts": {
-        "INSUFFICIENT": 33,
-        "POSITIVE": 28,
-        "NEUTRAL": 7,
-        "NEGATIVE": 2
+        "INSUFFICIENT": 32,
+        "POSITIVE": 29,
+        "NEGATIVE": 3,
+        "NEUTRAL": 6
       },
       "reaction_counts": {
-        "DOWN": 38,
-        "MIXED": 10,
-        "NONE": 7,
+        "DOWN": 40,
+        "MIXED": 9,
+        "NONE": 6,
         "UP": 15
       },
       "lead_lag_counts": {
-        "PRICE_LEADS": 23,
-        "FUNDAMENTALS_LEAD": 24,
-        "STALE_REVISION": 14,
-        "SYNCHRONOUS": 8,
+        "FUNDAMENTALS_LEAD": 35,
+        "PRICE_LEADS": 13,
+        "STALE_REVISION": 12,
+        "SYNCHRONOUS": 9,
         "INSUFFICIENT": 1
       },
       "html_file": "fund_sent/fund_sentiment_SDAX.html"
@@ -123,22 +123,23 @@ window.FUND_SENT_DATA = {
       "index_name": "PDAX",
       "stock_count": 14,
       "usable_count": 14,
-      "median_growth": 52.72,
+      "median_growth": 48.64,
       "dir_counts": {
-        "DETERIORATING": 3,
+        "DETERIORATING": 2,
         "STABLE": 7,
-        "GROWTH_SLOWING": 1,
+        "GROWTH_SLOWING": 2,
         "IMPROVING": 3
       },
       "stance_counts": {
-        "PRESSURE": 2,
-        "NEUTRAL": 5,
+        "PRESSURE": 1,
+        "NEUTRAL": 6,
         "SUPPORTIVE": 6,
         "CONFLICT": 1
       },
       "bias_counts": {
-        "INSUFFICIENT": 10,
-        "POSITIVE": 4
+        "INSUFFICIENT": 9,
+        "POSITIVE": 4,
+        "NEUTRAL": 1
       },
       "reaction_counts": {
         "DOWN": 7,
@@ -147,10 +148,10 @@ window.FUND_SENT_DATA = {
         "MIXED": 2
       },
       "lead_lag_counts": {
-        "FUNDAMENTALS_LEAD": 4,
+        "FUNDAMENTALS_LEAD": 2,
         "STALE_REVISION": 1,
         "PRICE_LEADS": 8,
-        "SYNCHRONOUS": 1
+        "SYNCHRONOUS": 3
       },
       "html_file": "fund_sent/fund_sentiment_PDAX.html"
     },
@@ -184,20 +185,20 @@ window.FUND_SENT_DATA = {
       "group_name": "Chemicals",
       "stock_count": 9,
       "usable_count": 9,
-      "improving_count": 4,
+      "improving_count": 3,
       "slowing_count": 0,
-      "stable_count": 4,
+      "stable_count": 5,
       "deteriorating_count": 1,
-      "breadth": 33.33,
-      "baseline_breadth": 22.22,
-      "breadth_delta": 11.11,
-      "median_magnitude": 7.05,
-      "median_growth": 1.71,
-      "reaction_breadth": 55.56,
+      "breadth": 22.22,
+      "baseline_breadth": 33.33,
+      "breadth_delta": -11.11,
+      "median_magnitude": 0.14,
+      "median_growth": 1.47,
+      "reaction_breadth": 50.0,
       "net_analyst_bias": 5,
-      "quadrant": "LEADING",
+      "quadrant": "FADING",
       "top_code": "LXS",
-      "breadth_ex_top": 50.0,
+      "breadth_ex_top": 37.5,
       "is_thin": false,
       "has_divergence": false,
       "stocks": [
@@ -218,19 +219,19 @@ window.FUND_SENT_DATA = {
       "group_name": "Technology",
       "stock_count": 9,
       "usable_count": 9,
-      "improving_count": 3,
-      "slowing_count": 0,
+      "improving_count": 2,
+      "slowing_count": 1,
       "stable_count": 6,
-      "deteriorating_count": 0,
-      "breadth": 33.33,
+      "deteriorating_count": 1,
+      "breadth": 11.11,
       "baseline_breadth": 33.33,
-      "breadth_delta": 0.0,
+      "breadth_delta": -22.22,
       "median_magnitude": 0.0,
-      "median_growth": 50.5,
+      "median_growth": 49.63,
       "reaction_breadth": -33.33,
       "net_analyst_bias": 7,
-      "quadrant": "LEADING",
-      "top_code": "AIXA",
+      "quadrant": "FADING",
+      "top_code": "SMHN",
       "breadth_ex_top": 25.0,
       "is_thin": false,
       "has_divergence": false,
@@ -259,10 +260,10 @@ window.FUND_SENT_DATA = {
       "breadth": 0.0,
       "baseline_breadth": 0.0,
       "breadth_delta": 0.0,
-      "median_magnitude": 1.07,
-      "median_growth": 6.54,
+      "median_magnitude": 1.38,
+      "median_growth": 6.98,
       "reaction_breadth": 60.0,
-      "net_analyst_bias": 1,
+      "net_analyst_bias": 0,
       "quadrant": "NEUTRAL",
       "top_code": "ALV",
       "breadth_ex_top": 0.0,
@@ -278,24 +279,105 @@ window.FUND_SENT_DATA = {
     },
     {
       "group_type": "sector",
+      "group_key": "financial_services",
+      "group_name": "Financial Services",
+      "stock_count": 17,
+      "usable_count": 17,
+      "improving_count": 1,
+      "slowing_count": 1,
+      "stable_count": 14,
+      "deteriorating_count": 2,
+      "breadth": -5.88,
+      "baseline_breadth": -11.76,
+      "breadth_delta": 5.88,
+      "median_magnitude": -1.28,
+      "median_growth": 6.84,
+      "reaction_breadth": -14.29,
+      "net_analyst_bias": 6,
+      "quadrant": "EMERGING",
+      "top_code": "DBAN",
+      "breadth_ex_top": -12.5,
+      "is_thin": false,
+      "has_divergence": false,
+      "stocks": [
+        "AT1",
+        "BRNK",
+        "DB1",
+        "DBAN",
+        "DEQ",
+        "DWS",
+        "FTK",
+        "GLJ",
+        "GYC",
+        "HABA",
+        "HYQ",
+        "LEG",
+        "MLP",
+        "MUX",
+        "PAT",
+        "TEG",
+        "VNA"
+      ]
+    },
+    {
+      "group_type": "sector",
+      "group_key": "software",
+      "group_name": "Software",
+      "stock_count": 14,
+      "usable_count": 14,
+      "improving_count": 1,
+      "slowing_count": 3,
+      "stable_count": 10,
+      "deteriorating_count": 3,
+      "breadth": -14.29,
+      "baseline_breadth": -28.57,
+      "breadth_delta": 14.28,
+      "median_magnitude": -1.18,
+      "median_growth": 21.91,
+      "reaction_breadth": -20.0,
+      "net_analyst_bias": 9,
+      "quadrant": "EMERGING",
+      "top_code": "ADN1",
+      "breadth_ex_top": -23.08,
+      "is_thin": false,
+      "has_divergence": false,
+      "stocks": [
+        "ADN1",
+        "AOF",
+        "BC8",
+        "COK",
+        "GFT",
+        "IOS",
+        "IXX",
+        "KTN",
+        "NA9",
+        "NEM",
+        "PSAN",
+        "SAP",
+        "TMV",
+        "YSN"
+      ]
+    },
+    {
+      "group_type": "sector",
       "group_key": "industrial",
       "group_name": "Industrial",
       "stock_count": 47,
       "usable_count": 47,
-      "improving_count": 9,
-      "slowing_count": 7,
-      "stable_count": 25,
-      "deteriorating_count": 13,
-      "breadth": -8.51,
-      "baseline_breadth": -10.64,
-      "breadth_delta": 2.13,
-      "median_magnitude": -1.4,
+      "improving_count": 8,
+      "slowing_count": 9,
+      "stable_count": 24,
+      "deteriorating_count": 15,
+      "breadth": -14.89,
+      "baseline_breadth": -19.15,
+      "breadth_delta": 4.26,
+      "median_magnitude": -3.56,
       "median_growth": 25.91,
-      "reaction_breadth": -36.84,
-      "net_analyst_bias": 45,
+      "reaction_breadth": -38.46,
+      "net_analyst_bias": 44,
       "quadrant": "LAGGING",
       "top_code": "8TRA",
-      "breadth_ex_top": -10.87,
+      "breadth_ex_top": -17.39,
       "is_thin": false,
       "has_divergence": false,
       "stocks": [
@@ -350,48 +432,6 @@ window.FUND_SENT_DATA = {
     },
     {
       "group_type": "sector",
-      "group_key": "financial_services",
-      "group_name": "Financial Services",
-      "stock_count": 17,
-      "usable_count": 17,
-      "improving_count": 2,
-      "slowing_count": 1,
-      "stable_count": 11,
-      "deteriorating_count": 4,
-      "breadth": -11.76,
-      "baseline_breadth": -11.76,
-      "breadth_delta": 0.0,
-      "median_magnitude": -0.79,
-      "median_growth": 9.24,
-      "reaction_breadth": -14.29,
-      "net_analyst_bias": 6,
-      "quadrant": "LAGGING",
-      "top_code": "DBAN",
-      "breadth_ex_top": -18.75,
-      "is_thin": false,
-      "has_divergence": false,
-      "stocks": [
-        "AT1",
-        "BRNK",
-        "DB1",
-        "DBAN",
-        "DEQ",
-        "DWS",
-        "FTK",
-        "GLJ",
-        "GYC",
-        "HABA",
-        "HYQ",
-        "LEG",
-        "MLP",
-        "MUX",
-        "PAT",
-        "TEG",
-        "VNA"
-      ]
-    },
-    {
-      "group_type": "sector",
       "group_key": "pharma_healthcare",
       "group_name": "Pharma & Healthcare",
       "stock_count": 18,
@@ -401,12 +441,12 @@ window.FUND_SENT_DATA = {
       "stable_count": 15,
       "deteriorating_count": 3,
       "breadth": -16.67,
-      "baseline_breadth": -11.11,
-      "breadth_delta": -5.56,
-      "median_magnitude": -0.22,
-      "median_growth": 10.05,
-      "reaction_breadth": -28.57,
-      "net_analyst_bias": 12,
+      "baseline_breadth": -5.56,
+      "breadth_delta": -11.11,
+      "median_magnitude": -0.6,
+      "median_growth": 9.83,
+      "reaction_breadth": -33.33,
+      "net_analyst_bias": 11,
       "quadrant": "LAGGING",
       "top_code": "EVT",
       "breadth_ex_top": -11.76,
@@ -444,9 +484,9 @@ window.FUND_SENT_DATA = {
       "stable_count": 5,
       "deteriorating_count": 1,
       "breadth": -16.67,
-      "baseline_breadth": 0.0,
-      "breadth_delta": -16.67,
-      "median_magnitude": -8.5,
+      "baseline_breadth": -16.67,
+      "breadth_delta": 0.0,
+      "median_magnitude": -5.11,
       "median_growth": 14.33,
       "reaction_breadth": -20.0,
       "net_analyst_bias": 3,
@@ -472,18 +512,18 @@ window.FUND_SENT_DATA = {
       "usable_count": 10,
       "improving_count": 0,
       "slowing_count": 1,
-      "stable_count": 8,
-      "deteriorating_count": 2,
-      "breadth": -20.0,
+      "stable_count": 7,
+      "deteriorating_count": 3,
+      "breadth": -30.0,
       "baseline_breadth": -20.0,
-      "breadth_delta": 0.0,
-      "median_magnitude": -1.38,
+      "breadth_delta": -10.0,
+      "median_magnitude": -0.38,
       "median_growth": 30.95,
-      "reaction_breadth": -55.56,
-      "net_analyst_bias": 6,
+      "reaction_breadth": -50.0,
+      "net_analyst_bias": 7,
       "quadrant": "LAGGING",
       "top_code": "AG1",
-      "breadth_ex_top": -11.11,
+      "breadth_ex_top": -22.22,
       "is_thin": false,
       "has_divergence": false,
       "stocks": [
@@ -501,63 +541,24 @@ window.FUND_SENT_DATA = {
     },
     {
       "group_type": "sector",
-      "group_key": "software",
-      "group_name": "Software",
-      "stock_count": 14,
-      "usable_count": 14,
-      "improving_count": 1,
-      "slowing_count": 3,
-      "stable_count": 9,
-      "deteriorating_count": 4,
-      "breadth": -21.43,
-      "baseline_breadth": -28.57,
-      "breadth_delta": 7.14,
-      "median_magnitude": -0.84,
-      "median_growth": 21.91,
-      "reaction_breadth": -20.0,
-      "net_analyst_bias": 8,
-      "quadrant": "EMERGING",
-      "top_code": "ADN1",
-      "breadth_ex_top": -30.77,
-      "is_thin": false,
-      "has_divergence": false,
-      "stocks": [
-        "ADN1",
-        "AOF",
-        "BC8",
-        "COK",
-        "GFT",
-        "IOS",
-        "IXX",
-        "KTN",
-        "NA9",
-        "NEM",
-        "PSAN",
-        "SAP",
-        "TMV",
-        "YSN"
-      ]
-    },
-    {
-      "group_type": "sector",
       "group_key": "consumer",
       "group_name": "Consumer",
       "stock_count": 9,
       "usable_count": 9,
       "improving_count": 0,
       "slowing_count": 3,
-      "stable_count": 6,
-      "deteriorating_count": 3,
-      "breadth": -33.33,
+      "stable_count": 5,
+      "deteriorating_count": 4,
+      "breadth": -44.44,
       "baseline_breadth": -22.22,
-      "breadth_delta": -11.11,
-      "median_magnitude": -1.41,
+      "breadth_delta": -22.22,
+      "median_magnitude": -3.88,
       "median_growth": 10.88,
       "reaction_breadth": -42.86,
       "net_analyst_bias": 1,
       "quadrant": "LAGGING",
       "top_code": "BOSS",
-      "breadth_ex_top": -25.0,
+      "breadth_ex_top": -37.5,
       "is_thin": false,
       "has_divergence": false,
       "stocks": [
@@ -579,19 +580,19 @@ window.FUND_SENT_DATA = {
       "stock_count": 11,
       "usable_count": 11,
       "improving_count": 0,
-      "slowing_count": 0,
-      "stable_count": 6,
-      "deteriorating_count": 5,
-      "breadth": -45.45,
+      "slowing_count": 3,
+      "stable_count": 4,
+      "deteriorating_count": 7,
+      "breadth": -63.64,
       "baseline_breadth": -27.27,
-      "breadth_delta": -18.18,
-      "median_magnitude": -14.92,
-      "median_growth": 21.47,
-      "reaction_breadth": -33.33,
-      "net_analyst_bias": 3,
+      "breadth_delta": -36.37,
+      "median_magnitude": -20.62,
+      "median_growth": 17.44,
+      "reaction_breadth": -60.0,
+      "net_analyst_bias": 2,
       "quadrant": "LAGGING",
-      "top_code": "AMV0",
-      "breadth_ex_top": -40.0,
+      "top_code": "CON",
+      "breadth_ex_top": -70.0,
       "is_thin": false,
       "has_divergence": false,
       "stocks": [
@@ -621,8 +622,8 @@ window.FUND_SENT_DATA = {
       "breadth": 25.0,
       "baseline_breadth": 0.0,
       "breadth_delta": 25.0,
-      "median_magnitude": -0.53,
-      "median_growth": 34.96,
+      "median_magnitude": -0.95,
+      "median_growth": 36.73,
       "reaction_breadth": -50.0,
       "net_analyst_bias": 0,
       "quadrant": "THIN",
@@ -650,10 +651,10 @@ window.FUND_SENT_DATA = {
       "breadth": 0.0,
       "baseline_breadth": 50.0,
       "breadth_delta": -50.0,
-      "median_magnitude": 3.36,
-      "median_growth": 9.46,
+      "median_magnitude": 3.15,
+      "median_growth": 9.77,
       "reaction_breadth": 100.0,
-      "net_analyst_bias": 2,
+      "net_analyst_bias": 1,
       "quadrant": "THIN",
       "top_code": "EOAN",
       "breadth_ex_top": 0.0,
@@ -662,35 +663,6 @@ window.FUND_SENT_DATA = {
       "stocks": [
         "EOAN",
         "RWE"
-      ]
-    },
-    {
-      "group_type": "sector",
-      "group_key": "telecommunication",
-      "group_name": "Telecommunication",
-      "stock_count": 4,
-      "usable_count": 4,
-      "improving_count": 0,
-      "slowing_count": 1,
-      "stable_count": 3,
-      "deteriorating_count": 1,
-      "breadth": -25.0,
-      "baseline_breadth": 25.0,
-      "breadth_delta": -50.0,
-      "median_magnitude": -1.96,
-      "median_growth": 23.07,
-      "reaction_breadth": 33.33,
-      "net_analyst_bias": 1,
-      "quadrant": "THIN",
-      "top_code": "1U1",
-      "breadth_ex_top": 0.0,
-      "is_thin": true,
-      "has_divergence": false,
-      "stocks": [
-        "1U1",
-        "DTE",
-        "FNTN",
-        "UTDI"
       ]
     },
     {
@@ -706,9 +678,9 @@ window.FUND_SENT_DATA = {
       "breadth": -25.0,
       "baseline_breadth": -25.0,
       "breadth_delta": 0.0,
-      "median_magnitude": -3.56,
-      "median_growth": 9.02,
-      "reaction_breadth": 0.0,
+      "median_magnitude": 1.51,
+      "median_growth": 8.19,
+      "reaction_breadth": 50.0,
       "net_analyst_bias": 3,
       "quadrant": "THIN",
       "top_code": "LHA",
@@ -735,8 +707,8 @@ window.FUND_SENT_DATA = {
       "breadth": -25.0,
       "baseline_breadth": -25.0,
       "breadth_delta": 0.0,
-      "median_magnitude": -4.98,
-      "median_growth": 20.87,
+      "median_magnitude": -7.07,
+      "median_growth": 20.78,
       "reaction_breadth": -50.0,
       "net_analyst_bias": 2,
       "quadrant": "THIN",
@@ -753,6 +725,35 @@ window.FUND_SENT_DATA = {
     },
     {
       "group_type": "sector",
+      "group_key": "telecommunication",
+      "group_name": "Telecommunication",
+      "stock_count": 4,
+      "usable_count": 4,
+      "improving_count": 0,
+      "slowing_count": 2,
+      "stable_count": 2,
+      "deteriorating_count": 2,
+      "breadth": -50.0,
+      "baseline_breadth": 0.0,
+      "breadth_delta": -50.0,
+      "median_magnitude": -3.66,
+      "median_growth": 23.07,
+      "reaction_breadth": 33.33,
+      "net_analyst_bias": 1,
+      "quadrant": "THIN",
+      "top_code": "1U1",
+      "breadth_ex_top": -33.33,
+      "is_thin": true,
+      "has_divergence": false,
+      "stocks": [
+        "1U1",
+        "DTE",
+        "FNTN",
+        "UTDI"
+      ]
+    },
+    {
+      "group_type": "sector",
       "group_key": "basic_resources",
       "group_name": "Basic resources",
       "stock_count": 2,
@@ -764,8 +765,8 @@ window.FUND_SENT_DATA = {
       "breadth": -50.0,
       "baseline_breadth": 0.0,
       "breadth_delta": -50.0,
-      "median_magnitude": -0.11,
-      "median_growth": 33.42,
+      "median_magnitude": 3.05,
+      "median_growth": 33.79,
       "reaction_breadth": 0.0,
       "net_analyst_bias": 2,
       "quadrant": "THIN",
@@ -789,8 +790,8 @@ window.FUND_SENT_DATA = {
       "stable_count": 0,
       "deteriorating_count": 2,
       "breadth": -100.0,
-      "baseline_breadth": -50.0,
-      "breadth_delta": -50.0,
+      "baseline_breadth": 0.0,
+      "breadth_delta": -100.0,
       "median_magnitude": -12.89,
       "median_growth": 74.61,
       "reaction_breadth": -100.0,
@@ -807,69 +808,6 @@ window.FUND_SENT_DATA = {
     }
   ],
   "subsectors": [
-    {
-      "group_type": "subsector",
-      "group_key": "semiconductors",
-      "group_name": "Semiconductors",
-      "stock_count": 5,
-      "usable_count": 5,
-      "improving_count": 2,
-      "slowing_count": 0,
-      "stable_count": 3,
-      "deteriorating_count": 0,
-      "breadth": 40.0,
-      "baseline_breadth": 60.0,
-      "breadth_delta": -20.0,
-      "median_magnitude": 1.11,
-      "median_growth": 61.36,
-      "reaction_breadth": -33.33,
-      "net_analyst_bias": 5,
-      "quadrant": "FADING",
-      "top_code": "AIXA",
-      "breadth_ex_top": 25.0,
-      "is_thin": false,
-      "has_divergence": false,
-      "stocks": [
-        "AIXA",
-        "ELG",
-        "IFX",
-        "SMHN",
-        "WAF"
-      ]
-    },
-    {
-      "group_type": "subsector",
-      "group_key": "chemicals_specialty",
-      "group_name": "Chemicals, Specialty",
-      "stock_count": 8,
-      "usable_count": 8,
-      "improving_count": 4,
-      "slowing_count": 0,
-      "stable_count": 3,
-      "deteriorating_count": 1,
-      "breadth": 37.5,
-      "baseline_breadth": 25.0,
-      "breadth_delta": 12.5,
-      "median_magnitude": 6.39,
-      "median_growth": 6.79,
-      "reaction_breadth": 50.0,
-      "net_analyst_bias": 4,
-      "quadrant": "LEADING",
-      "top_code": "LXS",
-      "breadth_ex_top": 57.14,
-      "is_thin": false,
-      "has_divergence": false,
-      "stocks": [
-        "ACT0",
-        "BAS",
-        "EVK",
-        "FPE3",
-        "LXS",
-        "SGL",
-        "SY1",
-        "WCH"
-      ]
-    },
     {
       "group_type": "subsector",
       "group_key": "communications_technology",
@@ -911,8 +849,8 @@ window.FUND_SENT_DATA = {
       "breadth": 25.0,
       "baseline_breadth": 0.0,
       "breadth_delta": 25.0,
-      "median_magnitude": -0.53,
-      "median_growth": 34.96,
+      "median_magnitude": -0.95,
+      "median_growth": 36.73,
       "reaction_breadth": -50.0,
       "net_analyst_bias": 0,
       "quadrant": "LEADING",
@@ -929,34 +867,35 @@ window.FUND_SENT_DATA = {
     },
     {
       "group_type": "subsector",
-      "group_key": "advanced_industrial_equipment",
-      "group_name": "Advanced Industrial Equipment",
-      "stock_count": 7,
-      "usable_count": 7,
-      "improving_count": 2,
-      "slowing_count": 1,
+      "group_key": "chemicals_specialty",
+      "group_name": "Chemicals, Specialty",
+      "stock_count": 8,
+      "usable_count": 8,
+      "improving_count": 3,
+      "slowing_count": 0,
       "stable_count": 4,
       "deteriorating_count": 1,
-      "breadth": 14.29,
-      "baseline_breadth": 0.0,
-      "breadth_delta": 14.29,
-      "median_magnitude": 5.22,
-      "median_growth": 32.29,
-      "reaction_breadth": 100.0,
-      "net_analyst_bias": 7,
-      "quadrant": "LEADING",
-      "top_code": "LPK",
-      "breadth_ex_top": 33.33,
+      "breadth": 25.0,
+      "baseline_breadth": 37.5,
+      "breadth_delta": -12.5,
+      "median_magnitude": 2.57,
+      "median_growth": 6.92,
+      "reaction_breadth": 50.0,
+      "net_analyst_bias": 4,
+      "quadrant": "FADING",
+      "top_code": "LXS",
+      "breadth_ex_top": 42.86,
       "is_thin": false,
       "has_divergence": false,
       "stocks": [
-        "1AST",
-        "BSL",
-        "HAG",
-        "JEN",
-        "LPK",
-        "TPE",
-        "V6C"
+        "ACT0",
+        "BAS",
+        "EVK",
+        "FPE3",
+        "LXS",
+        "SGL",
+        "SY1",
+        "WCH"
       ]
     },
     {
@@ -993,65 +932,64 @@ window.FUND_SENT_DATA = {
     },
     {
       "group_type": "subsector",
-      "group_key": "renewable_energies",
-      "group_name": "Renewable Energies",
-      "stock_count": 7,
-      "usable_count": 7,
-      "improving_count": 2,
+      "group_key": "semiconductors",
+      "group_name": "Semiconductors",
+      "stock_count": 5,
+      "usable_count": 5,
+      "improving_count": 1,
       "slowing_count": 1,
       "stable_count": 3,
-      "deteriorating_count": 2,
+      "deteriorating_count": 1,
       "breadth": 0.0,
-      "baseline_breadth": -14.29,
-      "breadth_delta": 14.29,
-      "median_magnitude": -7.18,
-      "median_growth": 92.22,
+      "baseline_breadth": 40.0,
+      "breadth_delta": -40.0,
+      "median_magnitude": 0.82,
+      "median_growth": 61.36,
       "reaction_breadth": -33.33,
-      "net_analyst_bias": 11,
-      "quadrant": "EMERGING",
-      "top_code": "NDX1",
-      "breadth_ex_top": -16.67,
+      "net_analyst_bias": 5,
+      "quadrant": "FADING",
+      "top_code": "SMHN",
+      "breadth_ex_top": 25.0,
       "is_thin": false,
       "has_divergence": false,
       "stocks": [
-        "EKT",
-        "F3C",
-        "NCH2",
-        "NDX1",
-        "PNE3",
-        "S92",
-        "VBK"
+        "AIXA",
+        "ELG",
+        "IFX",
+        "SMHN",
+        "WAF"
       ]
     },
     {
       "group_type": "subsector",
-      "group_key": "heavy_machinery",
-      "group_name": "Heavy Machinery",
-      "stock_count": 6,
-      "usable_count": 6,
+      "group_key": "advanced_industrial_equipment",
+      "group_name": "Advanced Industrial Equipment",
+      "stock_count": 7,
+      "usable_count": 7,
       "improving_count": 1,
       "slowing_count": 1,
-      "stable_count": 4,
+      "stable_count": 5,
       "deteriorating_count": 1,
       "breadth": 0.0,
       "baseline_breadth": 0.0,
       "breadth_delta": 0.0,
-      "median_magnitude": -0.78,
-      "median_growth": 23.38,
-      "reaction_breadth": -100.0,
-      "net_analyst_bias": 10,
+      "median_magnitude": 4.16,
+      "median_growth": 32.29,
+      "reaction_breadth": 33.33,
+      "net_analyst_bias": 7,
       "quadrant": "NEUTRAL",
-      "top_code": "8TRA",
-      "breadth_ex_top": -20.0,
+      "top_code": "LPK",
+      "breadth_ex_top": 16.67,
       "is_thin": false,
       "has_divergence": false,
       "stocks": [
-        "8TRA",
-        "AIR",
-        "DTG",
-        "MTX",
-        "RHM",
-        "TKMS"
+        "1AST",
+        "BSL",
+        "HAG",
+        "JEN",
+        "LPK",
+        "TPE",
+        "V6C"
       ]
     },
     {
@@ -1067,10 +1005,10 @@ window.FUND_SENT_DATA = {
       "breadth": 0.0,
       "baseline_breadth": 0.0,
       "breadth_delta": 0.0,
-      "median_magnitude": 0.53,
+      "median_magnitude": 0.0,
       "median_growth": 8.64,
-      "reaction_breadth": -20.0,
-      "net_analyst_bias": 2,
+      "reaction_breadth": 0.0,
+      "net_analyst_bias": 1,
       "quadrant": "NEUTRAL",
       "top_code": "AFX",
       "breadth_ex_top": 0.0,
@@ -1086,34 +1024,6 @@ window.FUND_SENT_DATA = {
     },
     {
       "group_type": "subsector",
-      "group_key": "retail_specialty",
-      "group_name": "Retail, Specialty",
-      "stock_count": 3,
-      "usable_count": 3,
-      "improving_count": 0,
-      "slowing_count": 0,
-      "stable_count": 3,
-      "deteriorating_count": 0,
-      "breadth": 0.0,
-      "baseline_breadth": 0.0,
-      "breadth_delta": 0.0,
-      "median_magnitude": -0.14,
-      "median_growth": 6.04,
-      "reaction_breadth": -100.0,
-      "net_analyst_bias": 0,
-      "quadrant": "NEUTRAL",
-      "top_code": "DOU",
-      "breadth_ex_top": 0.0,
-      "is_thin": false,
-      "has_divergence": false,
-      "stocks": [
-        "DOU",
-        "FIE",
-        "HBH"
-      ]
-    },
-    {
-      "group_type": "subsector",
       "group_key": "re_insurance",
       "group_name": "Re-Insurance",
       "stock_count": 3,
@@ -1125,8 +1035,8 @@ window.FUND_SENT_DATA = {
       "breadth": 0.0,
       "baseline_breadth": 0.0,
       "breadth_delta": 0.0,
-      "median_magnitude": 1.6,
-      "median_growth": 4.88,
+      "median_magnitude": 1.92,
+      "median_growth": 5.1,
       "reaction_breadth": 100.0,
       "net_analyst_bias": 1,
       "quadrant": "NEUTRAL",
@@ -1151,12 +1061,12 @@ window.FUND_SENT_DATA = {
       "stable_count": 5,
       "deteriorating_count": 3,
       "breadth": -10.0,
-      "baseline_breadth": 10.0,
-      "breadth_delta": -20.0,
+      "baseline_breadth": 0.0,
+      "breadth_delta": -10.0,
       "median_magnitude": -2.29,
       "median_growth": 41.28,
-      "reaction_breadth": -50.0,
-      "net_analyst_bias": 5,
+      "reaction_breadth": -42.86,
+      "net_analyst_bias": 4,
       "quadrant": "LAGGING",
       "top_code": "BFSA",
       "breadth_ex_top": -22.22,
@@ -1177,54 +1087,24 @@ window.FUND_SENT_DATA = {
     },
     {
       "group_type": "subsector",
-      "group_key": "industrial_diversified",
-      "group_name": "Industrial, Diversified",
-      "stock_count": 5,
-      "usable_count": 5,
-      "improving_count": 1,
-      "slowing_count": 2,
-      "stable_count": 2,
-      "deteriorating_count": 2,
-      "breadth": -20.0,
-      "baseline_breadth": 0.0,
-      "breadth_delta": -20.0,
-      "median_magnitude": 2.4,
-      "median_growth": 7.58,
-      "reaction_breadth": -20.0,
-      "net_analyst_bias": 3,
-      "quadrant": "LAGGING",
-      "top_code": "MBB",
-      "breadth_ex_top": -50.0,
-      "is_thin": false,
-      "has_divergence": false,
-      "stocks": [
-        "ENR",
-        "INH",
-        "MBB",
-        "SIE",
-        "TKA"
-      ]
-    },
-    {
-      "group_type": "subsector",
       "group_key": "real_estate",
       "group_name": "Real Estate",
       "stock_count": 9,
       "usable_count": 9,
-      "improving_count": 1,
+      "improving_count": 0,
       "slowing_count": 0,
-      "stable_count": 5,
-      "deteriorating_count": 3,
-      "breadth": -22.22,
+      "stable_count": 8,
+      "deteriorating_count": 1,
+      "breadth": -11.11,
       "baseline_breadth": -11.11,
-      "breadth_delta": -11.11,
-      "median_magnitude": -6.83,
-      "median_growth": 0.0,
+      "breadth_delta": 0.0,
+      "median_magnitude": -7.86,
+      "median_growth": -4.17,
       "reaction_breadth": -50.0,
       "net_analyst_bias": 2,
       "quadrant": "LAGGING",
-      "top_code": "TEG",
-      "breadth_ex_top": -37.5,
+      "top_code": "HABA",
+      "breadth_ex_top": 0.0,
       "is_thin": false,
       "has_divergence": false,
       "stocks": [
@@ -1241,6 +1121,99 @@ window.FUND_SENT_DATA = {
     },
     {
       "group_type": "subsector",
+      "group_key": "renewable_energies",
+      "group_name": "Renewable Energies",
+      "stock_count": 7,
+      "usable_count": 7,
+      "improving_count": 2,
+      "slowing_count": 2,
+      "stable_count": 2,
+      "deteriorating_count": 3,
+      "breadth": -14.29,
+      "baseline_breadth": -28.57,
+      "breadth_delta": 14.28,
+      "median_magnitude": -7.42,
+      "median_growth": 91.11,
+      "reaction_breadth": -33.33,
+      "net_analyst_bias": 11,
+      "quadrant": "EMERGING",
+      "top_code": "NDX1",
+      "breadth_ex_top": -33.33,
+      "is_thin": false,
+      "has_divergence": false,
+      "stocks": [
+        "EKT",
+        "F3C",
+        "NCH2",
+        "NDX1",
+        "PNE3",
+        "S92",
+        "VBK"
+      ]
+    },
+    {
+      "group_type": "subsector",
+      "group_key": "heavy_machinery",
+      "group_name": "Heavy Machinery",
+      "stock_count": 6,
+      "usable_count": 6,
+      "improving_count": 1,
+      "slowing_count": 2,
+      "stable_count": 3,
+      "deteriorating_count": 2,
+      "breadth": -16.67,
+      "baseline_breadth": 0.0,
+      "breadth_delta": -16.67,
+      "median_magnitude": -2.9,
+      "median_growth": 22.77,
+      "reaction_breadth": -100.0,
+      "net_analyst_bias": 9,
+      "quadrant": "LAGGING",
+      "top_code": "8TRA",
+      "breadth_ex_top": -40.0,
+      "is_thin": false,
+      "has_divergence": false,
+      "stocks": [
+        "8TRA",
+        "AIR",
+        "DTG",
+        "MTX",
+        "RHM",
+        "TKMS"
+      ]
+    },
+    {
+      "group_type": "subsector",
+      "group_key": "industrial_diversified",
+      "group_name": "Industrial, Diversified",
+      "stock_count": 5,
+      "usable_count": 5,
+      "improving_count": 1,
+      "slowing_count": 2,
+      "stable_count": 2,
+      "deteriorating_count": 2,
+      "breadth": -20.0,
+      "baseline_breadth": -20.0,
+      "breadth_delta": 0.0,
+      "median_magnitude": 2.47,
+      "median_growth": 7.58,
+      "reaction_breadth": -20.0,
+      "net_analyst_bias": 4,
+      "quadrant": "LAGGING",
+      "top_code": "MBB",
+      "breadth_ex_top": -50.0,
+      "is_thin": false,
+      "has_divergence": false,
+      "stocks": [
+        "ENR",
+        "INH",
+        "MBB",
+        "SIE",
+        "TKA"
+      ]
+    },
+    {
+      "group_type": "subsector",
       "group_key": "industrial_machinery",
       "group_name": "Industrial Machinery",
       "stock_count": 12,
@@ -1250,10 +1223,10 @@ window.FUND_SENT_DATA = {
       "stable_count": 7,
       "deteriorating_count": 4,
       "breadth": -25.0,
-      "baseline_breadth": -41.67,
-      "breadth_delta": 16.67,
-      "median_magnitude": -5.76,
-      "median_growth": 18.39,
+      "baseline_breadth": -50.0,
+      "breadth_delta": 25.0,
+      "median_magnitude": -5.87,
+      "median_growth": 18.06,
       "reaction_breadth": -63.64,
       "net_analyst_bias": 9,
       "quadrant": "EMERGING",
@@ -1289,8 +1262,8 @@ window.FUND_SENT_DATA = {
       "breadth": -25.0,
       "baseline_breadth": 0.0,
       "breadth_delta": -25.0,
-      "median_magnitude": 0.7,
-      "median_growth": 10.67,
+      "median_magnitude": 0.63,
+      "median_growth": 10.79,
       "reaction_breadth": 0.0,
       "net_analyst_bias": 3,
       "quadrant": "LAGGING",
@@ -1318,7 +1291,7 @@ window.FUND_SENT_DATA = {
       "breadth": -25.0,
       "baseline_breadth": -25.0,
       "breadth_delta": 0.0,
-      "median_magnitude": 1.22,
+      "median_magnitude": 0.19,
       "median_growth": 13.3,
       "reaction_breadth": 50.0,
       "net_analyst_bias": 1,
@@ -1347,7 +1320,7 @@ window.FUND_SENT_DATA = {
       "breadth": -25.0,
       "baseline_breadth": -25.0,
       "breadth_delta": 0.0,
-      "median_magnitude": -11.14,
+      "median_magnitude": -10.58,
       "median_growth": 45.29,
       "reaction_breadth": -33.33,
       "net_analyst_bias": 3,
@@ -1376,10 +1349,10 @@ window.FUND_SENT_DATA = {
       "breadth": -28.57,
       "baseline_breadth": -28.57,
       "breadth_delta": 0.0,
-      "median_magnitude": -2.62,
-      "median_growth": 51.79,
-      "reaction_breadth": -33.33,
-      "net_analyst_bias": 6,
+      "median_magnitude": 0.82,
+      "median_growth": 49.09,
+      "reaction_breadth": -20.0,
+      "net_analyst_bias": 7,
       "quadrant": "LAGGING",
       "top_code": "AG1",
       "breadth_ex_top": -16.67,
@@ -1397,33 +1370,61 @@ window.FUND_SENT_DATA = {
     },
     {
       "group_type": "subsector",
-      "group_key": "auto_parts_equipment",
-      "group_name": "Auto Parts & Equipment",
+      "group_key": "software",
+      "group_name": "Software",
       "stock_count": 6,
       "usable_count": 6,
       "improving_count": 0,
-      "slowing_count": 0,
+      "slowing_count": 2,
       "stable_count": 4,
       "deteriorating_count": 2,
       "breadth": -33.33,
+      "baseline_breadth": -50.0,
+      "breadth_delta": 16.67,
+      "median_magnitude": -5.46,
+      "median_growth": 19.11,
+      "reaction_breadth": -50.0,
+      "net_analyst_bias": 4,
+      "quadrant": "EMERGING",
+      "top_code": "IXX",
+      "breadth_ex_top": -20.0,
+      "is_thin": false,
+      "has_divergence": true,
+      "stocks": [
+        "AOF",
+        "IXX",
+        "NEM",
+        "PSAN",
+        "SAP",
+        "TMV"
+      ]
+    },
+    {
+      "group_type": "subsector",
+      "group_key": "retail_specialty",
+      "group_name": "Retail, Specialty",
+      "stock_count": 3,
+      "usable_count": 3,
+      "improving_count": 0,
+      "slowing_count": 0,
+      "stable_count": 2,
+      "deteriorating_count": 1,
+      "breadth": -33.33,
       "baseline_breadth": 0.0,
       "breadth_delta": -33.33,
-      "median_magnitude": -5.38,
-      "median_growth": 19.45,
-      "reaction_breadth": 20.0,
-      "net_analyst_bias": 2,
+      "median_magnitude": -0.61,
+      "median_growth": 6.04,
+      "reaction_breadth": -100.0,
+      "net_analyst_bias": 0,
       "quadrant": "LAGGING",
-      "top_code": "AMV0",
-      "breadth_ex_top": -20.0,
+      "top_code": "DOU",
+      "breadth_ex_top": 0.0,
       "is_thin": false,
       "has_divergence": false,
       "stocks": [
-        "AMV0",
-        "CON",
-        "HLE",
-        "JST",
-        "SFQ",
-        "SHA0"
+        "DOU",
+        "FIE",
+        "HBH"
       ]
     },
     {
@@ -1437,10 +1438,10 @@ window.FUND_SENT_DATA = {
       "stable_count": 2,
       "deteriorating_count": 1,
       "breadth": -33.33,
-      "baseline_breadth": -33.33,
-      "breadth_delta": 0.0,
-      "median_magnitude": -1.71,
-      "median_growth": 5.52,
+      "baseline_breadth": 0.0,
+      "breadth_delta": -33.33,
+      "median_magnitude": -2.08,
+      "median_growth": 4.97,
       "reaction_breadth": -100.0,
       "net_analyst_bias": 3,
       "quadrant": "LAGGING",
@@ -1456,37 +1457,6 @@ window.FUND_SENT_DATA = {
     },
     {
       "group_type": "subsector",
-      "group_key": "software",
-      "group_name": "Software",
-      "stock_count": 6,
-      "usable_count": 6,
-      "improving_count": 0,
-      "slowing_count": 2,
-      "stable_count": 3,
-      "deteriorating_count": 3,
-      "breadth": -50.0,
-      "baseline_breadth": -50.0,
-      "breadth_delta": 0.0,
-      "median_magnitude": -6.54,
-      "median_growth": 18.97,
-      "reaction_breadth": -50.0,
-      "net_analyst_bias": 3,
-      "quadrant": "LAGGING",
-      "top_code": "AOF",
-      "breadth_ex_top": -60.0,
-      "is_thin": false,
-      "has_divergence": false,
-      "stocks": [
-        "AOF",
-        "IXX",
-        "NEM",
-        "PSAN",
-        "SAP",
-        "TMV"
-      ]
-    },
-    {
-      "group_type": "subsector",
       "group_key": "automobile_manufacturers",
       "group_name": "Automobile Manufacturers",
       "stock_count": 5,
@@ -1498,10 +1468,10 @@ window.FUND_SENT_DATA = {
       "breadth": -60.0,
       "baseline_breadth": -60.0,
       "breadth_delta": 0.0,
-      "median_magnitude": -19.12,
-      "median_growth": 52.17,
+      "median_magnitude": -20.62,
+      "median_growth": 50.3,
       "reaction_breadth": -100.0,
-      "net_analyst_bias": 1,
+      "net_analyst_bias": 0,
       "quadrant": "LAGGING",
       "top_code": "P911",
       "breadth_ex_top": -75.0,
@@ -1517,6 +1487,37 @@ window.FUND_SENT_DATA = {
     },
     {
       "group_type": "subsector",
+      "group_key": "auto_parts_equipment",
+      "group_name": "Auto Parts & Equipment",
+      "stock_count": 6,
+      "usable_count": 6,
+      "improving_count": 0,
+      "slowing_count": 3,
+      "stable_count": 2,
+      "deteriorating_count": 4,
+      "breadth": -66.67,
+      "baseline_breadth": 0.0,
+      "breadth_delta": -66.67,
+      "median_magnitude": -20.59,
+      "median_growth": 16.46,
+      "reaction_breadth": -33.33,
+      "net_analyst_bias": 2,
+      "quadrant": "LAGGING",
+      "top_code": "CON",
+      "breadth_ex_top": -80.0,
+      "is_thin": false,
+      "has_divergence": false,
+      "stocks": [
+        "AMV0",
+        "CON",
+        "HLE",
+        "JST",
+        "SFQ",
+        "SHA0"
+      ]
+    },
+    {
+      "group_type": "subsector",
       "group_key": "clothing_footwear",
       "group_name": "Clothing & Footwear",
       "stock_count": 3,
@@ -1528,7 +1529,7 @@ window.FUND_SENT_DATA = {
       "breadth": -66.67,
       "baseline_breadth": -66.67,
       "breadth_delta": 0.0,
-      "median_magnitude": -13.51,
+      "median_magnitude": -14.04,
       "median_growth": 21.41,
       "reaction_breadth": -33.33,
       "net_analyst_bias": -1,
@@ -1583,10 +1584,10 @@ window.FUND_SENT_DATA = {
       "breadth": 0.0,
       "baseline_breadth": 50.0,
       "breadth_delta": -50.0,
-      "median_magnitude": 3.36,
-      "median_growth": 9.46,
+      "median_magnitude": 3.15,
+      "median_growth": 9.77,
       "reaction_breadth": 100.0,
-      "net_analyst_bias": 2,
+      "net_analyst_bias": 1,
       "quadrant": "THIN",
       "top_code": "EOAN",
       "breadth_ex_top": 0.0,
@@ -1610,10 +1611,10 @@ window.FUND_SENT_DATA = {
       "breadth": 0.0,
       "baseline_breadth": 0.0,
       "breadth_delta": 0.0,
-      "median_magnitude": 0.05,
-      "median_growth": 9.09,
-      "reaction_breadth": 100.0,
-      "net_analyst_bias": 0,
+      "median_magnitude": -0.86,
+      "median_growth": 7.07,
+      "reaction_breadth": 0.0,
+      "net_analyst_bias": 1,
       "quadrant": "THIN",
       "top_code": null,
       "breadth_ex_top": 0.0,
@@ -1636,10 +1637,10 @@ window.FUND_SENT_DATA = {
       "breadth": 0.0,
       "baseline_breadth": 0.0,
       "breadth_delta": 0.0,
-      "median_magnitude": 0.54,
-      "median_growth": 18.71,
+      "median_magnitude": 0.69,
+      "median_growth": 18.52,
       "reaction_breadth": 0.0,
-      "net_analyst_bias": 0,
+      "net_analyst_bias": -1,
       "quadrant": "THIN",
       "top_code": "ALV",
       "breadth_ex_top": 0.0,
@@ -1663,8 +1664,8 @@ window.FUND_SENT_DATA = {
       "breadth": 0.0,
       "baseline_breadth": 0.0,
       "breadth_delta": 0.0,
-      "median_magnitude": 0.08,
-      "median_growth": 5.83,
+      "median_magnitude": 0.25,
+      "median_growth": 5.75,
       "reaction_breadth": 0.0,
       "net_analyst_bias": 0,
       "quadrant": "THIN",
@@ -1690,8 +1691,8 @@ window.FUND_SENT_DATA = {
       "breadth": 0.0,
       "baseline_breadth": 0.0,
       "breadth_delta": 0.0,
-      "median_magnitude": 1.48,
-      "median_growth": 13.11,
+      "median_magnitude": 1.31,
+      "median_growth": 13.04,
       "reaction_breadth": 100.0,
       "net_analyst_bias": 1,
       "quadrant": "THIN",
@@ -1717,9 +1718,9 @@ window.FUND_SENT_DATA = {
       "breadth": 0.0,
       "baseline_breadth": 0.0,
       "breadth_delta": 0.0,
-      "median_magnitude": 3.4,
-      "median_growth": 9.7,
-      "reaction_breadth": 0.0,
+      "median_magnitude": 4.07,
+      "median_growth": 9.92,
+      "reaction_breadth": 100.0,
       "net_analyst_bias": 2,
       "quadrant": "THIN",
       "top_code": null,
@@ -1728,33 +1729,6 @@ window.FUND_SENT_DATA = {
       "has_divergence": false,
       "stocks": [
         "DHL"
-      ]
-    },
-    {
-      "group_type": "subsector",
-      "group_key": "telecommunication_services",
-      "group_name": "Telecommunication Services",
-      "stock_count": 2,
-      "usable_count": 2,
-      "improving_count": 0,
-      "slowing_count": 0,
-      "stable_count": 2,
-      "deteriorating_count": 0,
-      "breadth": 0.0,
-      "baseline_breadth": 0.0,
-      "breadth_delta": 0.0,
-      "median_magnitude": -1.68,
-      "median_growth": 21.82,
-      "reaction_breadth": 100.0,
-      "net_analyst_bias": 1,
-      "quadrant": "THIN",
-      "top_code": "DTE",
-      "breadth_ex_top": 0.0,
-      "is_thin": true,
-      "has_divergence": false,
-      "stocks": [
-        "DTE",
-        "UTDI"
       ]
     },
     {
@@ -1796,9 +1770,9 @@ window.FUND_SENT_DATA = {
       "breadth": 0.0,
       "baseline_breadth": 0.0,
       "breadth_delta": 0.0,
-      "median_magnitude": -3.56,
-      "median_growth": 4.95,
-      "reaction_breadth": -100.0,
+      "median_magnitude": 1.06,
+      "median_growth": 4.33,
+      "reaction_breadth": 0.0,
       "net_analyst_bias": 1,
       "quadrant": "THIN",
       "top_code": "FRA",
@@ -1823,8 +1797,8 @@ window.FUND_SENT_DATA = {
       "breadth": 0.0,
       "baseline_breadth": 0.0,
       "breadth_delta": 0.0,
-      "median_magnitude": -4.98,
-      "median_growth": 6.86,
+      "median_magnitude": -7.07,
+      "median_growth": 6.77,
       "reaction_breadth": -100.0,
       "net_analyst_bias": 1,
       "quadrant": "THIN",
@@ -1850,7 +1824,7 @@ window.FUND_SENT_DATA = {
       "breadth": 0.0,
       "baseline_breadth": 0.0,
       "breadth_delta": 0.0,
-      "median_magnitude": -0.3,
+      "median_magnitude": -0.96,
       "median_growth": 25.68,
       "reaction_breadth": 100.0,
       "net_analyst_bias": 0,
@@ -1876,10 +1850,10 @@ window.FUND_SENT_DATA = {
       "breadth": 0.0,
       "baseline_breadth": 0.0,
       "breadth_delta": 0.0,
-      "median_magnitude": -3.97,
-      "median_growth": 13.0,
+      "median_magnitude": -4.09,
+      "median_growth": 12.25,
       "reaction_breadth": -100.0,
-      "net_analyst_bias": 1,
+      "net_analyst_bias": 0,
       "quadrant": "THIN",
       "top_code": null,
       "breadth_ex_top": 0.0,
@@ -1902,8 +1876,8 @@ window.FUND_SENT_DATA = {
       "breadth": 0.0,
       "baseline_breadth": 0.0,
       "breadth_delta": 0.0,
-      "median_magnitude": -1.5,
-      "median_growth": 65.02,
+      "median_magnitude": -0.04,
+      "median_growth": 60.26,
       "reaction_breadth": -100.0,
       "net_analyst_bias": 2,
       "quadrant": "THIN",
@@ -1928,7 +1902,7 @@ window.FUND_SENT_DATA = {
       "breadth": 0.0,
       "baseline_breadth": 0.0,
       "breadth_delta": 0.0,
-      "median_magnitude": -11.55,
+      "median_magnitude": -8.15,
       "median_growth": 13.02,
       "reaction_breadth": -100.0,
       "net_analyst_bias": 1,
@@ -1981,9 +1955,9 @@ window.FUND_SENT_DATA = {
       "breadth": 0.0,
       "baseline_breadth": 0.0,
       "breadth_delta": 0.0,
-      "median_magnitude": 9.68,
-      "median_growth": 1.71,
-      "reaction_breadth": 100.0,
+      "median_magnitude": -10.37,
+      "median_growth": -12.82,
+      "reaction_breadth": 0.0,
       "net_analyst_bias": 1,
       "quadrant": "THIN",
       "top_code": null,
@@ -2048,87 +2022,6 @@ window.FUND_SENT_DATA = {
     },
     {
       "group_type": "subsector",
-      "group_key": "movies_entertainment",
-      "group_name": "Movies & Entertainment",
-      "stock_count": 2,
-      "usable_count": 2,
-      "improving_count": 0,
-      "slowing_count": 1,
-      "stable_count": 1,
-      "deteriorating_count": 1,
-      "breadth": -50.0,
-      "baseline_breadth": 0.0,
-      "breadth_delta": -50.0,
-      "median_magnitude": -5.67,
-      "median_growth": 55.26,
-      "reaction_breadth": 0.0,
-      "net_analyst_bias": 1,
-      "quadrant": "THIN",
-      "top_code": "BVB",
-      "breadth_ex_top": 0.0,
-      "is_thin": true,
-      "has_divergence": false,
-      "stocks": [
-        "BVB",
-        "EVD"
-      ]
-    },
-    {
-      "group_type": "subsector",
-      "group_key": "leisure",
-      "group_name": "Leisure",
-      "stock_count": 2,
-      "usable_count": 2,
-      "improving_count": 0,
-      "slowing_count": 1,
-      "stable_count": 1,
-      "deteriorating_count": 1,
-      "breadth": -50.0,
-      "baseline_breadth": 0.0,
-      "breadth_delta": -50.0,
-      "median_magnitude": -3.86,
-      "median_growth": 6.75,
-      "reaction_breadth": -100.0,
-      "net_analyst_bias": 1,
-      "quadrant": "THIN",
-      "top_code": "CWC",
-      "breadth_ex_top": -100.0,
-      "is_thin": true,
-      "has_divergence": false,
-      "stocks": [
-        "CWC",
-        "TUI1"
-      ]
-    },
-    {
-      "group_type": "subsector",
-      "group_key": "steel_other_metals",
-      "group_name": "Steel & Other Metals",
-      "stock_count": 2,
-      "usable_count": 2,
-      "improving_count": 0,
-      "slowing_count": 0,
-      "stable_count": 1,
-      "deteriorating_count": 1,
-      "breadth": -50.0,
-      "baseline_breadth": 0.0,
-      "breadth_delta": -50.0,
-      "median_magnitude": -0.11,
-      "median_growth": 33.42,
-      "reaction_breadth": 0.0,
-      "net_analyst_bias": 2,
-      "quadrant": "THIN",
-      "top_code": "NDA",
-      "breadth_ex_top": 0.0,
-      "is_thin": true,
-      "has_divergence": false,
-      "stocks": [
-        "NDA",
-        "SZG"
-      ]
-    },
-    {
-      "group_type": "subsector",
       "group_key": "wireless_communication",
       "group_name": "Wireless Communication",
       "stock_count": 2,
@@ -2138,9 +2031,9 @@ window.FUND_SENT_DATA = {
       "stable_count": 1,
       "deteriorating_count": 1,
       "breadth": -50.0,
-      "baseline_breadth": 50.0,
-      "breadth_delta": -100.0,
-      "median_magnitude": -14.99,
+      "baseline_breadth": 0.0,
+      "breadth_delta": -50.0,
+      "median_magnitude": -11.54,
       "median_growth": 42.43,
       "reaction_breadth": 0.0,
       "net_analyst_bias": 0,
@@ -2156,6 +2049,87 @@ window.FUND_SENT_DATA = {
     },
     {
       "group_type": "subsector",
+      "group_key": "telecommunication_services",
+      "group_name": "Telecommunication Services",
+      "stock_count": 2,
+      "usable_count": 2,
+      "improving_count": 0,
+      "slowing_count": 1,
+      "stable_count": 1,
+      "deteriorating_count": 1,
+      "breadth": -50.0,
+      "baseline_breadth": 0.0,
+      "breadth_delta": -50.0,
+      "median_magnitude": -3.18,
+      "median_growth": 21.82,
+      "reaction_breadth": 100.0,
+      "net_analyst_bias": 1,
+      "quadrant": "THIN",
+      "top_code": "DTE",
+      "breadth_ex_top": -100.0,
+      "is_thin": true,
+      "has_divergence": false,
+      "stocks": [
+        "DTE",
+        "UTDI"
+      ]
+    },
+    {
+      "group_type": "subsector",
+      "group_key": "steel_other_metals",
+      "group_name": "Steel & Other Metals",
+      "stock_count": 2,
+      "usable_count": 2,
+      "improving_count": 0,
+      "slowing_count": 0,
+      "stable_count": 1,
+      "deteriorating_count": 1,
+      "breadth": -50.0,
+      "baseline_breadth": 0.0,
+      "breadth_delta": -50.0,
+      "median_magnitude": 3.05,
+      "median_growth": 33.79,
+      "reaction_breadth": 0.0,
+      "net_analyst_bias": 2,
+      "quadrant": "THIN",
+      "top_code": "NDA",
+      "breadth_ex_top": 0.0,
+      "is_thin": true,
+      "has_divergence": false,
+      "stocks": [
+        "NDA",
+        "SZG"
+      ]
+    },
+    {
+      "group_type": "subsector",
+      "group_key": "movies_entertainment",
+      "group_name": "Movies & Entertainment",
+      "stock_count": 2,
+      "usable_count": 2,
+      "improving_count": 0,
+      "slowing_count": 1,
+      "stable_count": 1,
+      "deteriorating_count": 1,
+      "breadth": -50.0,
+      "baseline_breadth": -50.0,
+      "breadth_delta": 0.0,
+      "median_magnitude": -6.62,
+      "median_growth": 55.26,
+      "reaction_breadth": 0.0,
+      "net_analyst_bias": 1,
+      "quadrant": "THIN",
+      "top_code": "BVB",
+      "breadth_ex_top": 0.0,
+      "is_thin": true,
+      "has_divergence": false,
+      "stocks": [
+        "BVB",
+        "EVD"
+      ]
+    },
+    {
+      "group_type": "subsector",
       "group_key": "construction_engineering",
       "group_name": "Construction & Engineering",
       "stock_count": 2,
@@ -2167,7 +2141,7 @@ window.FUND_SENT_DATA = {
       "breadth": -50.0,
       "baseline_breadth": -50.0,
       "breadth_delta": 0.0,
-      "median_magnitude": -8.0,
+      "median_magnitude": -8.34,
       "median_growth": 41.22,
       "reaction_breadth": 0.0,
       "net_analyst_bias": 1,
@@ -2183,6 +2157,33 @@ window.FUND_SENT_DATA = {
     },
     {
       "group_type": "subsector",
+      "group_key": "leisure",
+      "group_name": "Leisure",
+      "stock_count": 2,
+      "usable_count": 2,
+      "improving_count": 0,
+      "slowing_count": 1,
+      "stable_count": 0,
+      "deteriorating_count": 2,
+      "breadth": -100.0,
+      "baseline_breadth": 0.0,
+      "breadth_delta": -100.0,
+      "median_magnitude": -4.06,
+      "median_growth": 6.27,
+      "reaction_breadth": -100.0,
+      "net_analyst_bias": 1,
+      "quadrant": "THIN",
+      "top_code": "CWC",
+      "breadth_ex_top": -100.0,
+      "is_thin": true,
+      "has_divergence": false,
+      "stocks": [
+        "CWC",
+        "TUI1"
+      ]
+    },
+    {
+      "group_type": "subsector",
       "group_key": "food",
       "group_name": "Food",
       "stock_count": 2,
@@ -2192,8 +2193,8 @@ window.FUND_SENT_DATA = {
       "stable_count": 0,
       "deteriorating_count": 2,
       "breadth": -100.0,
-      "baseline_breadth": -50.0,
-      "breadth_delta": -50.0,
+      "baseline_breadth": 0.0,
+      "breadth_delta": -100.0,
       "median_magnitude": -12.89,
       "median_growth": 74.61,
       "reaction_breadth": -100.0,
@@ -2221,8 +2222,8 @@ window.FUND_SENT_DATA = {
       "breadth": -100.0,
       "baseline_breadth": -100.0,
       "breadth_delta": 0.0,
-      "median_magnitude": -12.29,
-      "median_growth": 30.43,
+      "median_magnitude": -1.06,
+      "median_growth": 28.72,
       "reaction_breadth": 100.0,
       "net_analyst_bias": 0,
       "quadrant": "THIN",
@@ -2242,7 +2243,7 @@ window.FUND_SENT_DATA = {
       "direction": "DETERIORATING",
       "stance": "PRESSURE",
       "bias": "INSUFFICIENT",
-      "tech_state": "TRANSITION",
+      "tech_state": "COUNTERTREND",
       "tech_family": "TURNING",
       "reasons": [
         "SEVERE_CUT"
@@ -2254,8 +2255,8 @@ window.FUND_SENT_DATA = {
       "direction": "GROWTH_SLOWING",
       "stance": "CONFLICT",
       "bias": "POSITIVE",
-      "tech_state": "PAUSE",
-      "tech_family": "PAUSE",
+      "tech_state": "TRANSITION",
+      "tech_family": "TURNING",
       "reasons": [
         "Conflict: Growth intact but slowing while analysts remain bullish"
       ]
@@ -2263,27 +2264,13 @@ window.FUND_SENT_DATA = {
     {
       "code": "AMV0",
       "sector": "Automobile",
-      "direction": "DETERIORATING",
+      "direction": "GROWTH_SLOWING",
       "stance": "CONFLICT",
       "bias": "POSITIVE",
       "tech_state": "PAUSE",
       "tech_family": "PAUSE",
       "reasons": [
-        "Conflict: Conflict: analyst optimism against falling EPS expectations",
-        "SEVERE_CUT"
-      ]
-    },
-    {
-      "code": "AT1",
-      "sector": "Financial Services",
-      "direction": "DETERIORATING",
-      "stance": "CONFLICT",
-      "bias": "POSITIVE",
-      "tech_state": "PULLBACK",
-      "tech_family": "PAUSE",
-      "reasons": [
-        "Conflict: Conflict: analyst optimism against falling EPS expectations",
-        "SEVERE_CUT"
+        "Conflict: Growth intact but slowing while analysts remain bullish"
       ]
     },
     {
@@ -2292,8 +2279,8 @@ window.FUND_SENT_DATA = {
       "direction": "IMPROVING",
       "stance": "SUPPORTIVE",
       "bias": "POSITIVE",
-      "tech_state": "CONTINUATION",
-      "tech_family": "UP",
+      "tech_state": "PULLBACK",
+      "tech_family": "PAUSE",
       "reasons": [
         "ANALYST_UPGRADE_CLUSTER"
       ]
@@ -2316,22 +2303,22 @@ window.FUND_SENT_DATA = {
       "direction": "GROWTH_SLOWING",
       "stance": "PRESSURE",
       "bias": "NEGATIVE",
-      "tech_state": "DOWNTREND",
-      "tech_family": "DOWN",
+      "tech_state": "PAUSE",
+      "tech_family": "PAUSE",
       "reasons": [
         "ANALYST_DOWNGRADE_CLUSTER"
       ]
     },
     {
-      "code": "BRNK",
-      "sector": "Financial Services",
+      "code": "CWC",
+      "sector": "Consumer",
       "direction": "DETERIORATING",
-      "stance": "PRESSURE",
-      "bias": "INSUFFICIENT",
-      "tech_state": "COUNTERTREND",
-      "tech_family": "TURNING",
+      "stance": "CONFLICT",
+      "bias": "POSITIVE",
+      "tech_state": "PULLBACK",
+      "tech_family": "PAUSE",
       "reasons": [
-        "SEVERE_CUT"
+        "Conflict: Conflict: analyst optimism against falling EPS expectations"
       ]
     },
     {
@@ -2389,8 +2376,8 @@ window.FUND_SENT_DATA = {
       "direction": "DETERIORATING",
       "stance": "PRESSURE",
       "bias": "INSUFFICIENT",
-      "tech_state": "PAUSE",
-      "tech_family": "PAUSE",
+      "tech_state": "TRANSITION",
+      "tech_family": "TURNING",
       "reasons": [
         "SEVERE_CUT"
       ]
@@ -2426,8 +2413,8 @@ window.FUND_SENT_DATA = {
       "direction": "GROWTH_SLOWING",
       "stance": "CONFLICT",
       "bias": "POSITIVE",
-      "tech_state": "PAUSE",
-      "tech_family": "PAUSE",
+      "tech_state": "TRANSITION",
+      "tech_family": "TURNING",
       "reasons": [
         "Conflict: Growth intact but slowing while analysts remain bullish"
       ]
@@ -2481,6 +2468,18 @@ window.FUND_SENT_DATA = {
       ]
     },
     {
+      "code": "NEM",
+      "sector": "Software",
+      "direction": "GROWTH_SLOWING",
+      "stance": "CONFLICT",
+      "bias": "POSITIVE",
+      "tech_state": "TRANSITION",
+      "tech_family": "TURNING",
+      "reasons": [
+        "Conflict: Growth intact but slowing while analysts remain bullish"
+      ]
+    },
+    {
       "code": "PNE3",
       "sector": "Industrial",
       "direction": "DETERIORATING",
@@ -2490,18 +2489,6 @@ window.FUND_SENT_DATA = {
       "tech_family": "TURNING",
       "reasons": [
         "Conflict: Conflict: analyst optimism against falling EPS expectations",
-        "SEVERE_CUT"
-      ]
-    },
-    {
-      "code": "PSAN",
-      "sector": "Software",
-      "direction": "DETERIORATING",
-      "stance": "PRESSURE",
-      "bias": "INSUFFICIENT",
-      "tech_state": "N/A",
-      "tech_family": "OTHER",
-      "reasons": [
         "SEVERE_CUT"
       ]
     },
@@ -2531,12 +2518,36 @@ window.FUND_SENT_DATA = {
       ]
     },
     {
+      "code": "SIE",
+      "sector": "Industrial",
+      "direction": "GROWTH_SLOWING",
+      "stance": "CONFLICT",
+      "bias": "POSITIVE",
+      "tech_state": "PAUSE",
+      "tech_family": "PAUSE",
+      "reasons": [
+        "Conflict: Growth intact but slowing while analysts remain bullish"
+      ]
+    },
+    {
+      "code": "SMHN",
+      "sector": "Technology",
+      "direction": "GROWTH_SLOWING",
+      "stance": "CONFLICT",
+      "bias": "POSITIVE",
+      "tech_state": "TRANSITION",
+      "tech_family": "TURNING",
+      "reasons": [
+        "Conflict: Growth intact but slowing while analysts remain bullish"
+      ]
+    },
+    {
       "code": "SRT3",
       "sector": "Pharma & Healthcare",
       "direction": "STABLE",
       "stance": "SUPPORTIVE",
       "bias": "POSITIVE",
-      "tech_state": "PAUSE",
+      "tech_state": "PULLBACK",
       "tech_family": "PAUSE",
       "reasons": [
         "ANALYST_UPGRADE_CLUSTER"
@@ -2548,8 +2559,8 @@ window.FUND_SENT_DATA = {
       "direction": "DETERIORATING",
       "stance": "PRESSURE",
       "bias": "INSUFFICIENT",
-      "tech_state": "TRANSITION",
-      "tech_family": "TURNING",
+      "tech_state": "PAUSE",
+      "tech_family": "PAUSE",
       "reasons": [
         "SEVERE_CUT"
       ]
@@ -2560,8 +2571,20 @@ window.FUND_SENT_DATA = {
       "direction": "GROWTH_SLOWING",
       "stance": "CONFLICT",
       "bias": "POSITIVE",
-      "tech_state": "TRANSITION",
+      "tech_state": "BASING",
       "tech_family": "TURNING",
+      "reasons": [
+        "Conflict: Growth intact but slowing while analysts remain bullish"
+      ]
+    },
+    {
+      "code": "TKMS",
+      "sector": "Industrial",
+      "direction": "GROWTH_SLOWING",
+      "stance": "CONFLICT",
+      "bias": "POSITIVE",
+      "tech_state": "CONTINUATION",
+      "tech_family": "UP",
       "reasons": [
         "Conflict: Growth intact but slowing while analysts remain bullish"
       ]
@@ -2580,13 +2603,25 @@ window.FUND_SENT_DATA = {
       ]
     },
     {
+      "code": "UTDI",
+      "sector": "Telecommunication",
+      "direction": "GROWTH_SLOWING",
+      "stance": "CONFLICT",
+      "bias": "POSITIVE",
+      "tech_state": "COUNTERTREND",
+      "tech_family": "TURNING",
+      "reasons": [
+        "Conflict: Growth intact but slowing while analysts remain bullish"
+      ]
+    },
+    {
       "code": "VBK",
       "sector": "Industrial",
       "direction": "GROWTH_SLOWING",
       "stance": "CONFLICT",
       "bias": "POSITIVE",
-      "tech_state": "PAUSE",
-      "tech_family": "PAUSE",
+      "tech_state": "TRANSITION",
+      "tech_family": "TURNING",
       "reasons": [
         "Conflict: Growth intact but slowing while analysts remain bullish",
         "ANALYST_UPGRADE_CLUSTER"
@@ -2598,8 +2633,8 @@ window.FUND_SENT_DATA = {
       "direction": "GROWTH_SLOWING",
       "stance": "CONFLICT",
       "bias": "POSITIVE",
-      "tech_state": "COUNTERTREND",
-      "tech_family": "TURNING",
+      "tech_state": "PAUSE",
+      "tech_family": "PAUSE",
       "reasons": [
         "Conflict: Growth intact but slowing while analysts remain bullish"
       ]
@@ -2620,19 +2655,19 @@ window.FUND_SENT_DATA = {
   "stocks": {
     "DBK": {
       "code": "DBK",
-      "as_of": "2026-12-11",
+      "as_of": "2026-12-19",
       "window_days": 90,
       "periods": [
         "2026",
         "2027"
       ],
-      "gap_days": 11,
+      "gap_days": 7,
       "last_change": "2026-11-20",
       "last_sig_rev": "2026-09-07",
       "last_report": "2026-10-28",
       "analyst": {
         "code": "DBK",
-        "as_of": "2026-12-11",
+        "as_of": "2026-12-19",
         "window_days": 90,
         "bias": "INSUFFICIENT",
         "event_count": 0,
@@ -2687,14 +2722,14 @@ window.FUND_SENT_DATA = {
       "flags": [],
       "ups": 0,
       "downs": 0,
-      "lean": "UP",
+      "lean": "FLAT",
       "drift": {
         "2026": -0.3,
-        "2027": 1.82
+        "2027": 0.77
       },
       "market": {
-        "2026": -0.14,
-        "2027": -0.75
+        "2026": 0.0,
+        "2027": -1.18
       },
       "last_event": null,
       "basis": "0 up / 0 down revision events, 90d, FY26,27",
@@ -2704,32 +2739,32 @@ window.FUND_SENT_DATA = {
       "subsector": "Credit Banks",
       "tech_state": "PAUSE",
       "tech_family": "PAUSE",
-      "tech_state_date": "2026-11-26",
-      "tech_confidence": 0.48,
+      "tech_state_date": "2026-12-17",
+      "tech_confidence": 0.45,
       "price_reading": "Technical reading stands alone",
       "lead_lag": {
         "timing": "STALE_REVISION",
         "delta_days": null,
         "eps_date": "2026-09-07",
-        "tech_date": "2026-11-26",
-        "summary": "last revision was 95d ago (> 90d)"
+        "tech_date": "2026-12-17",
+        "summary": "last revision was 103d ago (> 90d)"
       }
     },
     "BMW": {
       "code": "BMW",
-      "as_of": "2026-12-11",
+      "as_of": "2026-12-19",
       "window_days": 90,
       "periods": [
         "2026",
         "2027"
       ],
-      "gap_days": 11,
-      "last_change": "2026-12-11",
-      "last_sig_rev": "2026-12-11",
+      "gap_days": 7,
+      "last_change": "2026-12-18",
+      "last_sig_rev": "2026-12-18",
       "last_report": "2026-11-04",
       "analyst": {
         "code": "BMW",
-        "as_of": "2026-12-11",
+        "as_of": "2026-12-19",
         "window_days": 90,
         "bias": "INSUFFICIENT",
         "event_count": 0,
@@ -2742,16 +2777,16 @@ window.FUND_SENT_DATA = {
         "summary": "no analyst events within 90d"
       },
       "growth": {
-        "growth_pct": 52.17,
-        "growth_step": 2.65,
+        "growth_pct": 50.3,
+        "growth_step": 2.51,
         "is_growing": true,
         "growth_ok": true,
         "p_base": "2026",
         "p_next": "2027",
-        "base_eps": 5.08,
-        "next_eps": 7.73,
+        "base_eps": 4.99,
+        "next_eps": 7.5,
         "zero_guard": false,
-        "summary": "FY27/FY26 growth: +52.2% (5.08 -> 7.73 EUR)",
+        "summary": "FY27/FY26 growth: +50.3% (4.99 -> 7.50 EUR)",
         "pre_growth_pct": 26.88,
         "effective_growth_pct": 26.88
       },
@@ -2771,16 +2806,16 @@ window.FUND_SENT_DATA = {
         "details": {
           "2026": {
             "pre": 6.66,
-            "post": 5.08,
-            "delta": -1.58,
-            "pct": -23.72,
+            "post": 4.99,
+            "delta": -1.67,
+            "pct": -25.08,
             "direction": "DOWN"
           },
           "2027": {
             "pre": 8.45,
-            "post": 7.73,
-            "delta": -0.72,
-            "pct": -8.52,
+            "post": 7.5,
+            "delta": -0.95,
+            "pct": -11.24,
             "direction": "DOWN"
           }
         },
@@ -2795,18 +2830,18 @@ window.FUND_SENT_DATA = {
         "SEVERE_CUT"
       ],
       "ups": 1,
-      "downs": 6,
+      "downs": 7,
       "lean": "DOWN",
       "drift": {
-        "2026": -23.95,
-        "2027": -14.3
+        "2026": -24.39,
+        "2027": -16.85
       },
       "market": {
-        "2026": -0.14,
-        "2027": -0.75
+        "2026": 0.0,
+        "2027": -1.18
       },
-      "last_event": "DOWN 2026-12-11",
-      "basis": "1 up / 6 down revision events, 90d, FY26,27",
+      "last_event": "DOWN 2026-12-18",
+      "basis": "1 up / 7 down revision events, 90d, FY26,27",
       "sector_key": "automobile",
       "subsector_key": "automobile_manufacturers",
       "sector": "Automobile",
@@ -2817,28 +2852,28 @@ window.FUND_SENT_DATA = {
       "tech_confidence": 0.0,
       "price_reading": "Pause may resolve down",
       "lead_lag": {
-        "timing": "SYNCHRONOUS",
-        "delta_days": 3,
-        "eps_date": "2026-12-11",
+        "timing": "PRICE_LEADS",
+        "delta_days": 10,
+        "eps_date": "2026-12-18",
         "tech_date": "2026-12-08",
-        "summary": "Contemporaneous (+3d)"
+        "summary": "Price leads fundamentals by 10 days"
       }
     },
     "BEI": {
       "code": "BEI",
-      "as_of": "2026-12-11",
+      "as_of": "2026-12-19",
       "window_days": 90,
       "periods": [
         "2026",
         "2027"
       ],
-      "gap_days": 11,
-      "last_change": "2026-11-27",
+      "gap_days": 7,
+      "last_change": "2026-12-18",
       "last_sig_rev": "2026-09-07",
       "last_report": "2026-08-05",
       "analyst": {
         "code": "BEI",
-        "as_of": "2026-12-11",
+        "as_of": "2026-12-19",
         "window_days": 90,
         "bias": "NEGATIVE",
         "event_count": 4,
@@ -2861,16 +2896,16 @@ window.FUND_SENT_DATA = {
         "summary": "NEGATIVE (0 BUY / 3 HOLD / 1 SELL across 4 banks, 90d)"
       },
       "growth": {
-        "growth_pct": 5.04,
-        "growth_step": 0.19,
+        "growth_pct": 4.51,
+        "growth_step": 0.17,
         "is_growing": true,
-        "growth_ok": true,
+        "growth_ok": false,
         "p_base": "2026",
         "p_next": "2027",
         "base_eps": 3.77,
-        "next_eps": 3.96,
+        "next_eps": 3.94,
         "zero_guard": false,
-        "summary": "FY27/FY26 growth: +5.0% (3.77 -> 3.96 EUR)"
+        "summary": "FY27/FY26 growth: +4.5% (3.77 -> 3.94 EUR)"
       },
       "consensus": {
         "reaction": "DOWN",
@@ -2895,9 +2930,9 @@ window.FUND_SENT_DATA = {
           },
           "2027": {
             "pre": 4.46,
-            "post": 3.96,
-            "delta": -0.5,
-            "pct": -11.21,
+            "post": 3.94,
+            "delta": -0.52,
+            "pct": -11.66,
             "direction": "DOWN"
           }
         },
@@ -2914,12 +2949,12 @@ window.FUND_SENT_DATA = {
       "downs": 0,
       "lean": "FLAT",
       "drift": {
-        "2026": -1.57,
-        "2027": -1.25
+        "2026": -0.79,
+        "2027": -1.01
       },
       "market": {
-        "2026": -0.14,
-        "2027": -0.75
+        "2026": 0.0,
+        "2027": -1.18
       },
       "last_event": null,
       "basis": "0 up / 0 down revision events, 90d, FY26,27",
@@ -2929,32 +2964,32 @@ window.FUND_SENT_DATA = {
       "subsector": "Personal Products",
       "tech_state": "PAUSE",
       "tech_family": "PAUSE",
-      "tech_state_date": "2026-12-10",
-      "tech_confidence": 0.67,
+      "tech_state_date": "2026-12-16",
+      "tech_confidence": 0.57,
       "price_reading": "Pause may resolve down",
       "lead_lag": {
         "timing": "STALE_REVISION",
         "delta_days": null,
         "eps_date": "2026-09-07",
-        "tech_date": "2026-12-10",
-        "summary": "last revision was 95d ago (> 90d)"
+        "tech_date": "2026-12-16",
+        "summary": "last revision was 103d ago (> 90d)"
       }
     },
     "CON": {
       "code": "CON",
-      "as_of": "2026-12-11",
+      "as_of": "2026-12-19",
       "window_days": 90,
       "periods": [
         "2026",
         "2027"
       ],
-      "gap_days": 11,
-      "last_change": "2026-12-11",
+      "gap_days": 7,
+      "last_change": "2026-12-18",
       "last_sig_rev": "2026-11-06",
       "last_report": "2026-11-04",
       "analyst": {
         "code": "CON",
-        "as_of": "2026-12-11",
+        "as_of": "2026-12-19",
         "window_days": 90,
         "bias": "POSITIVE",
         "event_count": 1,
@@ -2977,16 +3012,16 @@ window.FUND_SENT_DATA = {
         "summary": "POSITIVE (1 BUY / 0 HOLD / 0 SELL across 1 banks, 90d)"
       },
       "growth": {
-        "growth_pct": 13.3,
-        "growth_step": 0.77,
+        "growth_pct": 12.97,
+        "growth_step": 0.76,
         "is_growing": true,
         "growth_ok": true,
         "p_base": "2026",
         "p_next": "2027",
-        "base_eps": 5.79,
-        "next_eps": 6.56,
+        "base_eps": 5.86,
+        "next_eps": 6.62,
         "zero_guard": false,
-        "summary": "FY27/FY26 growth: +13.3% (5.79 -> 6.56 EUR)"
+        "summary": "FY27/FY26 growth: +13.0% (5.86 -> 6.62 EUR)"
       },
       "consensus": {
         "reaction": "UP",
@@ -3004,16 +3039,16 @@ window.FUND_SENT_DATA = {
         "details": {
           "2026": {
             "pre": 5.65,
-            "post": 5.79,
-            "delta": 0.14,
-            "pct": 2.48,
+            "post": 5.86,
+            "delta": 0.21,
+            "pct": 3.72,
             "direction": "UP"
           },
           "2027": {
             "pre": 6.58,
-            "post": 6.56,
-            "delta": -0.02,
-            "pct": -0.3,
+            "post": 6.62,
+            "delta": 0.04,
+            "pct": 0.61,
             "direction": "FLAT"
           }
         },
@@ -3031,12 +3066,12 @@ window.FUND_SENT_DATA = {
       "downs": 1,
       "lean": "FLAT",
       "drift": {
-        "2026": -0.52,
-        "2027": -1.06
+        "2026": 0.69,
+        "2027": -0.15
       },
       "market": {
-        "2026": -0.14,
-        "2027": -0.75
+        "2026": 0.0,
+        "2027": -1.18
       },
       "last_event": "UP 2026-11-06",
       "basis": "1 up / 1 down revision events, 90d, FY26,27",
@@ -3044,11 +3079,11 @@ window.FUND_SENT_DATA = {
       "subsector_key": "auto_parts_equipment",
       "sector": "Automobile",
       "subsector": "Auto Parts & Equipment",
-      "tech_state": "PULLBACK",
-      "tech_family": "PAUSE",
+      "tech_state": "CONTINUATION",
+      "tech_family": "UP",
       "tech_state_date": "2026-12-09",
-      "tech_confidence": 0.67,
-      "price_reading": "Healthy pause",
+      "tech_confidence": 0.73,
+      "price_reading": "Confirmed strength",
       "lead_lag": {
         "timing": "FUNDAMENTALS_LEAD",
         "delta_days": -33,
@@ -3059,19 +3094,19 @@ window.FUND_SENT_DATA = {
     },
     "DHL": {
       "code": "DHL",
-      "as_of": "2026-12-11",
+      "as_of": "2026-12-19",
       "window_days": 90,
       "periods": [
         "2026",
         "2027"
       ],
-      "gap_days": 11,
-      "last_change": "2026-11-27",
+      "gap_days": 7,
+      "last_change": "2026-12-18",
       "last_sig_rev": "2026-07-10",
       "last_report": "2026-11-05",
       "analyst": {
         "code": "DHL",
-        "as_of": "2026-12-11",
+        "as_of": "2026-12-19",
         "window_days": 90,
         "bias": "POSITIVE",
         "event_count": 5,
@@ -3089,28 +3124,28 @@ window.FUND_SENT_DATA = {
           "ret_w1": null,
           "ret_w2": null,
           "w1_disp": "n/a",
-          "w2_disp": "pending"
+          "w2_disp": "n/a"
         },
         "summary": "POSITIVE (2 BUY / 3 HOLD / 0 SELL across 5 banks, 90d)"
       },
       "growth": {
-        "growth_pct": 9.7,
-        "growth_step": 0.35,
+        "growth_pct": 9.92,
+        "growth_step": 0.36,
         "is_growing": true,
         "growth_ok": true,
         "p_base": "2026",
         "p_next": "2027",
-        "base_eps": 3.61,
-        "next_eps": 3.96,
+        "base_eps": 3.63,
+        "next_eps": 3.99,
         "zero_guard": false,
-        "summary": "FY27/FY26 growth: +9.7% (3.61 -> 3.96 EUR)"
+        "summary": "FY27/FY26 growth: +9.9% (3.63 -> 3.99 EUR)"
       },
       "consensus": {
-        "reaction": "NONE",
-        "reaction_breadth": "0/2",
-        "up_periods": 0,
+        "reaction": "UP",
+        "reaction_breadth": "1/2",
+        "up_periods": 1,
         "down_periods": 0,
-        "flat_periods": 2,
+        "flat_periods": 1,
         "last_report_date": "2026-11-05",
         "last_report_period": "26Q3",
         "is_stale": false,
@@ -3121,20 +3156,20 @@ window.FUND_SENT_DATA = {
         "details": {
           "2026": {
             "pre": 3.62,
-            "post": 3.61,
-            "delta": -0.01,
-            "pct": -0.28,
+            "post": 3.63,
+            "delta": 0.01,
+            "pct": 0.28,
             "direction": "FLAT"
           },
           "2027": {
             "pre": 3.93,
-            "post": 3.96,
-            "delta": 0.03,
-            "pct": 0.76,
-            "direction": "FLAT"
+            "post": 3.99,
+            "delta": 0.06,
+            "pct": 1.53,
+            "direction": "UP"
           }
         },
-        "summary": "Reaction after 26Q3 (2026-11-05): NONE (0 UP / 0 DOWN across 2 periods)"
+        "summary": "Reaction after 26Q3 (2026-11-05): UP (1 UP / 0 DOWN across 2 periods)"
       },
       "direction": "STABLE",
       "base_direction": "STABLE",
@@ -3145,12 +3180,12 @@ window.FUND_SENT_DATA = {
       "downs": 0,
       "lean": "UP",
       "drift": {
-        "2026": 2.85,
-        "2027": 3.94
+        "2026": 3.42,
+        "2027": 4.72
       },
       "market": {
-        "2026": -0.14,
-        "2027": -0.75
+        "2026": 0.0,
+        "2027": -1.18
       },
       "last_event": null,
       "basis": "0 up / 0 down revision events, 90d, FY26,27",
@@ -3160,32 +3195,32 @@ window.FUND_SENT_DATA = {
       "subsector": "Logistics",
       "tech_state": "PAUSE",
       "tech_family": "PAUSE",
-      "tech_state_date": "2026-11-24",
+      "tech_state_date": "2026-12-11",
       "tech_confidence": 0.0,
       "price_reading": "Healthy pause",
       "lead_lag": {
         "timing": "STALE_REVISION",
         "delta_days": null,
         "eps_date": "2026-07-10",
-        "tech_date": "2026-11-24",
-        "summary": "last revision was 154d ago (> 90d)"
+        "tech_date": "2026-12-11",
+        "summary": "last revision was 162d ago (> 90d)"
       }
     },
     "DTE": {
       "code": "DTE",
-      "as_of": "2026-12-11",
+      "as_of": "2026-12-19",
       "window_days": 90,
       "periods": [
         "2026",
         "2027"
       ],
-      "gap_days": 11,
+      "gap_days": 7,
       "last_change": "2026-11-11",
       "last_sig_rev": "2025-02-20",
       "last_report": "2026-11-05",
       "analyst": {
         "code": "DTE",
-        "as_of": "2026-12-11",
+        "as_of": "2026-12-19",
         "window_days": 90,
         "bias": "INSUFFICIENT",
         "event_count": 0,
@@ -3250,11 +3285,11 @@ window.FUND_SENT_DATA = {
       "lean": "FLAT",
       "drift": {
         "2026": 0.44,
-        "2027": 0.0
+        "2027": 0.39
       },
       "market": {
-        "2026": -0.14,
-        "2027": -0.75
+        "2026": 0.0,
+        "2027": -1.18
       },
       "last_event": null,
       "basis": "0 up / 0 down revision events, 90d, FY26,27",
@@ -3262,34 +3297,34 @@ window.FUND_SENT_DATA = {
       "subsector_key": "telecommunication_services",
       "sector": "Telecommunication",
       "subsector": "Telecommunication Services",
-      "tech_state": "TRANSITION",
+      "tech_state": "COUNTERTREND",
       "tech_family": "TURNING",
       "tech_state_date": "2026-11-03",
-      "tech_confidence": 0.46,
+      "tech_confidence": 0.65,
       "price_reading": "Technical reading stands alone",
       "lead_lag": {
         "timing": "STALE_REVISION",
         "delta_days": null,
         "eps_date": "2025-02-20",
         "tech_date": "2026-11-03",
-        "summary": "last revision was 659d ago (> 90d)"
+        "summary": "last revision was 667d ago (> 90d)"
       }
     },
     "FME": {
       "code": "FME",
-      "as_of": "2026-12-11",
+      "as_of": "2026-12-19",
       "window_days": 90,
       "periods": [
         "2026",
         "2027"
       ],
-      "gap_days": 11,
+      "gap_days": 7,
       "last_change": "2026-12-11",
       "last_sig_rev": "2026-11-11",
       "last_report": "2026-11-03",
       "analyst": {
         "code": "FME",
-        "as_of": "2026-12-11",
+        "as_of": "2026-12-19",
         "window_days": 90,
         "bias": "INSUFFICIENT",
         "event_count": 0,
@@ -3362,8 +3397,8 @@ window.FUND_SENT_DATA = {
         "2027": -12.65
       },
       "market": {
-        "2026": -0.14,
-        "2027": -0.75
+        "2026": 0.0,
+        "2027": -1.18
       },
       "last_event": "DOWN 2026-11-11",
       "basis": "0 up / 1 down revision events, 90d, FY26,27",
@@ -3386,19 +3421,19 @@ window.FUND_SENT_DATA = {
     },
     "DB1": {
       "code": "DB1",
-      "as_of": "2026-12-11",
+      "as_of": "2026-12-19",
       "window_days": 90,
       "periods": [
         "2026",
         "2027"
       ],
-      "gap_days": 11,
-      "last_change": "2026-12-11",
+      "gap_days": 7,
+      "last_change": "2026-12-18",
       "last_sig_rev": "2025-03-23",
       "last_report": "2026-07-22",
       "analyst": {
         "code": "DB1",
-        "as_of": "2026-12-11",
+        "as_of": "2026-12-19",
         "window_days": 90,
         "bias": "NEUTRAL",
         "event_count": 4,
@@ -3421,16 +3456,16 @@ window.FUND_SENT_DATA = {
         "summary": "NEUTRAL (1 BUY / 2 HOLD / 1 SELL across 4 banks, 90d)"
       },
       "growth": {
-        "growth_pct": 9.24,
-        "growth_step": 1.2,
+        "growth_pct": 9.08,
+        "growth_step": 1.18,
         "is_growing": true,
         "growth_ok": true,
         "p_base": "2026",
         "p_next": "2027",
         "base_eps": 12.99,
-        "next_eps": 14.19,
+        "next_eps": 14.17,
         "zero_guard": false,
-        "summary": "FY27/FY26 growth: +9.2% (12.99 -> 14.19 EUR)"
+        "summary": "FY27/FY26 growth: +9.1% (12.99 -> 14.17 EUR)"
       },
       "consensus": {
         "reaction": "UP",
@@ -3455,9 +3490,9 @@ window.FUND_SENT_DATA = {
           },
           "2027": {
             "pre": 13.38,
-            "post": 14.19,
-            "delta": 0.81,
-            "pct": 6.05,
+            "post": 14.17,
+            "delta": 0.79,
+            "pct": 5.9,
             "direction": "UP"
           }
         },
@@ -3474,12 +3509,12 @@ window.FUND_SENT_DATA = {
       "downs": 0,
       "lean": "UP",
       "drift": {
-        "2026": 2.04,
-        "2027": 3.88
+        "2026": 1.8,
+        "2027": 3.43
       },
       "market": {
-        "2026": -0.14,
-        "2027": -0.75
+        "2026": 0.0,
+        "2027": -1.18
       },
       "last_event": null,
       "basis": "0 up / 0 down revision events, 90d, FY26,27",
@@ -3489,32 +3524,32 @@ window.FUND_SENT_DATA = {
       "subsector": "Securities Brokers",
       "tech_state": "PAUSE",
       "tech_family": "PAUSE",
-      "tech_state_date": "2026-11-30",
-      "tech_confidence": 0.55,
+      "tech_state_date": "2026-12-17",
+      "tech_confidence": 0.66,
       "price_reading": "Technical reading stands alone",
       "lead_lag": {
         "timing": "STALE_REVISION",
         "delta_days": null,
         "eps_date": "2025-03-23",
-        "tech_date": "2026-11-30",
-        "summary": "last revision was 628d ago (> 90d)"
+        "tech_date": "2026-12-17",
+        "summary": "last revision was 636d ago (> 90d)"
       }
     },
     "HEI": {
       "code": "HEI",
-      "as_of": "2026-12-11",
+      "as_of": "2026-12-19",
       "window_days": 90,
       "periods": [
         "2026",
         "2027"
       ],
-      "gap_days": 11,
-      "last_change": "2026-11-27",
+      "gap_days": 7,
+      "last_change": "2026-12-18",
       "last_sig_rev": "2026-03-17",
       "last_report": "2026-07-30",
       "analyst": {
         "code": "HEI",
-        "as_of": "2026-12-11",
+        "as_of": "2026-12-19",
         "window_days": 90,
         "bias": "INSUFFICIENT",
         "event_count": 0,
@@ -3527,23 +3562,23 @@ window.FUND_SENT_DATA = {
         "summary": "no analyst events within 90d"
       },
       "growth": {
-        "growth_pct": 13.29,
-        "growth_step": 1.71,
+        "growth_pct": 13.11,
+        "growth_step": 1.68,
         "is_growing": true,
         "growth_ok": true,
         "p_base": "2026",
         "p_next": "2027",
-        "base_eps": 12.87,
-        "next_eps": 14.58,
+        "base_eps": 12.81,
+        "next_eps": 14.49,
         "zero_guard": false,
-        "summary": "FY27/FY26 growth: +13.3% (12.87 -> 14.58 EUR)"
+        "summary": "FY27/FY26 growth: +13.1% (12.81 -> 14.49 EUR)"
       },
       "consensus": {
         "reaction": "DOWN",
-        "reaction_breadth": "1/2",
+        "reaction_breadth": "2/2",
         "up_periods": 0,
-        "down_periods": 1,
-        "flat_periods": 1,
+        "down_periods": 2,
+        "flat_periods": 0,
         "last_report_date": "2026-07-30",
         "last_report_period": "26H1",
         "is_stale": true,
@@ -3554,20 +3589,20 @@ window.FUND_SENT_DATA = {
         "details": {
           "2026": {
             "pre": 13.02,
-            "post": 12.87,
-            "delta": -0.15,
-            "pct": -1.15,
+            "post": 12.81,
+            "delta": -0.21,
+            "pct": -1.61,
             "direction": "DOWN"
           },
           "2027": {
             "pre": 14.67,
-            "post": 14.58,
-            "delta": -0.09,
-            "pct": -0.61,
-            "direction": "FLAT"
+            "post": 14.49,
+            "delta": -0.18,
+            "pct": -1.23,
+            "direction": "DOWN"
           }
         },
-        "summary": "Reaction after 26H1 (2026-07-30): DOWN (0 UP / 1 DOWN across 2 periods) [STALE]"
+        "summary": "Reaction after 26H1 (2026-07-30): DOWN (0 UP / 2 DOWN across 2 periods) [STALE]"
       },
       "direction": "STABLE",
       "base_direction": "STABLE",
@@ -3580,12 +3615,12 @@ window.FUND_SENT_DATA = {
       "downs": 0,
       "lean": "FLAT",
       "drift": {
-        "2026": 0.31,
-        "2027": 0.07
+        "2026": 0.39,
+        "2027": -0.34
       },
       "market": {
-        "2026": -0.14,
-        "2027": -0.75
+        "2026": 0.0,
+        "2027": -1.18
       },
       "last_event": null,
       "basis": "0 up / 0 down revision events, 90d, FY26,27",
@@ -3595,32 +3630,32 @@ window.FUND_SENT_DATA = {
       "subsector": "Building Materials",
       "tech_state": "PULLBACK",
       "tech_family": "PAUSE",
-      "tech_state_date": "2026-10-27",
-      "tech_confidence": 0.82,
+      "tech_state_date": "2026-12-17",
+      "tech_confidence": 0.66,
       "price_reading": "Technical reading stands alone",
       "lead_lag": {
         "timing": "STALE_REVISION",
         "delta_days": null,
         "eps_date": "2026-03-17",
-        "tech_date": "2026-10-27",
-        "summary": "last revision was 269d ago (> 90d)"
+        "tech_date": "2026-12-17",
+        "summary": "last revision was 277d ago (> 90d)"
       }
     },
     "HEN3": {
       "code": "HEN3",
-      "as_of": "2026-12-11",
+      "as_of": "2026-12-19",
       "window_days": 90,
       "periods": [
         "2026",
         "2027"
       ],
-      "gap_days": 11,
-      "last_change": "2026-11-20",
+      "gap_days": 7,
+      "last_change": "2026-12-18",
       "last_sig_rev": "2025-04-10",
       "last_report": "2026-08-06",
       "analyst": {
         "code": "HEN3",
-        "as_of": "2026-12-11",
+        "as_of": "2026-12-19",
         "window_days": 90,
         "bias": "POSITIVE",
         "event_count": 2,
@@ -3637,22 +3672,22 @@ window.FUND_SENT_DATA = {
           "headline": "ANALYSE-FLASH: DZ Bank senkt Henkel auf 'Halten' und hebt fairen Wert 86 Euro",
           "ret_w1": null,
           "ret_w2": null,
-          "w1_disp": "pending",
+          "w1_disp": "n/a",
           "w2_disp": "pending"
         },
         "summary": "POSITIVE (1 BUY / 1 HOLD / 0 SELL across 2 banks, 90d)"
       },
       "growth": {
-        "growth_pct": 6.62,
-        "growth_step": 0.37,
+        "growth_pct": 7.0,
+        "growth_step": 0.39,
         "is_growing": true,
         "growth_ok": true,
         "p_base": "2026",
         "p_next": "2027",
-        "base_eps": 5.59,
+        "base_eps": 5.57,
         "next_eps": 5.96,
         "zero_guard": false,
-        "summary": "FY27/FY26 growth: +6.6% (5.59 -> 5.96 EUR)"
+        "summary": "FY27/FY26 growth: +7.0% (5.57 -> 5.96 EUR)"
       },
       "consensus": {
         "reaction": "UP",
@@ -3670,9 +3705,9 @@ window.FUND_SENT_DATA = {
         "details": {
           "2026": {
             "pre": 5.48,
-            "post": 5.59,
-            "delta": 0.11,
-            "pct": 2.01,
+            "post": 5.57,
+            "delta": 0.09,
+            "pct": 1.64,
             "direction": "UP"
           },
           "2027": {
@@ -3696,12 +3731,12 @@ window.FUND_SENT_DATA = {
       "downs": 0,
       "lean": "UP",
       "drift": {
-        "2026": 1.45,
+        "2026": 1.09,
         "2027": 1.71
       },
       "market": {
-        "2026": -0.14,
-        "2027": -0.75
+        "2026": 0.0,
+        "2027": -1.18
       },
       "last_event": null,
       "basis": "0 up / 0 down revision events, 90d, FY26,27",
@@ -3709,34 +3744,34 @@ window.FUND_SENT_DATA = {
       "subsector_key": "personal_products",
       "sector": "Consumer",
       "subsector": "Personal Products",
-      "tech_state": "CONTINUATION",
-      "tech_family": "UP",
+      "tech_state": "PAUSE",
+      "tech_family": "PAUSE",
       "tech_state_date": "2026-10-14",
       "tech_confidence": 0.84,
-      "price_reading": "Confirmed strength",
+      "price_reading": "Healthy pause",
       "lead_lag": {
         "timing": "STALE_REVISION",
         "delta_days": null,
         "eps_date": "2025-04-10",
         "tech_date": "2026-10-14",
-        "summary": "last revision was 610d ago (> 90d)"
+        "summary": "last revision was 618d ago (> 90d)"
       }
     },
     "HOT": {
       "code": "HOT",
-      "as_of": "2026-12-11",
+      "as_of": "2026-12-19",
       "window_days": 90,
       "periods": [
         "2026",
         "2027"
       ],
-      "gap_days": 11,
+      "gap_days": 7,
       "last_change": "2026-12-11",
       "last_sig_rev": "2026-07-25",
       "last_report": "2026-07-27",
       "analyst": {
         "code": "HOT",
-        "as_of": "2026-12-11",
+        "as_of": "2026-12-19",
         "window_days": 90,
         "bias": "INSUFFICIENT",
         "event_count": 0,
@@ -3802,12 +3837,12 @@ window.FUND_SENT_DATA = {
       "downs": 0,
       "lean": "FLAT",
       "drift": {
-        "2026": 1.19,
-        "2027": 1.31
+        "2026": 0.21,
+        "2027": 0.92
       },
       "market": {
-        "2026": -0.14,
-        "2027": -0.75
+        "2026": 0.0,
+        "2027": -1.18
       },
       "last_event": null,
       "basis": "0 up / 0 down revision events, 90d, FY26,27",
@@ -3815,34 +3850,34 @@ window.FUND_SENT_DATA = {
       "subsector_key": "construction_engineering",
       "sector": "Construction",
       "subsector": "Construction & Engineering",
-      "tech_state": "TRANSITION",
+      "tech_state": "BASING",
       "tech_family": "TURNING",
-      "tech_state_date": "2026-11-17",
-      "tech_confidence": 0.48,
+      "tech_state_date": "2026-12-14",
+      "tech_confidence": 0.58,
       "price_reading": "Technical reading stands alone",
       "lead_lag": {
         "timing": "STALE_REVISION",
         "delta_days": null,
         "eps_date": "2026-07-25",
-        "tech_date": "2026-11-17",
-        "summary": "last revision was 139d ago (> 90d)"
+        "tech_date": "2026-12-14",
+        "summary": "last revision was 147d ago (> 90d)"
       }
     },
     "IFX": {
       "code": "IFX",
-      "as_of": "2026-12-11",
+      "as_of": "2026-12-19",
       "window_days": 90,
       "periods": [
         "2026",
         "2027"
       ],
-      "gap_days": 11,
+      "gap_days": 7,
       "last_change": "2026-11-27",
       "last_sig_rev": "2026-09-07",
       "last_report": "2026-11-10",
       "analyst": {
         "code": "IFX",
-        "as_of": "2026-12-11",
+        "as_of": "2026-12-19",
         "window_days": 90,
         "bias": "POSITIVE",
         "event_count": 1,
@@ -3907,14 +3942,14 @@ window.FUND_SENT_DATA = {
       "flags": [],
       "ups": 0,
       "downs": 0,
-      "lean": "FLAT",
+      "lean": "UP",
       "drift": {
-        "2026": 1.15,
+        "2026": 0.57,
         "2027": 1.07
       },
       "market": {
-        "2026": -0.14,
-        "2027": -0.75
+        "2026": 0.0,
+        "2027": -1.18
       },
       "last_event": null,
       "basis": "0 up / 0 down revision events, 90d, FY26,27",
@@ -3922,34 +3957,34 @@ window.FUND_SENT_DATA = {
       "subsector_key": "semiconductors",
       "sector": "Technology",
       "subsector": "Semiconductors",
-      "tech_state": "PAUSE",
-      "tech_family": "PAUSE",
-      "tech_state_date": "2026-10-19",
-      "tech_confidence": 0.37,
-      "price_reading": "Healthy pause",
+      "tech_state": "TRANSITION",
+      "tech_family": "TURNING",
+      "tech_state_date": "2026-12-15",
+      "tech_confidence": 0.55,
+      "price_reading": "Turn backed by fundamentals",
       "lead_lag": {
         "timing": "STALE_REVISION",
         "delta_days": null,
         "eps_date": "2026-09-07",
-        "tech_date": "2026-10-19",
-        "summary": "last revision was 95d ago (> 90d)"
+        "tech_date": "2026-12-15",
+        "summary": "last revision was 103d ago (> 90d)"
       }
     },
     "MRK": {
       "code": "MRK",
-      "as_of": "2026-12-11",
+      "as_of": "2026-12-19",
       "window_days": 90,
       "periods": [
         "2026",
         "2027"
       ],
-      "gap_days": 11,
-      "last_change": "2026-12-11",
+      "gap_days": 7,
+      "last_change": "2026-12-18",
       "last_sig_rev": "2026-09-07",
       "last_report": "2026-11-12",
       "analyst": {
         "code": "MRK",
-        "as_of": "2026-12-11",
+        "as_of": "2026-12-19",
         "window_days": 90,
         "bias": "POSITIVE",
         "event_count": 1,
@@ -3967,21 +4002,21 @@ window.FUND_SENT_DATA = {
           "ret_w1": null,
           "ret_w2": null,
           "w1_disp": "n/a",
-          "w2_disp": "pending"
+          "w2_disp": "n/a"
         },
         "summary": "POSITIVE (1 BUY / 0 HOLD / 0 SELL across 1 banks, 90d)"
       },
       "growth": {
-        "growth_pct": 6.32,
+        "growth_pct": 6.3,
         "growth_step": 0.54,
         "is_growing": true,
         "growth_ok": true,
         "p_base": "2026",
         "p_next": "2027",
-        "base_eps": 8.55,
-        "next_eps": 9.09,
+        "base_eps": 8.57,
+        "next_eps": 9.11,
         "zero_guard": false,
-        "summary": "FY27/FY26 growth: +6.3% (8.55 -> 9.09 EUR)"
+        "summary": "FY27/FY26 growth: +6.3% (8.57 -> 9.11 EUR)"
       },
       "consensus": {
         "reaction": "NONE",
@@ -3999,16 +4034,16 @@ window.FUND_SENT_DATA = {
         "details": {
           "2026": {
             "pre": 8.49,
-            "post": 8.55,
-            "delta": 0.06,
-            "pct": 0.71,
+            "post": 8.57,
+            "delta": 0.08,
+            "pct": 0.94,
             "direction": "FLAT"
           },
           "2027": {
             "pre": 9.03,
-            "post": 9.09,
-            "delta": 0.06,
-            "pct": 0.66,
+            "post": 9.11,
+            "delta": 0.08,
+            "pct": 0.89,
             "direction": "FLAT"
           }
         },
@@ -4023,12 +4058,12 @@ window.FUND_SENT_DATA = {
       "downs": 0,
       "lean": "UP",
       "drift": {
-        "2026": 1.79,
-        "2027": 1.68
+        "2026": 2.02,
+        "2027": 1.9
       },
       "market": {
-        "2026": -0.14,
-        "2027": -0.75
+        "2026": 0.0,
+        "2027": -1.18
       },
       "last_event": null,
       "basis": "0 up / 0 down revision events, 90d, FY26,27",
@@ -4036,34 +4071,34 @@ window.FUND_SENT_DATA = {
       "subsector_key": "pharmaceuticals",
       "sector": "Pharma & Healthcare",
       "subsector": "Pharmaceuticals",
-      "tech_state": "PAUSE",
+      "tech_state": "PULLBACK",
       "tech_family": "PAUSE",
       "tech_state_date": "2026-12-01",
-      "tech_confidence": 0.74,
+      "tech_confidence": 0.75,
       "price_reading": "Healthy pause",
       "lead_lag": {
         "timing": "STALE_REVISION",
         "delta_days": null,
         "eps_date": "2026-09-07",
         "tech_date": "2026-12-01",
-        "summary": "last revision was 95d ago (> 90d)"
+        "summary": "last revision was 103d ago (> 90d)"
       }
     },
     "G1A": {
       "code": "G1A",
-      "as_of": "2026-12-11",
+      "as_of": "2026-12-19",
       "window_days": 90,
       "periods": [
         "2026",
         "2027"
       ],
-      "gap_days": 11,
+      "gap_days": 7,
       "last_change": "2026-12-11",
       "last_sig_rev": "2026-09-07",
       "last_report": "2026-11-09",
       "analyst": {
         "code": "G1A",
-        "as_of": "2026-12-11",
+        "as_of": "2026-12-19",
         "window_days": 90,
         "bias": "POSITIVE",
         "event_count": 5,
@@ -4134,8 +4169,8 @@ window.FUND_SENT_DATA = {
         "2027": 1.89
       },
       "market": {
-        "2026": -0.14,
-        "2027": -0.75
+        "2026": 0.0,
+        "2027": -1.18
       },
       "last_event": null,
       "basis": "0 up / 0 down revision events, 90d, FY26,27",
@@ -4146,31 +4181,31 @@ window.FUND_SENT_DATA = {
       "tech_state": "PAUSE",
       "tech_family": "PAUSE",
       "tech_state_date": "2026-12-08",
-      "tech_confidence": 0.75,
+      "tech_confidence": 0.67,
       "price_reading": "Healthy pause",
       "lead_lag": {
         "timing": "STALE_REVISION",
         "delta_days": null,
         "eps_date": "2026-09-07",
         "tech_date": "2026-12-08",
-        "summary": "last revision was 95d ago (> 90d)"
+        "summary": "last revision was 103d ago (> 90d)"
       }
     },
     "RHM": {
       "code": "RHM",
-      "as_of": "2026-12-11",
+      "as_of": "2026-12-19",
       "window_days": 90,
       "periods": [
         "2026",
         "2027"
       ],
-      "gap_days": 11,
-      "last_change": "2026-12-11",
+      "gap_days": 7,
+      "last_change": "2026-12-18",
       "last_sig_rev": "2026-12-04",
       "last_report": "2026-11-05",
       "analyst": {
         "code": "RHM",
-        "as_of": "2026-12-11",
+        "as_of": "2026-12-19",
         "window_days": 90,
         "bias": "POSITIVE",
         "event_count": 3,
@@ -4195,18 +4230,18 @@ window.FUND_SENT_DATA = {
         "summary": "POSITIVE (3 BUY / 0 HOLD / 0 SELL across 3 banks, 90d)"
       },
       "growth": {
-        "growth_pct": 38.88,
-        "growth_step": 12.89,
+        "growth_pct": 37.84,
+        "growth_step": 12.48,
         "is_growing": true,
         "growth_ok": true,
         "p_base": "2026",
         "p_next": "2027",
-        "base_eps": 33.15,
-        "next_eps": 46.04,
+        "base_eps": 32.98,
+        "next_eps": 45.46,
         "zero_guard": false,
-        "summary": "FY27/FY26 growth: +38.9% (33.15 -> 46.04 EUR)",
+        "summary": "FY27/FY26 growth: +37.8% (32.98 -> 45.46 EUR)",
         "pre_growth_pct": 44.41,
-        "effective_growth_pct": 38.88
+        "effective_growth_pct": 37.84
       },
       "consensus": {
         "reaction": "DOWN",
@@ -4224,16 +4259,16 @@ window.FUND_SENT_DATA = {
         "details": {
           "2026": {
             "pre": 37.33,
-            "post": 33.15,
-            "delta": -4.18,
-            "pct": -11.2,
+            "post": 32.98,
+            "delta": -4.35,
+            "pct": -11.65,
             "direction": "DOWN"
           },
           "2027": {
             "pre": 53.91,
-            "post": 46.04,
-            "delta": -7.87,
-            "pct": -14.6,
+            "post": 45.46,
+            "delta": -8.45,
+            "pct": -15.67,
             "direction": "DOWN"
           }
         },
@@ -4250,12 +4285,12 @@ window.FUND_SENT_DATA = {
       "downs": 2,
       "lean": "DOWN",
       "drift": {
-        "2026": -11.46,
-        "2027": -16.15
+        "2026": -12.08,
+        "2027": -17.1
       },
       "market": {
-        "2026": -0.14,
-        "2027": -0.75
+        "2026": 0.0,
+        "2027": -1.18
       },
       "last_event": "DOWN 2026-12-04",
       "basis": "0 up / 2 down revision events, 90d, FY26,27",
@@ -4266,7 +4301,7 @@ window.FUND_SENT_DATA = {
       "tech_state": "COUNTERTREND",
       "tech_family": "TURNING",
       "tech_state_date": "2026-12-08",
-      "tech_confidence": 0.61,
+      "tech_confidence": 0.57,
       "price_reading": "Turn without clear backing",
       "lead_lag": {
         "timing": "SYNCHRONOUS",
@@ -4278,26 +4313,26 @@ window.FUND_SENT_DATA = {
     },
     "RWE": {
       "code": "RWE",
-      "as_of": "2026-12-11",
+      "as_of": "2026-12-19",
       "window_days": 90,
       "periods": [
         "2026",
         "2027"
       ],
-      "gap_days": 11,
-      "last_change": "2026-11-27",
+      "gap_days": 7,
+      "last_change": "2026-12-18",
       "last_sig_rev": "2026-11-12",
       "last_report": "2026-11-11",
       "analyst": {
         "code": "RWE",
-        "as_of": "2026-12-11",
+        "as_of": "2026-12-19",
         "window_days": 90,
         "bias": "POSITIVE",
-        "event_count": 2,
-        "buy_count": 2,
+        "event_count": 1,
+        "buy_count": 1,
         "hold_count": 0,
         "sell_count": 0,
-        "distinct_banks": 2,
+        "distinct_banks": 1,
         "flags": [],
         "latest_event": {
           "date": "2026-11-23",
@@ -4310,19 +4345,19 @@ window.FUND_SENT_DATA = {
           "w1_disp": "n/a",
           "w2_disp": "n/a"
         },
-        "summary": "POSITIVE (2 BUY / 0 HOLD / 0 SELL across 2 banks, 90d)"
+        "summary": "POSITIVE (1 BUY / 0 HOLD / 0 SELL across 1 banks, 90d)"
       },
       "growth": {
-        "growth_pct": 5.17,
-        "growth_step": 0.17,
+        "growth_pct": 5.78,
+        "growth_step": 0.19,
         "is_growing": true,
         "growth_ok": true,
         "p_base": "2026",
         "p_next": "2027",
         "base_eps": 3.29,
-        "next_eps": 3.46,
+        "next_eps": 3.48,
         "zero_guard": false,
-        "summary": "FY27/FY26 growth: +5.2% (3.29 -> 3.46 EUR)"
+        "summary": "FY27/FY26 growth: +5.8% (3.29 -> 3.48 EUR)"
       },
       "consensus": {
         "reaction": "UP",
@@ -4347,9 +4382,9 @@ window.FUND_SENT_DATA = {
           },
           "2027": {
             "pre": 3.39,
-            "post": 3.46,
-            "delta": 0.07,
-            "pct": 2.06,
+            "post": 3.48,
+            "delta": 0.09,
+            "pct": 2.65,
             "direction": "UP"
           }
         },
@@ -4367,12 +4402,12 @@ window.FUND_SENT_DATA = {
       "downs": 0,
       "lean": "UP",
       "drift": {
-        "2026": 10.03,
-        "2027": 4.22
+        "2026": 8.58,
+        "2027": 4.82
       },
       "market": {
-        "2026": -0.14,
-        "2027": -0.75
+        "2026": 0.0,
+        "2027": -1.18
       },
       "last_event": "UP 2026-11-12",
       "basis": "1 up / 0 down revision events, 90d, FY26,27",
@@ -4380,10 +4415,10 @@ window.FUND_SENT_DATA = {
       "subsector_key": "multi_utilities",
       "sector": "Utilities",
       "subsector": "Multi-Utilities",
-      "tech_state": "PAUSE",
+      "tech_state": "PULLBACK",
       "tech_family": "PAUSE",
       "tech_state_date": "2026-12-08",
-      "tech_confidence": 0.63,
+      "tech_confidence": 0.78,
       "price_reading": "Healthy pause",
       "lead_lag": {
         "timing": "FUNDAMENTALS_LEAD",
@@ -4395,19 +4430,19 @@ window.FUND_SENT_DATA = {
     },
     "MBG": {
       "code": "MBG",
-      "as_of": "2026-12-11",
+      "as_of": "2026-12-19",
       "window_days": 90,
       "periods": [
         "2026",
         "2027"
       ],
-      "gap_days": 11,
-      "last_change": "2026-12-11",
-      "last_sig_rev": "2026-12-04",
+      "gap_days": 7,
+      "last_change": "2026-12-18",
+      "last_sig_rev": "2026-12-18",
       "last_report": "2026-10-28",
       "analyst": {
         "code": "MBG",
-        "as_of": "2026-12-11",
+        "as_of": "2026-12-19",
         "window_days": 90,
         "bias": "NEUTRAL",
         "event_count": 2,
@@ -4430,18 +4465,18 @@ window.FUND_SENT_DATA = {
         "summary": "NEUTRAL (0 BUY / 2 HOLD / 0 SELL across 2 banks, 90d)"
       },
       "growth": {
-        "growth_pct": 1.57,
-        "growth_step": 0.08,
+        "growth_pct": 0.4,
+        "growth_step": 0.02,
         "is_growing": true,
         "growth_ok": false,
         "p_base": "2026",
         "p_next": "2027",
-        "base_eps": 5.09,
-        "next_eps": 5.17,
+        "base_eps": 5.02,
+        "next_eps": 5.04,
         "zero_guard": false,
-        "summary": "FY27/FY26 growth: +1.6% (5.09 -> 5.17 EUR)",
+        "summary": "FY27/FY26 growth: +0.4% (5.02 -> 5.04 EUR)",
         "pre_growth_pct": 17.71,
-        "effective_growth_pct": 1.57
+        "effective_growth_pct": 0.4
       },
       "consensus": {
         "reaction": "DOWN",
@@ -4459,16 +4494,16 @@ window.FUND_SENT_DATA = {
         "details": {
           "2026": {
             "pre": 5.42,
-            "post": 5.09,
-            "delta": -0.33,
-            "pct": -6.09,
+            "post": 5.02,
+            "delta": -0.4,
+            "pct": -7.38,
             "direction": "DOWN"
           },
           "2027": {
             "pre": 6.38,
-            "post": 5.17,
-            "delta": -1.21,
-            "pct": -18.97,
+            "post": 5.04,
+            "delta": -1.34,
+            "pct": -21.0,
             "direction": "DOWN"
           }
         },
@@ -4480,50 +4515,50 @@ window.FUND_SENT_DATA = {
       "stance_reading": "Pressure: falling estimates, analysts silent",
       "flags": [],
       "ups": 0,
-      "downs": 5,
+      "downs": 6,
       "lean": "DOWN",
       "drift": {
-        "2026": -6.09,
-        "2027": -23.75
+        "2026": -7.89,
+        "2027": -25.11
       },
       "market": {
-        "2026": -0.14,
-        "2027": -0.75
+        "2026": 0.0,
+        "2027": -1.18
       },
-      "last_event": "DOWN 2026-12-04",
-      "basis": "0 up / 5 down revision events, 90d, FY26,27",
+      "last_event": "DOWN 2026-12-18",
+      "basis": "0 up / 6 down revision events, 90d, FY26,27",
       "sector_key": "automobile",
       "subsector_key": "automobile_manufacturers",
       "sector": "Automobile",
       "subsector": "Automobile Manufacturers",
-      "tech_state": "PAUSE",
-      "tech_family": "PAUSE",
+      "tech_state": "TRANSITION",
+      "tech_family": "TURNING",
       "tech_state_date": "2026-11-19",
-      "tech_confidence": 0.51,
-      "price_reading": "Pause may resolve down",
+      "tech_confidence": 0.46,
+      "price_reading": "Rebound without fundamental backing",
       "lead_lag": {
         "timing": "PRICE_LEADS",
-        "delta_days": 15,
-        "eps_date": "2026-12-04",
+        "delta_days": 29,
+        "eps_date": "2026-12-18",
         "tech_date": "2026-11-19",
-        "summary": "Price leads fundamentals by 15 days"
+        "summary": "Price leads fundamentals by 29 days"
       }
     },
     "SAP": {
       "code": "SAP",
-      "as_of": "2026-12-11",
+      "as_of": "2026-12-19",
       "window_days": 90,
       "periods": [
         "2026",
         "2027"
       ],
-      "gap_days": 11,
-      "last_change": "2026-10-30",
+      "gap_days": 7,
+      "last_change": "2026-12-18",
       "last_sig_rev": "2025-02-20",
       "last_report": "2026-10-21",
       "analyst": {
         "code": "SAP",
-        "as_of": "2026-12-11",
+        "as_of": "2026-12-19",
         "window_days": 90,
         "bias": "POSITIVE",
         "event_count": 1,
@@ -4546,16 +4581,16 @@ window.FUND_SENT_DATA = {
         "summary": "POSITIVE (1 BUY / 0 HOLD / 0 SELL across 1 banks, 90d)"
       },
       "growth": {
-        "growth_pct": 17.94,
-        "growth_step": 1.27,
+        "growth_pct": 18.22,
+        "growth_step": 1.29,
         "is_growing": true,
         "growth_ok": true,
         "p_base": "2026",
         "p_next": "2027",
         "base_eps": 7.08,
-        "next_eps": 8.35,
+        "next_eps": 8.37,
         "zero_guard": false,
-        "summary": "FY27/FY26 growth: +17.9% (7.08 -> 8.35 EUR)"
+        "summary": "FY27/FY26 growth: +18.2% (7.08 -> 8.37 EUR)"
       },
       "consensus": {
         "reaction": "NONE",
@@ -4580,9 +4615,9 @@ window.FUND_SENT_DATA = {
           },
           "2027": {
             "pre": 8.39,
-            "post": 8.35,
-            "delta": -0.04,
-            "pct": -0.48,
+            "post": 8.37,
+            "delta": -0.02,
+            "pct": -0.24,
             "direction": "FLAT"
           }
         },
@@ -4595,14 +4630,14 @@ window.FUND_SENT_DATA = {
       "flags": [],
       "ups": 0,
       "downs": 0,
-      "lean": "FLAT",
+      "lean": "UP",
       "drift": {
-        "2026": -0.28,
-        "2027": 0.72
+        "2026": 0.43,
+        "2027": 1.21
       },
       "market": {
-        "2026": -0.14,
-        "2027": -0.75
+        "2026": 0.0,
+        "2027": -1.18
       },
       "last_event": null,
       "basis": "0 up / 0 down revision events, 90d, FY26,27",
@@ -4610,44 +4645,54 @@ window.FUND_SENT_DATA = {
       "subsector_key": "software",
       "sector": "Software",
       "subsector": "Software",
-      "tech_state": "PAUSE",
-      "tech_family": "PAUSE",
-      "tech_state_date": "2026-11-16",
-      "tech_confidence": 0.0,
-      "price_reading": "Healthy pause",
+      "tech_state": "TRANSITION",
+      "tech_family": "TURNING",
+      "tech_state_date": "2026-12-15",
+      "tech_confidence": 0.53,
+      "price_reading": "Turn backed by fundamentals",
       "lead_lag": {
         "timing": "STALE_REVISION",
         "delta_days": null,
         "eps_date": "2025-02-20",
-        "tech_date": "2026-11-16",
-        "summary": "last revision was 659d ago (> 90d)"
+        "tech_date": "2026-12-15",
+        "summary": "last revision was 667d ago (> 90d)"
       }
     },
     "SIE": {
       "code": "SIE",
-      "as_of": "2026-12-11",
+      "as_of": "2026-12-19",
       "window_days": 90,
       "periods": [
         "2026",
         "2027"
       ],
-      "gap_days": 11,
+      "gap_days": 7,
       "last_change": "2026-12-04",
       "last_sig_rev": "2026-11-20",
       "last_report": "2026-11-12",
       "analyst": {
         "code": "SIE",
-        "as_of": "2026-12-11",
+        "as_of": "2026-12-19",
         "window_days": 90,
-        "bias": "INSUFFICIENT",
-        "event_count": 0,
-        "buy_count": 0,
+        "bias": "POSITIVE",
+        "event_count": 1,
+        "buy_count": 1,
         "hold_count": 0,
         "sell_count": 0,
-        "distinct_banks": 0,
+        "distinct_banks": 1,
         "flags": [],
-        "latest_event": null,
-        "summary": "no analyst events within 90d"
+        "latest_event": {
+          "date": "2026-12-17",
+          "bank": "UBS",
+          "bank_short": "UBS",
+          "sentiment": "BUY",
+          "headline": "ANALYSE-FLASH: UBS senkt Ziel fuer Siemens auf 325 Euro - 'Buy'",
+          "ret_w1": null,
+          "ret_w2": null,
+          "w1_disp": "pending",
+          "w2_disp": "pending"
+        },
+        "summary": "POSITIVE (1 BUY / 0 HOLD / 0 SELL across 1 banks, 90d)"
       },
       "growth": {
         "growth_pct": 7.58,
@@ -4687,8 +4732,8 @@ window.FUND_SENT_DATA = {
       },
       "direction": "GROWTH_SLOWING",
       "base_direction": "DETERIORATING",
-      "stance": "NEUTRAL",
-      "stance_reading": "Growth intact, revisions negative; watch",
+      "stance": "CONFLICT",
+      "stance_reading": "Growth intact but slowing while analysts remain bullish",
       "flags": [
         "WATCH_DOWN",
         "POST_REPORT_EARLY"
@@ -4697,12 +4742,12 @@ window.FUND_SENT_DATA = {
       "downs": 1,
       "lean": "DOWN",
       "drift": {
-        "2026": 0.45,
-        "2027": -7.37
+        "2026": -0.09,
+        "2027": -7.8
       },
       "market": {
-        "2026": -0.14,
-        "2027": -0.75
+        "2026": 0.0,
+        "2027": -1.18
       },
       "last_event": "DOWN 2026-11-20",
       "basis": "0 up / 1 down revision events, 90d, FY26,27",
@@ -4712,32 +4757,32 @@ window.FUND_SENT_DATA = {
       "subsector": "Industrial, Diversified",
       "tech_state": "PAUSE",
       "tech_family": "PAUSE",
-      "tech_state_date": "2026-11-23",
+      "tech_state_date": "2026-12-14",
       "tech_confidence": 0.0,
-      "price_reading": "Technical reading stands alone",
+      "price_reading": "Unresolved, wait",
       "lead_lag": {
-        "timing": "SYNCHRONOUS",
-        "delta_days": -3,
+        "timing": "FUNDAMENTALS_LEAD",
+        "delta_days": -24,
         "eps_date": "2026-11-20",
-        "tech_date": "2026-11-23",
-        "summary": "Contemporaneous (-3d)"
+        "tech_date": "2026-12-14",
+        "summary": "Fundamentals lead price by 24 days"
       }
     },
     "VOW3": {
       "code": "VOW3",
-      "as_of": "2026-12-11",
+      "as_of": "2026-12-19",
       "window_days": 90,
       "periods": [
         "2026",
         "2027"
       ],
-      "gap_days": 11,
-      "last_change": "2026-12-11",
-      "last_sig_rev": "2026-12-11",
+      "gap_days": 7,
+      "last_change": "2026-12-18",
+      "last_sig_rev": "2026-12-18",
       "last_report": "2026-10-29",
       "analyst": {
         "code": "VOW3",
-        "as_of": "2026-12-11",
+        "as_of": "2026-12-19",
         "window_days": 90,
         "bias": "NEUTRAL",
         "event_count": 1,
@@ -4761,15 +4806,15 @@ window.FUND_SENT_DATA = {
       },
       "growth": {
         "growth_pct": 100.0,
-        "growth_step": 18.19,
+        "growth_step": 17.28,
         "is_growing": true,
         "growth_ok": true,
         "p_base": "2026",
         "p_next": "2027",
-        "base_eps": -0.42,
-        "next_eps": 17.77,
+        "base_eps": -0.13,
+        "next_eps": 17.15,
         "zero_guard": true,
-        "summary": "FY27/FY26 growth: +100.0% (-0.42 -> 17.77 EUR) [near-zero guard]",
+        "summary": "FY27/FY26 growth: +100.0% (-0.13 -> 17.15 EUR) [near-zero guard]",
         "pre_growth_pct": 24.77,
         "effective_growth_pct": 24.77
       },
@@ -4789,16 +4834,16 @@ window.FUND_SENT_DATA = {
         "details": {
           "2026": {
             "pre": 16.19,
-            "post": -0.42,
-            "delta": -16.61,
-            "pct": -102.59,
+            "post": -0.13,
+            "delta": -16.32,
+            "pct": -100.8,
             "direction": "DOWN"
           },
           "2027": {
             "pre": 20.2,
-            "post": 17.77,
-            "delta": -2.43,
-            "pct": -12.03,
+            "post": 17.15,
+            "delta": -3.05,
+            "pct": -15.1,
             "direction": "DOWN"
           }
         },
@@ -4816,14 +4861,14 @@ window.FUND_SENT_DATA = {
       "downs": 5,
       "lean": "DOWN",
       "drift": {
-        "2026": -102.44,
-        "2027": -18.41
+        "2026": -100.76,
+        "2027": -19.78
       },
       "market": {
-        "2026": -0.14,
-        "2027": -0.75
+        "2026": 0.0,
+        "2027": -1.18
       },
-      "last_event": "UP 2026-12-11",
+      "last_event": "FLAT 2026-12-18",
       "basis": "3 up / 5 down revision events, 90d, FY26,27",
       "sector_key": "automobile",
       "subsector_key": "automobile_manufacturers",
@@ -4831,32 +4876,32 @@ window.FUND_SENT_DATA = {
       "subsector": "Automobile Manufacturers",
       "tech_state": "PAUSE",
       "tech_family": "PAUSE",
-      "tech_state_date": "2026-12-10",
-      "tech_confidence": 0.53,
+      "tech_state_date": "2026-12-17",
+      "tech_confidence": 0.44,
       "price_reading": "Pause may resolve down",
       "lead_lag": {
         "timing": "SYNCHRONOUS",
         "delta_days": 1,
-        "eps_date": "2026-12-11",
-        "tech_date": "2026-12-10",
+        "eps_date": "2026-12-18",
+        "tech_date": "2026-12-17",
         "summary": "Contemporaneous (+1d)"
       }
     },
     "HNR1": {
       "code": "HNR1",
-      "as_of": "2026-12-11",
+      "as_of": "2026-12-19",
       "window_days": 90,
       "periods": [
         "2026",
         "2027"
       ],
-      "gap_days": 11,
-      "last_change": "2026-12-11",
+      "gap_days": 7,
+      "last_change": "2026-12-18",
       "last_sig_rev": "2025-02-20",
       "last_report": "2026-11-09",
       "analyst": {
         "code": "HNR1",
-        "as_of": "2026-12-11",
+        "as_of": "2026-12-19",
         "window_days": 90,
         "bias": "NEGATIVE",
         "event_count": 2,
@@ -4879,16 +4924,16 @@ window.FUND_SENT_DATA = {
         "summary": "NEGATIVE (0 BUY / 1 HOLD / 1 SELL across 2 banks, 90d)"
       },
       "growth": {
-        "growth_pct": 4.88,
-        "growth_step": 1.12,
+        "growth_pct": 5.1,
+        "growth_step": 1.17,
         "is_growing": true,
-        "growth_ok": false,
+        "growth_ok": true,
         "p_base": "2026",
         "p_next": "2027",
-        "base_eps": 22.95,
-        "next_eps": 24.07,
+        "base_eps": 22.92,
+        "next_eps": 24.09,
         "zero_guard": false,
-        "summary": "FY27/FY26 growth: +4.9% (22.95 -> 24.07 EUR)"
+        "summary": "FY27/FY26 growth: +5.1% (22.92 -> 24.09 EUR)"
       },
       "consensus": {
         "reaction": "UP",
@@ -4906,16 +4951,16 @@ window.FUND_SENT_DATA = {
         "details": {
           "2026": {
             "pre": 23.04,
-            "post": 22.95,
-            "delta": -0.09,
-            "pct": -0.39,
+            "post": 22.92,
+            "delta": -0.12,
+            "pct": -0.52,
             "direction": "FLAT"
           },
           "2027": {
             "pre": 23.64,
-            "post": 24.07,
-            "delta": 0.43,
-            "pct": 1.82,
+            "post": 24.09,
+            "delta": 0.45,
+            "pct": 1.9,
             "direction": "UP"
           }
         },
@@ -4928,14 +4973,14 @@ window.FUND_SENT_DATA = {
       "flags": [],
       "ups": 0,
       "downs": 0,
-      "lean": "FLAT",
+      "lean": "UP",
       "drift": {
-        "2026": -0.39,
-        "2027": 2.16
+        "2026": -0.17,
+        "2027": 2.77
       },
       "market": {
-        "2026": -0.14,
-        "2027": -0.75
+        "2026": 0.0,
+        "2027": -1.18
       },
       "last_event": null,
       "basis": "0 up / 0 down revision events, 90d, FY26,27",
@@ -4945,39 +4990,39 @@ window.FUND_SENT_DATA = {
       "subsector": "Re-Insurance",
       "tech_state": "PAUSE",
       "tech_family": "PAUSE",
-      "tech_state_date": "2026-12-08",
-      "tech_confidence": 0.61,
+      "tech_state_date": "2026-12-16",
+      "tech_confidence": 0.7,
       "price_reading": "Pause may resolve down",
       "lead_lag": {
         "timing": "STALE_REVISION",
         "delta_days": null,
         "eps_date": "2025-02-20",
-        "tech_date": "2026-12-08",
-        "summary": "last revision was 659d ago (> 90d)"
+        "tech_date": "2026-12-16",
+        "summary": "last revision was 667d ago (> 90d)"
       }
     },
     "ALV": {
       "code": "ALV",
-      "as_of": "2026-12-11",
+      "as_of": "2026-12-19",
       "window_days": 90,
       "periods": [
         "2026",
         "2027"
       ],
-      "gap_days": 11,
-      "last_change": "2026-12-11",
+      "gap_days": 7,
+      "last_change": "2026-12-18",
       "last_sig_rev": "2024-12-13",
       "last_report": "2026-11-12",
       "analyst": {
         "code": "ALV",
-        "as_of": "2026-12-11",
+        "as_of": "2026-12-19",
         "window_days": 90,
-        "bias": "NEUTRAL",
-        "event_count": 3,
-        "buy_count": 1,
+        "bias": "NEGATIVE",
+        "event_count": 2,
+        "buy_count": 0,
         "hold_count": 1,
         "sell_count": 1,
-        "distinct_banks": 3,
+        "distinct_banks": 2,
         "flags": [],
         "latest_event": {
           "date": "2026-11-27",
@@ -4990,26 +5035,26 @@ window.FUND_SENT_DATA = {
           "w1_disp": "n/a",
           "w2_disp": "n/a"
         },
-        "summary": "NEUTRAL (1 BUY / 1 HOLD / 1 SELL across 3 banks, 90d)"
+        "summary": "NEGATIVE (0 BUY / 1 HOLD / 1 SELL across 2 banks, 90d)"
       },
       "growth": {
-        "growth_pct": 9.69,
-        "growth_step": 2.98,
+        "growth_pct": 9.3,
+        "growth_step": 2.87,
         "is_growing": true,
         "growth_ok": true,
         "p_base": "2026",
         "p_next": "2027",
-        "base_eps": 30.74,
+        "base_eps": 30.85,
         "next_eps": 33.72,
         "zero_guard": false,
-        "summary": "FY27/FY26 growth: +9.7% (30.74 -> 33.72 EUR)"
+        "summary": "FY27/FY26 growth: +9.3% (30.85 -> 33.72 EUR)"
       },
       "consensus": {
         "reaction": "UP",
-        "reaction_breadth": "1/2",
-        "up_periods": 1,
+        "reaction_breadth": "2/2",
+        "up_periods": 2,
         "down_periods": 0,
-        "flat_periods": 1,
+        "flat_periods": 0,
         "last_report_date": "2026-11-12",
         "last_report_period": "26Q3",
         "is_stale": false,
@@ -5020,10 +5065,10 @@ window.FUND_SENT_DATA = {
         "details": {
           "2026": {
             "pre": 30.46,
-            "post": 30.74,
-            "delta": 0.28,
-            "pct": 0.92,
-            "direction": "FLAT"
+            "post": 30.85,
+            "delta": 0.39,
+            "pct": 1.28,
+            "direction": "UP"
           },
           "2027": {
             "pre": 33.21,
@@ -5033,23 +5078,23 @@ window.FUND_SENT_DATA = {
             "direction": "UP"
           }
         },
-        "summary": "Reaction after 26Q3 (2026-11-12): UP (1 UP / 0 DOWN across 2 periods)"
+        "summary": "Reaction after 26Q3 (2026-11-12): UP (2 UP / 0 DOWN across 2 periods)"
       },
       "direction": "STABLE",
       "base_direction": "STABLE",
-      "stance": "NEUTRAL",
-      "stance_reading": "Quiet, nothing to report",
+      "stance": "PRESSURE",
+      "stance_reading": "Caution without estimate change",
       "flags": [],
       "ups": 0,
       "downs": 0,
       "lean": "FLAT",
       "drift": {
-        "2026": 0.49,
-        "2027": 1.66
+        "2026": 0.95,
+        "2027": 1.81
       },
       "market": {
-        "2026": -0.14,
-        "2027": -0.75
+        "2026": 0.0,
+        "2027": -1.18
       },
       "last_event": null,
       "basis": "0 up / 0 down revision events, 90d, FY26,27",
@@ -5060,31 +5105,31 @@ window.FUND_SENT_DATA = {
       "tech_state": "PAUSE",
       "tech_family": "PAUSE",
       "tech_state_date": "2026-12-10",
-      "tech_confidence": 0.64,
-      "price_reading": "Technical reading stands alone",
+      "tech_confidence": 0.74,
+      "price_reading": "Pause may resolve down",
       "lead_lag": {
         "timing": "STALE_REVISION",
         "delta_days": null,
         "eps_date": "2024-12-13",
         "tech_date": "2026-12-10",
-        "summary": "last revision was 728d ago (> 90d)"
+        "summary": "last revision was 736d ago (> 90d)"
       }
     },
     "MUV2": {
       "code": "MUV2",
-      "as_of": "2026-12-11",
+      "as_of": "2026-12-19",
       "window_days": 90,
       "periods": [
         "2026",
         "2027"
       ],
-      "gap_days": 11,
-      "last_change": "2026-12-11",
+      "gap_days": 7,
+      "last_change": "2026-12-18",
       "last_sig_rev": "2025-03-09",
       "last_report": "2026-11-12",
       "analyst": {
         "code": "MUV2",
-        "as_of": "2026-12-11",
+        "as_of": "2026-12-19",
         "window_days": 90,
         "bias": "INSUFFICIENT",
         "event_count": 0,
@@ -5097,23 +5142,23 @@ window.FUND_SENT_DATA = {
         "summary": "no analyst events within 90d"
       },
       "growth": {
-        "growth_pct": -3.28,
-        "growth_step": -1.74,
+        "growth_pct": -2.32,
+        "growth_step": -1.23,
         "is_growing": false,
         "growth_ok": false,
         "p_base": "2026",
         "p_next": "2027",
-        "base_eps": 53.01,
-        "next_eps": 51.27,
+        "base_eps": 52.95,
+        "next_eps": 51.72,
         "zero_guard": false,
-        "summary": "FY27/FY26 growth: -3.3% (53.01 -> 51.27 EUR)"
+        "summary": "FY27/FY26 growth: -2.3% (52.95 -> 51.72 EUR)"
       },
       "consensus": {
         "reaction": "UP",
-        "reaction_breadth": "1/2",
-        "up_periods": 1,
+        "reaction_breadth": "2/2",
+        "up_periods": 2,
         "down_periods": 0,
-        "flat_periods": 1,
+        "flat_periods": 0,
         "last_report_date": "2026-11-12",
         "last_report_period": "26Q3",
         "is_stale": false,
@@ -5124,20 +5169,20 @@ window.FUND_SENT_DATA = {
         "details": {
           "2026": {
             "pre": 52.33,
-            "post": 53.01,
-            "delta": 0.68,
-            "pct": 1.3,
+            "post": 52.95,
+            "delta": 0.62,
+            "pct": 1.18,
             "direction": "UP"
           },
           "2027": {
             "pre": 50.8,
-            "post": 51.27,
-            "delta": 0.47,
-            "pct": 0.93,
-            "direction": "FLAT"
+            "post": 51.72,
+            "delta": 0.92,
+            "pct": 1.81,
+            "direction": "UP"
           }
         },
-        "summary": "Reaction after 26Q3 (2026-11-12): UP (1 UP / 0 DOWN across 2 periods)"
+        "summary": "Reaction after 26Q3 (2026-11-12): UP (2 UP / 0 DOWN across 2 periods)"
       },
       "direction": "STABLE",
       "base_direction": "STABLE",
@@ -5148,12 +5193,12 @@ window.FUND_SENT_DATA = {
       "downs": 0,
       "lean": "UP",
       "drift": {
-        "2026": 3.33,
-        "2027": -0.12
+        "2026": 3.22,
+        "2027": 0.76
       },
       "market": {
-        "2026": -0.14,
-        "2027": -0.75
+        "2026": 0.0,
+        "2027": -1.18
       },
       "last_event": null,
       "basis": "0 up / 0 down revision events, 90d, FY26,27",
@@ -5163,39 +5208,39 @@ window.FUND_SENT_DATA = {
       "subsector": "Re-Insurance",
       "tech_state": "PAUSE",
       "tech_family": "PAUSE",
-      "tech_state_date": "2026-12-10",
-      "tech_confidence": 0.56,
+      "tech_state_date": "2026-12-14",
+      "tech_confidence": 0.5,
       "price_reading": "Technical reading stands alone",
       "lead_lag": {
         "timing": "STALE_REVISION",
         "delta_days": null,
         "eps_date": "2025-03-09",
-        "tech_date": "2026-12-10",
-        "summary": "last revision was 642d ago (> 90d)"
+        "tech_date": "2026-12-14",
+        "summary": "last revision was 650d ago (> 90d)"
       }
     },
     "MTX": {
       "code": "MTX",
-      "as_of": "2026-12-11",
+      "as_of": "2026-12-19",
       "window_days": 90,
       "periods": [
         "2026",
         "2027"
       ],
-      "gap_days": 11,
-      "last_change": "2026-12-11",
+      "gap_days": 7,
+      "last_change": "2026-12-18",
       "last_sig_rev": "2024-08-27",
       "last_report": "2026-03-24",
       "analyst": {
         "code": "MTX",
-        "as_of": "2026-12-11",
+        "as_of": "2026-12-19",
         "window_days": 90,
         "bias": "POSITIVE",
-        "event_count": 4,
+        "event_count": 3,
         "buy_count": 3,
-        "hold_count": 1,
+        "hold_count": 0,
         "sell_count": 0,
-        "distinct_banks": 4,
+        "distinct_banks": 3,
         "flags": [
           "ANALYST_UPGRADE_CLUSTER"
         ],
@@ -5210,19 +5255,19 @@ window.FUND_SENT_DATA = {
           "w1_disp": "+3.0%",
           "w2_disp": "+7.0%"
         },
-        "summary": "POSITIVE (3 BUY / 1 HOLD / 0 SELL across 4 banks, 90d)"
+        "summary": "POSITIVE (3 BUY / 0 HOLD / 0 SELL across 3 banks, 90d)"
       },
       "growth": {
-        "growth_pct": 10.2,
-        "growth_step": 1.91,
+        "growth_pct": 10.36,
+        "growth_step": 1.94,
         "is_growing": true,
         "growth_ok": true,
         "p_base": "2026",
         "p_next": "2027",
-        "base_eps": 18.73,
-        "next_eps": 20.64,
+        "base_eps": 18.72,
+        "next_eps": 20.66,
         "zero_guard": false,
-        "summary": "FY27/FY26 growth: +10.2% (18.73 -> 20.64 EUR)"
+        "summary": "FY27/FY26 growth: +10.4% (18.72 -> 20.66 EUR)"
       },
       "consensus": {
         "reaction": "NONE",
@@ -5240,16 +5285,16 @@ window.FUND_SENT_DATA = {
         "details": {
           "2026": {
             "pre": 18.87,
-            "post": 18.73,
-            "delta": -0.14,
-            "pct": -0.74,
+            "post": 18.72,
+            "delta": -0.15,
+            "pct": -0.79,
             "direction": "FLAT"
           },
           "2027": {
             "pre": 20.69,
-            "post": 20.64,
-            "delta": -0.05,
-            "pct": -0.24,
+            "post": 20.66,
+            "delta": -0.03,
+            "pct": -0.14,
             "direction": "FLAT"
           }
         },
@@ -5267,12 +5312,12 @@ window.FUND_SENT_DATA = {
       "downs": 0,
       "lean": "FLAT",
       "drift": {
-        "2026": -0.11,
-        "2027": 0.73
+        "2026": -0.16,
+        "2027": 0.83
       },
       "market": {
-        "2026": -0.14,
-        "2027": -0.75
+        "2026": 0.0,
+        "2027": -1.18
       },
       "last_event": null,
       "basis": "0 up / 0 down revision events, 90d, FY26,27",
@@ -5282,32 +5327,32 @@ window.FUND_SENT_DATA = {
       "subsector": "Heavy Machinery",
       "tech_state": "PAUSE",
       "tech_family": "PAUSE",
-      "tech_state_date": "2026-11-27",
-      "tech_confidence": 0.0,
+      "tech_state_date": "2026-12-17",
+      "tech_confidence": 0.52,
       "price_reading": "Healthy pause",
       "lead_lag": {
         "timing": "STALE_REVISION",
         "delta_days": null,
         "eps_date": "2024-08-27",
-        "tech_date": "2026-11-27",
-        "summary": "last revision was 836d ago (> 90d)"
+        "tech_date": "2026-12-17",
+        "summary": "last revision was 844d ago (> 90d)"
       }
     },
     "G24": {
       "code": "G24",
-      "as_of": "2026-12-11",
+      "as_of": "2026-12-19",
       "window_days": 90,
       "periods": [
         "2026",
         "2027"
       ],
-      "gap_days": 11,
+      "gap_days": 7,
       "last_change": "2026-12-11",
       "last_sig_rev": "2026-05-03",
       "last_report": "2026-03-26",
       "analyst": {
         "code": "G24",
-        "as_of": "2026-12-11",
+        "as_of": "2026-12-19",
         "window_days": 90,
         "bias": "POSITIVE",
         "event_count": 2,
@@ -5325,7 +5370,7 @@ window.FUND_SENT_DATA = {
           "ret_w1": null,
           "ret_w2": null,
           "w1_disp": "n/a",
-          "w2_disp": "pending"
+          "w2_disp": "n/a"
         },
         "summary": "POSITIVE (2 BUY / 0 HOLD / 0 SELL across 2 banks, 90d)"
       },
@@ -5387,8 +5432,8 @@ window.FUND_SENT_DATA = {
         "2027": 0.64
       },
       "market": {
-        "2026": -0.14,
-        "2027": -0.75
+        "2026": 0.0,
+        "2027": -1.18
       },
       "last_event": null,
       "basis": "0 up / 0 down revision events, 90d, FY26,27",
@@ -5398,32 +5443,32 @@ window.FUND_SENT_DATA = {
       "subsector": "Retail, Internet",
       "tech_state": "CONTINUATION",
       "tech_family": "UP",
-      "tech_state_date": "2026-11-25",
-      "tech_confidence": 0.74,
+      "tech_state_date": "2026-12-11",
+      "tech_confidence": 0.81,
       "price_reading": "Confirmed strength",
       "lead_lag": {
         "timing": "STALE_REVISION",
         "delta_days": null,
         "eps_date": "2026-05-03",
-        "tech_date": "2026-11-25",
-        "summary": "last revision was 222d ago (> 90d)"
+        "tech_date": "2026-12-11",
+        "summary": "last revision was 230d ago (> 90d)"
       }
     },
     "BNR": {
       "code": "BNR",
-      "as_of": "2026-12-11",
+      "as_of": "2026-12-19",
       "window_days": 90,
       "periods": [
         "2026",
         "2027"
       ],
-      "gap_days": 11,
+      "gap_days": 7,
       "last_change": "2026-12-04",
       "last_sig_rev": "2026-12-04",
       "last_report": "2026-11-11",
       "analyst": {
         "code": "BNR",
-        "as_of": "2026-12-11",
+        "as_of": "2026-12-19",
         "window_days": 90,
         "bias": "NEGATIVE",
         "event_count": 1,
@@ -5505,8 +5550,8 @@ window.FUND_SENT_DATA = {
         "2027": -6.52
       },
       "market": {
-        "2026": -0.14,
-        "2027": -0.75
+        "2026": 0.0,
+        "2027": -1.18
       },
       "last_event": "DOWN 2026-12-04",
       "basis": "1 up / 2 down revision events, 90d, FY26,27",
@@ -5517,7 +5562,7 @@ window.FUND_SENT_DATA = {
       "tech_state": "TRANSITION",
       "tech_family": "TURNING",
       "tech_state_date": "2026-11-04",
-      "tech_confidence": 0.53,
+      "tech_confidence": 0.49,
       "price_reading": "Rebound without fundamental backing [Caution: Negative forward growth -5.4%]",
       "lead_lag": {
         "timing": "PRICE_LEADS",
@@ -5529,19 +5574,19 @@ window.FUND_SENT_DATA = {
     },
     "ADS": {
       "code": "ADS",
-      "as_of": "2026-12-11",
+      "as_of": "2026-12-19",
       "window_days": 90,
       "periods": [
         "2026",
         "2027"
       ],
-      "gap_days": 11,
+      "gap_days": 7,
       "last_change": "2026-12-04",
       "last_sig_rev": "2026-10-23",
       "last_report": "2026-10-29",
       "analyst": {
         "code": "ADS",
-        "as_of": "2026-12-11",
+        "as_of": "2026-12-19",
         "window_days": 90,
         "bias": "POSITIVE",
         "event_count": 4,
@@ -5617,12 +5662,12 @@ window.FUND_SENT_DATA = {
       "downs": 0,
       "lean": "UP",
       "drift": {
-        "2026": 2.23,
-        "2027": -0.17
+        "2026": 3.0,
+        "2027": 0.26
       },
       "market": {
-        "2026": -0.14,
-        "2027": -0.75
+        "2026": 0.0,
+        "2027": -1.18
       },
       "last_event": "UP 2026-10-23",
       "basis": "1 up / 0 down revision events, 90d, FY26,27",
@@ -5633,7 +5678,7 @@ window.FUND_SENT_DATA = {
       "tech_state": "PAUSE",
       "tech_family": "PAUSE",
       "tech_state_date": "2026-11-26",
-      "tech_confidence": 0.49,
+      "tech_confidence": 0.56,
       "price_reading": "Healthy pause",
       "lead_lag": {
         "timing": "FUNDAMENTALS_LEAD",
@@ -5645,19 +5690,19 @@ window.FUND_SENT_DATA = {
     },
     "VNA": {
       "code": "VNA",
-      "as_of": "2026-12-11",
+      "as_of": "2026-12-19",
       "window_days": 90,
       "periods": [
         "2026",
         "2027"
       ],
-      "gap_days": 11,
+      "gap_days": 7,
       "last_change": "2026-12-04",
       "last_sig_rev": "2026-11-27",
       "last_report": "2026-08-05",
       "analyst": {
         "code": "VNA",
-        "as_of": "2026-12-11",
+        "as_of": "2026-12-19",
         "window_days": 90,
         "bias": "INSUFFICIENT",
         "event_count": 0,
@@ -5724,12 +5769,12 @@ window.FUND_SENT_DATA = {
       "downs": 1,
       "lean": "DOWN",
       "drift": {
-        "2026": -3.28,
-        "2027": -10.38
+        "2026": -4.32,
+        "2027": -9.39
       },
       "market": {
-        "2026": -0.14,
-        "2027": -0.75
+        "2026": 0.0,
+        "2027": -1.18
       },
       "last_event": "DOWN 2026-11-27",
       "basis": "0 up / 1 down revision events, 90d, FY26,27",
@@ -5740,7 +5785,7 @@ window.FUND_SENT_DATA = {
       "tech_state": "COUNTERTREND",
       "tech_family": "TURNING",
       "tech_state_date": "2026-11-10",
-      "tech_confidence": 0.65,
+      "tech_confidence": 0.63,
       "price_reading": "Technical reading stands alone",
       "lead_lag": {
         "timing": "PRICE_LEADS",
@@ -5752,19 +5797,19 @@ window.FUND_SENT_DATA = {
     },
     "BAS": {
       "code": "BAS",
-      "as_of": "2026-12-11",
+      "as_of": "2026-12-19",
       "window_days": 90,
       "periods": [
         "2026",
         "2027"
       ],
-      "gap_days": 11,
-      "last_change": "2026-12-11",
+      "gap_days": 7,
+      "last_change": "2026-12-18",
       "last_sig_rev": "2026-10-30",
       "last_report": "2026-10-28",
       "analyst": {
         "code": "BAS",
-        "as_of": "2026-12-11",
+        "as_of": "2026-12-19",
         "window_days": 90,
         "bias": "POSITIVE",
         "event_count": 2,
@@ -5787,16 +5832,16 @@ window.FUND_SENT_DATA = {
         "summary": "POSITIVE (2 BUY / 0 HOLD / 0 SELL across 2 banks, 90d)"
       },
       "growth": {
-        "growth_pct": -8.36,
-        "growth_step": -0.28,
+        "growth_pct": -9.14,
+        "growth_step": -0.31,
         "is_growing": false,
         "growth_ok": false,
         "p_base": "2026",
         "p_next": "2027",
-        "base_eps": 3.35,
-        "next_eps": 3.07,
+        "base_eps": 3.39,
+        "next_eps": 3.08,
         "zero_guard": false,
-        "summary": "FY27/FY26 growth: -8.4% (3.35 -> 3.07 EUR)"
+        "summary": "FY27/FY26 growth: -9.1% (3.39 -> 3.08 EUR)"
       },
       "consensus": {
         "reaction": "UP",
@@ -5814,16 +5859,16 @@ window.FUND_SENT_DATA = {
         "details": {
           "2026": {
             "pre": 3.11,
-            "post": 3.35,
-            "delta": 0.24,
-            "pct": 7.72,
+            "post": 3.39,
+            "delta": 0.28,
+            "pct": 9.0,
             "direction": "UP"
           },
           "2027": {
             "pre": 2.97,
-            "post": 3.07,
-            "delta": 0.1,
-            "pct": 3.37,
+            "post": 3.08,
+            "delta": 0.11,
+            "pct": 3.7,
             "direction": "UP"
           }
         },
@@ -5841,12 +5886,12 @@ window.FUND_SENT_DATA = {
       "downs": 0,
       "lean": "UP",
       "drift": {
-        "2026": 8.77,
-        "2027": 2.68
+        "2026": 10.06,
+        "2027": 3.01
       },
       "market": {
-        "2026": -0.14,
-        "2027": -0.75
+        "2026": 0.0,
+        "2027": -1.18
       },
       "last_event": "UP 2026-10-30",
       "basis": "1 up / 0 down revision events, 90d, FY26,27",
@@ -5856,32 +5901,32 @@ window.FUND_SENT_DATA = {
       "subsector": "Chemicals, Specialty",
       "tech_state": "PAUSE",
       "tech_family": "PAUSE",
-      "tech_state_date": "2026-11-23",
-      "tech_confidence": 0.36,
-      "price_reading": "Healthy pause [Caution: Negative forward growth -8.4%]",
+      "tech_state_date": "2026-12-11",
+      "tech_confidence": 0.0,
+      "price_reading": "Healthy pause [Caution: Negative forward growth -9.1%]",
       "lead_lag": {
         "timing": "FUNDAMENTALS_LEAD",
-        "delta_days": -24,
+        "delta_days": -42,
         "eps_date": "2026-10-30",
-        "tech_date": "2026-11-23",
-        "summary": "Fundamentals lead price by 24 days"
+        "tech_date": "2026-12-11",
+        "summary": "Fundamentals lead price by 42 days"
       }
     },
     "BAYN": {
       "code": "BAYN",
-      "as_of": "2026-12-11",
+      "as_of": "2026-12-19",
       "window_days": 90,
       "periods": [
         "2026",
         "2027"
       ],
-      "gap_days": 11,
-      "last_change": "2026-12-11",
+      "gap_days": 7,
+      "last_change": "2026-12-18",
       "last_sig_rev": "2026-11-11",
       "last_report": "2026-11-03",
       "analyst": {
         "code": "BAYN",
-        "as_of": "2026-12-11",
+        "as_of": "2026-12-19",
         "window_days": 90,
         "bias": "POSITIVE",
         "event_count": 2,
@@ -5899,21 +5944,21 @@ window.FUND_SENT_DATA = {
           "ret_w1": null,
           "ret_w2": null,
           "w1_disp": "n/a",
-          "w2_disp": "pending"
+          "w2_disp": "n/a"
         },
         "summary": "POSITIVE (1 BUY / 1 HOLD / 0 SELL across 2 banks, 90d)"
       },
       "growth": {
-        "growth_pct": 7.22,
-        "growth_step": 0.33,
+        "growth_pct": 7.46,
+        "growth_step": 0.34,
         "is_growing": true,
         "growth_ok": true,
         "p_base": "2026",
         "p_next": "2027",
-        "base_eps": 4.57,
+        "base_eps": 4.56,
         "next_eps": 4.9,
         "zero_guard": false,
-        "summary": "FY27/FY26 growth: +7.2% (4.57 -> 4.90 EUR)"
+        "summary": "FY27/FY26 growth: +7.5% (4.56 -> 4.90 EUR)"
       },
       "consensus": {
         "reaction": "UP",
@@ -5931,9 +5976,9 @@ window.FUND_SENT_DATA = {
         "details": {
           "2026": {
             "pre": 4.51,
-            "post": 4.57,
-            "delta": 0.06,
-            "pct": 1.33,
+            "post": 4.56,
+            "delta": 0.05,
+            "pct": 1.11,
             "direction": "UP"
           },
           "2027": {
@@ -5958,12 +6003,12 @@ window.FUND_SENT_DATA = {
       "downs": 0,
       "lean": "UP",
       "drift": {
-        "2026": 1.11,
+        "2026": 0.66,
         "2027": 2.51
       },
       "market": {
-        "2026": -0.14,
-        "2027": -0.75
+        "2026": 0.0,
+        "2027": -1.18
       },
       "last_event": "UP 2026-11-11",
       "basis": "1 up / 0 down revision events, 90d, FY26,27",
@@ -5973,32 +6018,32 @@ window.FUND_SENT_DATA = {
       "subsector": "Pharmaceuticals",
       "tech_state": "PULLBACK",
       "tech_family": "PAUSE",
-      "tech_state_date": "2026-11-27",
-      "tech_confidence": 0.69,
+      "tech_state_date": "2026-12-14",
+      "tech_confidence": 0.85,
       "price_reading": "Healthy pause",
       "lead_lag": {
         "timing": "FUNDAMENTALS_LEAD",
-        "delta_days": -16,
+        "delta_days": -33,
         "eps_date": "2026-11-11",
-        "tech_date": "2026-11-27",
-        "summary": "Fundamentals lead price by 16 days"
+        "tech_date": "2026-12-14",
+        "summary": "Fundamentals lead price by 33 days"
       }
     },
     "CBK": {
       "code": "CBK",
-      "as_of": "2026-12-11",
+      "as_of": "2026-12-19",
       "window_days": 90,
       "periods": [
         "2026",
         "2027"
       ],
-      "gap_days": 11,
-      "last_change": "2026-12-11",
+      "gap_days": 7,
+      "last_change": "2026-12-18",
       "last_sig_rev": "2025-03-23",
       "last_report": "2026-11-05",
       "analyst": {
         "code": "CBK",
-        "as_of": "2026-12-11",
+        "as_of": "2026-12-19",
         "window_days": 90,
         "bias": "INSUFFICIENT",
         "event_count": 0,
@@ -6011,16 +6056,16 @@ window.FUND_SENT_DATA = {
         "summary": "no analyst events within 90d"
       },
       "growth": {
-        "growth_pct": 24.18,
-        "growth_step": 0.74,
+        "growth_pct": 25.0,
+        "growth_step": 0.76,
         "is_growing": true,
         "growth_ok": true,
         "p_base": "2026",
         "p_next": "2027",
-        "base_eps": 3.06,
+        "base_eps": 3.04,
         "next_eps": 3.8,
         "zero_guard": false,
-        "summary": "FY27/FY26 growth: +24.2% (3.06 -> 3.80 EUR)"
+        "summary": "FY27/FY26 growth: +25.0% (3.04 -> 3.80 EUR)"
       },
       "consensus": {
         "reaction": "DOWN",
@@ -6038,9 +6083,9 @@ window.FUND_SENT_DATA = {
         "details": {
           "2026": {
             "pre": 3.13,
-            "post": 3.06,
-            "delta": -0.07,
-            "pct": -2.24,
+            "post": 3.04,
+            "delta": -0.09,
+            "pct": -2.88,
             "direction": "DOWN"
           },
           "2027": {
@@ -6062,12 +6107,12 @@ window.FUND_SENT_DATA = {
       "downs": 0,
       "lean": "DOWN",
       "drift": {
-        "2026": -2.86,
+        "2026": -3.49,
         "2027": -0.78
       },
       "market": {
-        "2026": -0.14,
-        "2027": -0.75
+        "2026": 0.0,
+        "2027": -1.18
       },
       "last_event": null,
       "basis": "0 up / 0 down revision events, 90d, FY26,27",
@@ -6078,38 +6123,38 @@ window.FUND_SENT_DATA = {
       "tech_state": "TRANSITION",
       "tech_family": "TURNING",
       "tech_state_date": "2026-11-24",
-      "tech_confidence": 0.41,
+      "tech_confidence": 0.45,
       "price_reading": "Technical reading stands alone",
       "lead_lag": {
         "timing": "STALE_REVISION",
         "delta_days": null,
         "eps_date": "2025-03-23",
         "tech_date": "2026-11-24",
-        "summary": "last revision was 628d ago (> 90d)"
+        "summary": "last revision was 636d ago (> 90d)"
       }
     },
     "DTG": {
       "code": "DTG",
-      "as_of": "2026-12-11",
+      "as_of": "2026-12-19",
       "window_days": 90,
       "periods": [
         "2026",
         "2027"
       ],
-      "gap_days": 11,
-      "last_change": "2026-12-04",
+      "gap_days": 7,
+      "last_change": "2026-12-18",
       "last_sig_rev": "2026-12-04",
       "last_report": "2026-11-06",
       "analyst": {
         "code": "DTG",
-        "as_of": "2026-12-11",
+        "as_of": "2026-12-19",
         "window_days": 90,
         "bias": "POSITIVE",
-        "event_count": 2,
-        "buy_count": 2,
+        "event_count": 1,
+        "buy_count": 1,
         "hold_count": 0,
         "sell_count": 0,
-        "distinct_banks": 2,
+        "distinct_banks": 1,
         "flags": [],
         "latest_event": {
           "date": "2026-12-01",
@@ -6120,21 +6165,21 @@ window.FUND_SENT_DATA = {
           "ret_w1": null,
           "ret_w2": null,
           "w1_disp": "n/a",
-          "w2_disp": "pending"
+          "w2_disp": "n/a"
         },
-        "summary": "POSITIVE (2 BUY / 0 HOLD / 0 SELL across 2 banks, 90d)"
+        "summary": "POSITIVE (1 BUY / 0 HOLD / 0 SELL across 1 banks, 90d)"
       },
       "growth": {
-        "growth_pct": 29.44,
-        "growth_step": 1.06,
+        "growth_pct": 28.77,
+        "growth_step": 1.03,
         "is_growing": true,
         "growth_ok": true,
         "p_base": "2026",
         "p_next": "2027",
-        "base_eps": 3.6,
-        "next_eps": 4.66,
+        "base_eps": 3.58,
+        "next_eps": 4.61,
         "zero_guard": false,
-        "summary": "FY27/FY26 growth: +29.4% (3.60 -> 4.66 EUR)"
+        "summary": "FY27/FY26 growth: +28.8% (3.58 -> 4.61 EUR)"
       },
       "consensus": {
         "reaction": "DOWN",
@@ -6152,16 +6197,16 @@ window.FUND_SENT_DATA = {
         "details": {
           "2026": {
             "pre": 3.83,
-            "post": 3.6,
-            "delta": -0.23,
-            "pct": -6.01,
+            "post": 3.58,
+            "delta": -0.25,
+            "pct": -6.53,
             "direction": "DOWN"
           },
           "2027": {
             "pre": 4.77,
-            "post": 4.66,
-            "delta": -0.11,
-            "pct": -2.31,
+            "post": 4.61,
+            "delta": -0.16,
+            "pct": -3.35,
             "direction": "DOWN"
           }
         },
@@ -6178,12 +6223,12 @@ window.FUND_SENT_DATA = {
       "downs": 3,
       "lean": "DOWN",
       "drift": {
-        "2026": -5.26,
-        "2027": -3.32
+        "2026": -6.28,
+        "2027": -4.36
       },
       "market": {
-        "2026": -0.14,
-        "2027": -0.75
+        "2026": 0.0,
+        "2027": -1.18
       },
       "last_event": "DOWN 2026-12-04",
       "basis": "1 up / 3 down revision events, 90d, FY26,27",
@@ -6206,19 +6251,19 @@ window.FUND_SENT_DATA = {
     },
     "EOAN": {
       "code": "EOAN",
-      "as_of": "2026-12-11",
+      "as_of": "2026-12-19",
       "window_days": 90,
       "periods": [
         "2026",
         "2027"
       ],
-      "gap_days": 11,
+      "gap_days": 7,
       "last_change": "2026-12-11",
       "last_sig_rev": "2025-03-09",
       "last_report": "2026-11-11",
       "analyst": {
         "code": "EOAN",
-        "as_of": "2026-12-11",
+        "as_of": "2026-12-19",
         "window_days": 90,
         "bias": "INSUFFICIENT",
         "event_count": 0,
@@ -6279,8 +6324,8 @@ window.FUND_SENT_DATA = {
         "2027": -0.8
       },
       "market": {
-        "2026": -0.14,
-        "2027": -0.75
+        "2026": 0.0,
+        "2027": -1.18
       },
       "last_event": null,
       "basis": "0 up / 0 down revision events, 90d, FY26,27",
@@ -6288,34 +6333,34 @@ window.FUND_SENT_DATA = {
       "subsector_key": "multi_utilities",
       "sector": "Utilities",
       "subsector": "Multi-Utilities",
-      "tech_state": "CONTINUATION",
-      "tech_family": "UP",
+      "tech_state": "PULLBACK",
+      "tech_family": "PAUSE",
       "tech_state_date": "2026-12-08",
-      "tech_confidence": 0.71,
+      "tech_confidence": 0.64,
       "price_reading": "Technical reading stands alone",
       "lead_lag": {
         "timing": "STALE_REVISION",
         "delta_days": null,
         "eps_date": "2025-03-09",
         "tech_date": "2026-12-08",
-        "summary": "last revision was 642d ago (> 90d)"
+        "summary": "last revision was 650d ago (> 90d)"
       }
     },
     "ENR": {
       "code": "ENR",
-      "as_of": "2026-12-11",
+      "as_of": "2026-12-19",
       "window_days": 90,
       "periods": [
         "2026",
         "2027"
       ],
-      "gap_days": 11,
-      "last_change": "2026-12-04",
+      "gap_days": 7,
+      "last_change": "2026-12-18",
       "last_sig_rev": "2026-12-04",
       "last_report": "2026-11-11",
       "analyst": {
         "code": "ENR",
-        "as_of": "2026-12-11",
+        "as_of": "2026-12-19",
         "window_days": 90,
         "bias": "POSITIVE",
         "event_count": 3,
@@ -6333,21 +6378,21 @@ window.FUND_SENT_DATA = {
           "ret_w1": null,
           "ret_w2": null,
           "w1_disp": "n/a",
-          "w2_disp": "pending"
+          "w2_disp": "n/a"
         },
         "summary": "POSITIVE (2 BUY / 0 HOLD / 0 SELL across 2 banks, 90d)"
       },
       "growth": {
-        "growth_pct": 45.19,
-        "growth_step": 2.02,
+        "growth_pct": 45.86,
+        "growth_step": 2.05,
         "is_growing": true,
         "growth_ok": true,
         "p_base": "2026",
         "p_next": "2027",
         "base_eps": 4.47,
-        "next_eps": 6.49,
+        "next_eps": 6.52,
         "zero_guard": false,
-        "summary": "FY27/FY26 growth: +45.2% (4.47 -> 6.49 EUR)"
+        "summary": "FY27/FY26 growth: +45.9% (4.47 -> 6.52 EUR)"
       },
       "consensus": {
         "reaction": "UP",
@@ -6372,9 +6417,9 @@ window.FUND_SENT_DATA = {
           },
           "2027": {
             "pre": 6.31,
-            "post": 6.49,
-            "delta": 0.18,
-            "pct": 2.85,
+            "post": 6.52,
+            "delta": 0.21,
+            "pct": 3.33,
             "direction": "UP"
           }
         },
@@ -6392,11 +6437,11 @@ window.FUND_SENT_DATA = {
       "lean": "UP",
       "drift": {
         "2026": 0.45,
-        "2027": 4.34
+        "2027": 4.49
       },
       "market": {
-        "2026": -0.14,
-        "2027": -0.75
+        "2026": 0.0,
+        "2027": -1.18
       },
       "last_event": "UP 2026-12-04",
       "basis": "1 up / 0 down revision events, 90d, FY26,27",
@@ -6404,37 +6449,37 @@ window.FUND_SENT_DATA = {
       "subsector_key": "industrial_diversified",
       "sector": "Industrial",
       "subsector": "Industrial, Diversified",
-      "tech_state": "PAUSE",
-      "tech_family": "PAUSE",
-      "tech_state_date": "2026-12-01",
-      "tech_confidence": 0.39,
-      "price_reading": "Healthy pause",
+      "tech_state": "TRANSITION",
+      "tech_family": "TURNING",
+      "tech_state_date": "2026-12-11",
+      "tech_confidence": 0.54,
+      "price_reading": "Turn backed by fundamentals",
       "lead_lag": {
-        "timing": "SYNCHRONOUS",
-        "delta_days": 3,
+        "timing": "FUNDAMENTALS_LEAD",
+        "delta_days": -7,
         "eps_date": "2026-12-04",
-        "tech_date": "2026-12-01",
-        "summary": "Contemporaneous (+3d)"
+        "tech_date": "2026-12-11",
+        "summary": "Fundamentals lead price by 7 days"
       }
     },
     "FRE": {
       "code": "FRE",
-      "as_of": "2026-12-11",
+      "as_of": "2026-12-19",
       "window_days": 90,
       "periods": [
         "2026",
         "2027"
       ],
-      "gap_days": 11,
-      "last_change": "2026-12-11",
+      "gap_days": 7,
+      "last_change": "2026-12-18",
       "last_sig_rev": "2026-09-07",
       "last_report": "2026-11-04",
       "analyst": {
         "code": "FRE",
-        "as_of": "2026-12-11",
+        "as_of": "2026-12-19",
         "window_days": 90,
         "bias": "POSITIVE",
-        "event_count": 3,
+        "event_count": 4,
         "buy_count": 3,
         "hold_count": 0,
         "sell_count": 0,
@@ -6443,29 +6488,29 @@ window.FUND_SENT_DATA = {
           "ANALYST_UPGRADE_CLUSTER"
         ],
         "latest_event": {
-          "date": "2026-11-27",
-          "bank": "Goldman Sachs",
-          "bank_short": "Goldman",
+          "date": "2026-12-18",
+          "bank": "JPMorgan",
+          "bank_short": "JPMorgan",
           "sentiment": "BUY",
-          "headline": "ANALYSE-FLASH: Goldman hebt Fresenius SE auf 'Buy' - Biopharma-Berechenbarkeit",
+          "headline": "ANALYSE-FLASH: JPMorgan belaesst Fresenius auf 'Overweight' - Ziel 60,40 Euro",
           "ret_w1": null,
           "ret_w2": null,
-          "w1_disp": "n/a",
-          "w2_disp": "n/a"
+          "w1_disp": "pending",
+          "w2_disp": "pending"
         },
         "summary": "POSITIVE (3 BUY / 0 HOLD / 0 SELL across 3 banks, 90d)"
       },
       "growth": {
-        "growth_pct": 5.52,
-        "growth_step": 0.2,
+        "growth_pct": 4.97,
+        "growth_step": 0.18,
         "is_growing": true,
-        "growth_ok": true,
+        "growth_ok": false,
         "p_base": "2026",
         "p_next": "2027",
         "base_eps": 3.62,
-        "next_eps": 3.82,
+        "next_eps": 3.8,
         "zero_guard": false,
-        "summary": "FY27/FY26 growth: +5.5% (3.62 -> 3.82 EUR)"
+        "summary": "FY27/FY26 growth: +5.0% (3.62 -> 3.80 EUR)"
       },
       "consensus": {
         "reaction": "DOWN",
@@ -6490,9 +6535,9 @@ window.FUND_SENT_DATA = {
           },
           "2027": {
             "pre": 3.87,
-            "post": 3.82,
-            "delta": -0.05,
-            "pct": -1.29,
+            "post": 3.8,
+            "delta": -0.07,
+            "pct": -1.81,
             "direction": "DOWN"
           }
         },
@@ -6510,11 +6555,11 @@ window.FUND_SENT_DATA = {
       "lean": "FLAT",
       "drift": {
         "2026": -1.36,
-        "2027": -2.05
+        "2027": -2.81
       },
       "market": {
-        "2026": -0.14,
-        "2027": -0.75
+        "2026": 0.0,
+        "2027": -1.18
       },
       "last_event": null,
       "basis": "0 up / 0 down revision events, 90d, FY26,27",
@@ -6524,32 +6569,32 @@ window.FUND_SENT_DATA = {
       "subsector": "Health Care",
       "tech_state": "PAUSE",
       "tech_family": "PAUSE",
-      "tech_state_date": "2026-12-01",
-      "tech_confidence": 0.58,
+      "tech_state_date": "2026-12-15",
+      "tech_confidence": 0.0,
       "price_reading": "Healthy pause",
       "lead_lag": {
         "timing": "STALE_REVISION",
         "delta_days": null,
         "eps_date": "2026-09-07",
-        "tech_date": "2026-12-01",
-        "summary": "last revision was 95d ago (> 90d)"
+        "tech_date": "2026-12-15",
+        "summary": "last revision was 103d ago (> 90d)"
       }
     },
     "SHL": {
       "code": "SHL",
-      "as_of": "2026-12-11",
+      "as_of": "2026-12-19",
       "window_days": 90,
       "periods": [
         "2026",
         "2027"
       ],
-      "gap_days": 11,
+      "gap_days": 7,
       "last_change": "2026-11-13",
       "last_sig_rev": "2026-09-07",
       "last_report": "2026-11-05",
       "analyst": {
         "code": "SHL",
-        "as_of": "2026-12-11",
+        "as_of": "2026-12-19",
         "window_days": 90,
         "bias": "POSITIVE",
         "event_count": 3,
@@ -6620,8 +6665,8 @@ window.FUND_SENT_DATA = {
         "2027": -2.11
       },
       "market": {
-        "2026": -0.14,
-        "2027": -0.75
+        "2026": 0.0,
+        "2027": -1.18
       },
       "last_event": null,
       "basis": "0 up / 0 down revision events, 90d, FY26,27",
@@ -6629,66 +6674,66 @@ window.FUND_SENT_DATA = {
       "subsector_key": "medical_technology",
       "sector": "Pharma & Healthcare",
       "subsector": "Medical Technology",
-      "tech_state": "PAUSE",
+      "tech_state": "PULLBACK",
       "tech_family": "PAUSE",
       "tech_state_date": "2026-12-09",
-      "tech_confidence": 0.75,
+      "tech_confidence": 0.85,
       "price_reading": "Healthy pause [Caution: Negative forward growth -1.7%]",
       "lead_lag": {
         "timing": "STALE_REVISION",
         "delta_days": null,
         "eps_date": "2026-09-07",
         "tech_date": "2026-12-09",
-        "summary": "last revision was 95d ago (> 90d)"
+        "summary": "last revision was 103d ago (> 90d)"
       }
     },
     "SY1": {
       "code": "SY1",
-      "as_of": "2026-12-11",
+      "as_of": "2026-12-19",
       "window_days": 90,
       "periods": [
         "2026",
         "2027"
       ],
-      "gap_days": 11,
-      "last_change": "2026-11-20",
+      "gap_days": 7,
+      "last_change": "2026-12-18",
       "last_sig_rev": "2026-09-07",
       "last_report": "2026-07-30",
       "analyst": {
         "code": "SY1",
-        "as_of": "2026-12-11",
+        "as_of": "2026-12-19",
         "window_days": 90,
         "bias": "NEUTRAL",
-        "event_count": 1,
+        "event_count": 2,
         "buy_count": 0,
-        "hold_count": 1,
+        "hold_count": 2,
         "sell_count": 0,
-        "distinct_banks": 1,
+        "distinct_banks": 2,
         "flags": [],
         "latest_event": {
-          "date": "2026-09-24",
-          "bank": "Barclays",
-          "bank_short": "Barclays",
+          "date": "2026-12-15",
+          "bank": "Bernstein",
+          "bank_short": "Bernstein",
           "sentiment": "HOLD",
-          "headline": "ANALYSE-FLASH: Barclays hebt Ziel fuer Symrise auf 96 Euro - 'Equal Weight'",
-          "ret_w1": -3.0674,
-          "ret_w2": -2.4668,
-          "w1_disp": "-3.1%",
-          "w2_disp": "-2.5%"
+          "headline": "ANALYSE-FLASH: Bernstein hebt Ziel fuer Symrise auf 106 Euro - 'Market-Perform'",
+          "ret_w1": null,
+          "ret_w2": null,
+          "w1_disp": "pending",
+          "w2_disp": "pending"
         },
-        "summary": "NEUTRAL (0 BUY / 1 HOLD / 0 SELL across 1 banks, 90d)"
+        "summary": "NEUTRAL (0 BUY / 2 HOLD / 0 SELL across 2 banks, 90d)"
       },
       "growth": {
-        "growth_pct": 12.11,
-        "growth_step": 0.47,
+        "growth_pct": 12.37,
+        "growth_step": 0.48,
         "is_growing": true,
         "growth_ok": true,
         "p_base": "2026",
         "p_next": "2027",
         "base_eps": 3.88,
-        "next_eps": 4.35,
+        "next_eps": 4.36,
         "zero_guard": false,
-        "summary": "FY27/FY26 growth: +12.1% (3.88 -> 4.35 EUR)"
+        "summary": "FY27/FY26 growth: +12.4% (3.88 -> 4.36 EUR)"
       },
       "consensus": {
         "reaction": "UP",
@@ -6713,9 +6758,9 @@ window.FUND_SENT_DATA = {
           },
           "2027": {
             "pre": 4.21,
-            "post": 4.35,
-            "delta": 0.14,
-            "pct": 3.33,
+            "post": 4.36,
+            "delta": 0.15,
+            "pct": 3.56,
             "direction": "UP"
           }
         },
@@ -6733,11 +6778,11 @@ window.FUND_SENT_DATA = {
       "lean": "FLAT",
       "drift": {
         "2026": -1.77,
-        "2027": 0.0
+        "2027": 0.23
       },
       "market": {
-        "2026": -0.14,
-        "2027": -0.75
+        "2026": 0.0,
+        "2027": -1.18
       },
       "last_event": null,
       "basis": "0 up / 0 down revision events, 90d, FY26,27",
@@ -6748,31 +6793,31 @@ window.FUND_SENT_DATA = {
       "tech_state": "CONTINUATION",
       "tech_family": "UP",
       "tech_state_date": "2026-11-19",
-      "tech_confidence": 0.71,
+      "tech_confidence": 0.0,
       "price_reading": "Technical reading stands alone",
       "lead_lag": {
         "timing": "STALE_REVISION",
         "delta_days": null,
         "eps_date": "2026-09-07",
         "tech_date": "2026-11-19",
-        "summary": "last revision was 95d ago (> 90d)"
+        "summary": "last revision was 103d ago (> 90d)"
       }
     },
     "ZAL": {
       "code": "ZAL",
-      "as_of": "2026-12-11",
+      "as_of": "2026-12-19",
       "window_days": 90,
       "periods": [
         "2026",
         "2027"
       ],
-      "gap_days": 11,
+      "gap_days": 7,
       "last_change": "2026-12-11",
       "last_sig_rev": "2026-11-11",
       "last_report": "2026-11-03",
       "analyst": {
         "code": "ZAL",
-        "as_of": "2026-12-11",
+        "as_of": "2026-12-19",
         "window_days": 90,
         "bias": "POSITIVE",
         "event_count": 1,
@@ -6852,8 +6897,8 @@ window.FUND_SENT_DATA = {
         "2027": -3.16
       },
       "market": {
-        "2026": -0.14,
-        "2027": -0.75
+        "2026": 0.0,
+        "2027": -1.18
       },
       "last_event": "FLAT 2026-11-11",
       "basis": "0 up / 0 down revision events, 90d, FY26,27",
@@ -6863,32 +6908,32 @@ window.FUND_SENT_DATA = {
       "subsector": "Retail, Internet",
       "tech_state": "PAUSE",
       "tech_family": "PAUSE",
-      "tech_state_date": "2026-10-06",
-      "tech_confidence": 0.67,
+      "tech_state_date": "2026-12-11",
+      "tech_confidence": 0.59,
       "price_reading": "Healthy pause",
       "lead_lag": {
-        "timing": "PRICE_LEADS",
-        "delta_days": 36,
+        "timing": "FUNDAMENTALS_LEAD",
+        "delta_days": -30,
         "eps_date": "2026-11-11",
-        "tech_date": "2026-10-06",
-        "summary": "Price leads fundamentals by 36 days"
+        "tech_date": "2026-12-11",
+        "summary": "Fundamentals lead price by 30 days"
       }
     },
     "AIR": {
       "code": "AIR",
-      "as_of": "2026-12-11",
+      "as_of": "2026-12-19",
       "window_days": 90,
       "periods": [
         "2026",
         "2027"
       ],
-      "gap_days": 11,
-      "last_change": "2026-12-11",
+      "gap_days": 7,
+      "last_change": "2026-12-18",
       "last_sig_rev": "2026-03-17",
       "last_report": "2026-10-28",
       "analyst": {
         "code": "AIR",
-        "as_of": "2026-12-11",
+        "as_of": "2026-12-19",
         "window_days": 90,
         "bias": "INSUFFICIENT",
         "event_count": 0,
@@ -6901,16 +6946,16 @@ window.FUND_SENT_DATA = {
         "summary": "no analyst events within 90d"
       },
       "growth": {
-        "growth_pct": 17.31,
-        "growth_step": 1.26,
+        "growth_pct": 16.78,
+        "growth_step": 1.22,
         "is_growing": true,
         "growth_ok": true,
         "p_base": "2026",
         "p_next": "2027",
-        "base_eps": 7.28,
-        "next_eps": 8.54,
+        "base_eps": 7.27,
+        "next_eps": 8.49,
         "zero_guard": false,
-        "summary": "FY27/FY26 growth: +17.3% (7.28 -> 8.54 EUR)"
+        "summary": "FY27/FY26 growth: +16.8% (7.27 -> 8.49 EUR)"
       },
       "consensus": {
         "reaction": "DOWN",
@@ -6928,16 +6973,16 @@ window.FUND_SENT_DATA = {
         "details": {
           "2026": {
             "pre": 7.31,
-            "post": 7.28,
-            "delta": -0.03,
-            "pct": -0.41,
+            "post": 7.27,
+            "delta": -0.04,
+            "pct": -0.55,
             "direction": "FLAT"
           },
           "2027": {
             "pre": 8.66,
-            "post": 8.54,
-            "delta": -0.12,
-            "pct": -1.39,
+            "post": 8.49,
+            "delta": -0.17,
+            "pct": -1.96,
             "direction": "DOWN"
           }
         },
@@ -6952,12 +6997,12 @@ window.FUND_SENT_DATA = {
       "downs": 0,
       "lean": "FLAT",
       "drift": {
-        "2026": -0.14,
-        "2027": -1.16
+        "2026": -0.27,
+        "2027": -1.74
       },
       "market": {
-        "2026": -0.14,
-        "2027": -0.75
+        "2026": 0.0,
+        "2027": -1.18
       },
       "last_event": null,
       "basis": "0 up / 0 down revision events, 90d, FY26,27",
@@ -6965,34 +7010,34 @@ window.FUND_SENT_DATA = {
       "subsector_key": "heavy_machinery",
       "sector": "Industrial",
       "subsector": "Heavy Machinery",
-      "tech_state": "PULLBACK",
+      "tech_state": "PAUSE",
       "tech_family": "PAUSE",
-      "tech_state_date": "2026-11-27",
-      "tech_confidence": 0.5,
+      "tech_state_date": "2026-12-11",
+      "tech_confidence": 0.0,
       "price_reading": "Technical reading stands alone",
       "lead_lag": {
         "timing": "STALE_REVISION",
         "delta_days": null,
         "eps_date": "2026-03-17",
-        "tech_date": "2026-11-27",
-        "summary": "last revision was 269d ago (> 90d)"
+        "tech_date": "2026-12-11",
+        "summary": "last revision was 277d ago (> 90d)"
       }
     },
     "QIA": {
       "code": "QIA",
-      "as_of": "2026-12-11",
+      "as_of": "2026-12-19",
       "window_days": 90,
       "periods": [
         "2026",
         "2027"
       ],
-      "gap_days": 11,
-      "last_change": "2026-12-11",
+      "gap_days": 7,
+      "last_change": "2026-12-18",
       "last_sig_rev": "2026-12-04",
       "last_report": "2026-11-04",
       "analyst": {
         "code": "QIA",
-        "as_of": "2026-12-11",
+        "as_of": "2026-12-19",
         "window_days": 90,
         "bias": "INSUFFICIENT",
         "event_count": 0,
@@ -7005,16 +7050,16 @@ window.FUND_SENT_DATA = {
         "summary": "no analyst events within 90d"
       },
       "growth": {
-        "growth_pct": 8.0,
-        "growth_step": 0.18,
+        "growth_pct": 7.05,
+        "growth_step": 0.16,
         "is_growing": true,
         "growth_ok": true,
         "p_base": "2026",
         "p_next": "2027",
-        "base_eps": 2.25,
+        "base_eps": 2.27,
         "next_eps": 2.43,
         "zero_guard": false,
-        "summary": "FY27/FY26 growth: +8.0% (2.25 -> 2.43 EUR)"
+        "summary": "FY27/FY26 growth: +7.0% (2.27 -> 2.43 EUR)"
       },
       "consensus": {
         "reaction": "UP",
@@ -7032,9 +7077,9 @@ window.FUND_SENT_DATA = {
         "details": {
           "2026": {
             "pre": 2.17,
-            "post": 2.25,
-            "delta": 0.08,
-            "pct": 3.69,
+            "post": 2.27,
+            "delta": 0.1,
+            "pct": 4.61,
             "direction": "UP"
           },
           "2027": {
@@ -7058,12 +7103,12 @@ window.FUND_SENT_DATA = {
       "downs": 0,
       "lean": "UP",
       "drift": {
-        "2026": 7.66,
-        "2027": 8.0
+        "2026": 7.58,
+        "2027": 6.58
       },
       "market": {
-        "2026": -0.14,
-        "2027": -0.75
+        "2026": 0.0,
+        "2027": -1.18
       },
       "last_event": "UP 2026-12-04",
       "basis": "1 up / 0 down revision events, 90d, FY26,27",
@@ -7071,8 +7116,8 @@ window.FUND_SENT_DATA = {
       "subsector_key": "biotechnology",
       "sector": "Pharma & Healthcare",
       "subsector": "Biotechnology",
-      "tech_state": "CONTINUATION",
-      "tech_family": "UP",
+      "tech_state": "PULLBACK",
+      "tech_family": "PAUSE",
       "tech_state_date": "2026-12-10",
       "tech_confidence": 0.87,
       "price_reading": "Technical reading stands alone",
@@ -7086,19 +7131,19 @@ window.FUND_SENT_DATA = {
     },
     "UTDI": {
       "code": "UTDI",
-      "as_of": "2026-12-11",
+      "as_of": "2026-12-19",
       "window_days": 90,
       "periods": [
         "2026",
         "2027"
       ],
-      "gap_days": 11,
+      "gap_days": 7,
       "last_change": "2026-12-11",
       "last_sig_rev": "2026-11-06",
       "last_report": "2026-11-12",
       "analyst": {
         "code": "UTDI",
-        "as_of": "2026-12-11",
+        "as_of": "2026-12-19",
         "window_days": 90,
         "bias": "POSITIVE",
         "event_count": 1,
@@ -7163,26 +7208,24 @@ window.FUND_SENT_DATA = {
         },
         "summary": "Reaction after 26Q3 (2026-11-12): UP (1 UP / 0 DOWN across 2 periods)"
       },
-      "direction": "STABLE",
-      "base_direction": "STABLE",
-      "stance": "SUPPORTIVE",
-      "stance_reading": "Recommendation support without meaningful EPS revisions",
-      "flags": [
-        "CONFLICT"
-      ],
-      "ups": 1,
+      "direction": "GROWTH_SLOWING",
+      "base_direction": "DETERIORATING",
+      "stance": "CONFLICT",
+      "stance_reading": "Growth intact but slowing while analysts remain bullish",
+      "flags": [],
+      "ups": 0,
       "downs": 4,
       "lean": "DOWN",
       "drift": {
-        "2026": -8.14,
-        "2027": 0.98
+        "2026": -10.73,
+        "2027": -2.83
       },
       "market": {
-        "2026": -0.14,
-        "2027": -0.75
+        "2026": 0.0,
+        "2027": -1.18
       },
       "last_event": "DOWN 2026-11-06",
-      "basis": "1 up / 4 down revision events, 90d, FY26,27",
+      "basis": "0 up / 4 down revision events, 90d, FY26,27",
       "sector_key": "telecommunication",
       "subsector_key": "telecommunication_services",
       "sector": "Telecommunication",
@@ -7191,7 +7234,7 @@ window.FUND_SENT_DATA = {
       "tech_family": "TURNING",
       "tech_state_date": "2026-10-28",
       "tech_confidence": 0.0,
-      "price_reading": "Turn backed by fundamentals",
+      "price_reading": "Turn without clear backing",
       "lead_lag": {
         "timing": "PRICE_LEADS",
         "delta_days": 9,
@@ -7202,19 +7245,19 @@ window.FUND_SENT_DATA = {
     },
     "BC8": {
       "code": "BC8",
-      "as_of": "2026-12-11",
+      "as_of": "2026-12-19",
       "window_days": 90,
       "periods": [
         "2026",
         "2027"
       ],
-      "gap_days": 11,
+      "gap_days": 7,
       "last_change": "2026-12-11",
       "last_sig_rev": "2026-09-19",
       "last_report": "2026-11-13",
       "analyst": {
         "code": "BC8",
-        "as_of": "2026-12-11",
+        "as_of": "2026-12-19",
         "window_days": 90,
         "bias": "POSITIVE",
         "event_count": 2,
@@ -7283,54 +7326,52 @@ window.FUND_SENT_DATA = {
       "base_direction": "STABLE",
       "stance": "SUPPORTIVE",
       "stance_reading": "Recommendation support without meaningful EPS revisions",
-      "flags": [
-        "WATCH_UP"
-      ],
-      "ups": 1,
+      "flags": [],
+      "ups": 0,
       "downs": 0,
       "lean": "UP",
       "drift": {
-        "2026": 5.67,
-        "2027": 5.19
+        "2026": 2.5,
+        "2027": 1.83
       },
       "market": {
-        "2026": -0.14,
-        "2027": -0.75
+        "2026": 0.0,
+        "2027": -1.18
       },
-      "last_event": "UP 2026-09-19",
-      "basis": "1 up / 0 down revision events, 90d, FY26,27",
+      "last_event": null,
+      "basis": "0 up / 0 down revision events, 90d, FY26,27",
       "sector_key": "software",
       "subsector_key": "it_services",
       "sector": "Software",
       "subsector": "IT-Services",
-      "tech_state": "PAUSE",
-      "tech_family": "PAUSE",
+      "tech_state": "COUNTERTREND",
+      "tech_family": "TURNING",
       "tech_state_date": "2026-12-08",
-      "tech_confidence": 0.37,
-      "price_reading": "Healthy pause",
+      "tech_confidence": 0.69,
+      "price_reading": "Turn backed by fundamentals",
       "lead_lag": {
-        "timing": "FUNDAMENTALS_LEAD",
-        "delta_days": -80,
+        "timing": "STALE_REVISION",
+        "delta_days": null,
         "eps_date": "2026-09-19",
         "tech_date": "2026-12-08",
-        "summary": "Fundamentals lead price by 80 days"
+        "summary": "last revision was 91d ago (> 90d)"
       }
     },
     "EVD": {
       "code": "EVD",
-      "as_of": "2026-12-11",
+      "as_of": "2026-12-19",
       "window_days": 90,
       "periods": [
         "2026",
         "2027"
       ],
-      "gap_days": 11,
+      "gap_days": 7,
       "last_change": "2026-12-11",
       "last_sig_rev": "2026-09-19",
       "last_report": "2026-11-12",
       "analyst": {
         "code": "EVD",
-        "as_of": "2026-12-11",
+        "as_of": "2026-12-19",
         "window_days": 90,
         "bias": "POSITIVE",
         "event_count": 2,
@@ -7399,22 +7440,20 @@ window.FUND_SENT_DATA = {
       "base_direction": "STABLE",
       "stance": "SUPPORTIVE",
       "stance_reading": "Recommendation support without meaningful EPS revisions",
-      "flags": [
-        "WATCH_UP"
-      ],
-      "ups": 1,
+      "flags": [],
+      "ups": 0,
       "downs": 0,
       "lean": "FLAT",
       "drift": {
-        "2026": 1.22,
-        "2027": 1.1
+        "2026": -1.48,
+        "2027": 0.0
       },
       "market": {
-        "2026": -0.14,
-        "2027": -0.75
+        "2026": 0.0,
+        "2027": -1.18
       },
-      "last_event": "UP 2026-09-19",
-      "basis": "1 up / 0 down revision events, 90d, FY26,27",
+      "last_event": null,
+      "basis": "0 up / 0 down revision events, 90d, FY26,27",
       "sector_key": "media",
       "subsector_key": "movies_entertainment",
       "sector": "Media",
@@ -7425,28 +7464,28 @@ window.FUND_SENT_DATA = {
       "tech_confidence": 0.0,
       "price_reading": "Healthy pause",
       "lead_lag": {
-        "timing": "FUNDAMENTALS_LEAD",
-        "delta_days": -73,
+        "timing": "STALE_REVISION",
+        "delta_days": null,
         "eps_date": "2026-09-19",
         "tech_date": "2026-12-01",
-        "summary": "Fundamentals lead price by 73 days"
+        "summary": "last revision was 91d ago (> 90d)"
       }
     },
     "LXS": {
       "code": "LXS",
-      "as_of": "2026-12-11",
+      "as_of": "2026-12-19",
       "window_days": 90,
       "periods": [
         "2026",
         "2027"
       ],
-      "gap_days": 11,
+      "gap_days": 7,
       "last_change": "2026-12-11",
       "last_sig_rev": "2026-12-11",
       "last_report": "2026-11-05",
       "analyst": {
         "code": "LXS",
-        "as_of": "2026-12-11",
+        "as_of": "2026-12-19",
         "window_days": 90,
         "bias": "NEUTRAL",
         "event_count": 3,
@@ -7522,50 +7561,50 @@ window.FUND_SENT_DATA = {
         "SEVERE_CUT"
       ],
       "ups": 2,
-      "downs": 6,
+      "downs": 5,
       "lean": "DOWN",
       "drift": {
-        "2026": -335.29,
-        "2027": -119.57
+        "2026": -236.36,
+        "2027": -156.25
       },
       "market": {
-        "2026": -0.14,
-        "2027": -0.75
+        "2026": 0.0,
+        "2027": -1.18
       },
       "last_event": "DOWN 2026-12-11",
-      "basis": "2 up / 6 down revision events, 90d, FY26,27",
+      "basis": "2 up / 5 down revision events, 90d, FY26,27",
       "sector_key": "chemicals",
       "subsector_key": "chemicals_specialty",
       "sector": "Chemicals",
       "subsector": "Chemicals, Specialty",
       "tech_state": "PAUSE",
       "tech_family": "PAUSE",
-      "tech_state_date": "2026-11-25",
+      "tech_state_date": "2026-12-15",
       "tech_confidence": 0.0,
       "price_reading": "Pause may resolve down",
       "lead_lag": {
-        "timing": "PRICE_LEADS",
-        "delta_days": 16,
+        "timing": "SYNCHRONOUS",
+        "delta_days": -4,
         "eps_date": "2026-12-11",
-        "tech_date": "2026-11-25",
-        "summary": "Price leads fundamentals by 16 days"
+        "tech_date": "2026-12-15",
+        "summary": "Contemporaneous (-4d)"
       }
     },
     "ELG": {
       "code": "ELG",
-      "as_of": "2026-12-11",
+      "as_of": "2026-12-19",
       "window_days": 90,
       "periods": [
         "2026",
         "2027"
       ],
-      "gap_days": 11,
+      "gap_days": 7,
       "last_change": "2026-11-20",
       "last_sig_rev": "2026-09-19",
       "last_report": "2026-11-10",
       "analyst": {
         "code": "ELG",
-        "as_of": "2026-12-11",
+        "as_of": "2026-12-19",
         "window_days": 90,
         "bias": "INSUFFICIENT",
         "event_count": 0,
@@ -7624,54 +7663,52 @@ window.FUND_SENT_DATA = {
       "base_direction": "STABLE",
       "stance": "NEUTRAL",
       "stance_reading": "Quiet, nothing to report",
-      "flags": [
-        "WATCH_UP"
-      ],
-      "ups": 1,
+      "flags": [],
+      "ups": 0,
       "downs": 0,
-      "lean": "MIXED",
+      "lean": "FLAT",
       "drift": {
-        "2026": -2.24,
-        "2027": 1.66
+        "2026": -1.27,
+        "2027": -1.83
       },
       "market": {
-        "2026": -0.14,
-        "2027": -0.75
+        "2026": 0.0,
+        "2027": -1.18
       },
-      "last_event": "UP 2026-09-19",
-      "basis": "1 up / 0 down revision events, 90d, FY26,27",
+      "last_event": null,
+      "basis": "0 up / 0 down revision events, 90d, FY26,27",
       "sector_key": "technology",
       "subsector_key": "semiconductors",
       "sector": "Technology",
       "subsector": "Semiconductors",
-      "tech_state": "TRANSITION",
+      "tech_state": "COUNTERTREND",
       "tech_family": "TURNING",
       "tech_state_date": "2026-12-10",
-      "tech_confidence": 0.49,
+      "tech_confidence": 0.55,
       "price_reading": "Technical reading stands alone",
       "lead_lag": {
-        "timing": "FUNDAMENTALS_LEAD",
-        "delta_days": -82,
+        "timing": "STALE_REVISION",
+        "delta_days": null,
         "eps_date": "2026-09-19",
         "tech_date": "2026-12-10",
-        "summary": "Fundamentals lead price by 82 days"
+        "summary": "last revision was 91d ago (> 90d)"
       }
     },
     "FRA": {
       "code": "FRA",
-      "as_of": "2026-12-11",
+      "as_of": "2026-12-19",
       "window_days": 90,
       "periods": [
         "2026",
         "2027"
       ],
-      "gap_days": 11,
-      "last_change": "2026-12-04",
+      "gap_days": 7,
+      "last_change": "2026-12-18",
       "last_sig_rev": "2026-12-04",
       "last_report": "2026-11-04",
       "analyst": {
         "code": "FRA",
-        "as_of": "2026-12-11",
+        "as_of": "2026-12-19",
         "window_days": 90,
         "bias": "POSITIVE",
         "event_count": 4,
@@ -7694,16 +7731,16 @@ window.FUND_SENT_DATA = {
         "summary": "POSITIVE (2 BUY / 0 HOLD / 1 SELL across 3 banks, 90d)"
       },
       "growth": {
-        "growth_pct": 1.57,
-        "growth_step": 0.05,
+        "growth_pct": 2.21,
+        "growth_step": 0.07,
         "is_growing": true,
         "growth_ok": false,
         "p_base": "2026",
         "p_next": "2027",
-        "base_eps": 3.19,
+        "base_eps": 3.17,
         "next_eps": 3.24,
         "zero_guard": false,
-        "summary": "FY27/FY26 growth: +1.6% (3.19 -> 3.24 EUR)"
+        "summary": "FY27/FY26 growth: +2.2% (3.17 -> 3.24 EUR)"
       },
       "consensus": {
         "reaction": "DOWN",
@@ -7721,9 +7758,9 @@ window.FUND_SENT_DATA = {
         "details": {
           "2026": {
             "pre": 3.17,
-            "post": 3.19,
-            "delta": 0.02,
-            "pct": 0.63,
+            "post": 3.17,
+            "delta": 0.0,
+            "pct": 0.0,
             "direction": "FLAT"
           },
           "2027": {
@@ -7744,57 +7781,57 @@ window.FUND_SENT_DATA = {
         "CONFLICT"
       ],
       "ups": 1,
-      "downs": 2,
+      "downs": 1,
       "lean": "DOWN",
       "drift": {
-        "2026": -6.45,
-        "2027": -10.74
+        "2026": -0.63,
+        "2027": -5.54
       },
       "market": {
-        "2026": -0.14,
-        "2027": -0.75
+        "2026": 0.0,
+        "2027": -1.18
       },
       "last_event": "DOWN 2026-12-04",
-      "basis": "1 up / 2 down revision events, 90d, FY26,27",
+      "basis": "1 up / 1 down revision events, 90d, FY26,27",
       "sector_key": "transportation_logistics",
       "subsector_key": "transportation_services",
       "sector": "Transportation & Logistics",
       "subsector": "Transportation Services",
-      "tech_state": "DOWNTREND",
-      "tech_family": "DOWN",
-      "tech_state_date": "2026-11-26",
+      "tech_state": "PAUSE",
+      "tech_family": "PAUSE",
+      "tech_state_date": "2026-12-16",
       "tech_confidence": 0.0,
-      "price_reading": "Price weak despite support: possible base, watch",
+      "price_reading": "Healthy pause",
       "lead_lag": {
-        "timing": "PRICE_LEADS",
-        "delta_days": 8,
+        "timing": "FUNDAMENTALS_LEAD",
+        "delta_days": -12,
         "eps_date": "2026-12-04",
-        "tech_date": "2026-11-26",
-        "summary": "Price leads fundamentals by 8 days"
+        "tech_date": "2026-12-16",
+        "summary": "Fundamentals lead price by 12 days"
       }
     },
     "GBF": {
       "code": "GBF",
-      "as_of": "2026-12-11",
+      "as_of": "2026-12-19",
       "window_days": 90,
       "periods": [
         "2026",
         "2027"
       ],
-      "gap_days": 11,
+      "gap_days": 7,
       "last_change": "2026-12-11",
       "last_sig_rev": "2026-12-11",
       "last_report": "2026-11-11",
       "analyst": {
         "code": "GBF",
-        "as_of": "2026-12-11",
+        "as_of": "2026-12-19",
         "window_days": 90,
         "bias": "POSITIVE",
-        "event_count": 3,
-        "buy_count": 2,
+        "event_count": 2,
+        "buy_count": 1,
         "hold_count": 1,
         "sell_count": 0,
-        "distinct_banks": 3,
+        "distinct_banks": 2,
         "flags": [],
         "latest_event": {
           "date": "2026-10-19",
@@ -7807,7 +7844,7 @@ window.FUND_SENT_DATA = {
           "w1_disp": "-1.2%",
           "w2_disp": "+6.0%"
         },
-        "summary": "POSITIVE (2 BUY / 1 HOLD / 0 SELL across 3 banks, 90d)"
+        "summary": "POSITIVE (1 BUY / 1 HOLD / 0 SELL across 2 banks, 90d)"
       },
       "growth": {
         "growth_pct": 33.75,
@@ -7860,18 +7897,18 @@ window.FUND_SENT_DATA = {
         "CONFLICT"
       ],
       "ups": 1,
-      "downs": 3,
+      "downs": 2,
       "lean": "DOWN",
       "drift": {
-        "2026": -33.05,
-        "2027": -22.71
+        "2026": -13.7,
+        "2027": -11.35
       },
       "market": {
-        "2026": -0.14,
-        "2027": -0.75
+        "2026": 0.0,
+        "2027": -1.18
       },
       "last_event": "DOWN 2026-12-11",
-      "basis": "1 up / 3 down revision events, 90d, FY26,27",
+      "basis": "1 up / 2 down revision events, 90d, FY26,27",
       "sector_key": "industrial",
       "subsector_key": "industrial_products_services",
       "sector": "Industrial",
@@ -7891,19 +7928,19 @@ window.FUND_SENT_DATA = {
     },
     "SZG": {
       "code": "SZG",
-      "as_of": "2026-12-11",
+      "as_of": "2026-12-19",
       "window_days": 90,
       "periods": [
         "2026",
         "2027"
       ],
-      "gap_days": 11,
-      "last_change": "2026-12-04",
+      "gap_days": 7,
+      "last_change": "2026-12-18",
       "last_sig_rev": "2026-12-04",
       "last_report": "2026-11-12",
       "analyst": {
         "code": "SZG",
-        "as_of": "2026-12-11",
+        "as_of": "2026-12-19",
         "window_days": 90,
         "bias": "POSITIVE",
         "event_count": 2,
@@ -7926,16 +7963,16 @@ window.FUND_SENT_DATA = {
         "summary": "POSITIVE (2 BUY / 0 HOLD / 0 SELL across 2 banks, 90d)"
       },
       "growth": {
-        "growth_pct": 73.89,
-        "growth_step": 3.48,
+        "growth_pct": 74.63,
+        "growth_step": 3.5,
         "is_growing": true,
         "growth_ok": true,
         "p_base": "2026",
         "p_next": "2027",
-        "base_eps": 4.71,
+        "base_eps": 4.69,
         "next_eps": 8.19,
         "zero_guard": false,
-        "summary": "FY27/FY26 growth: +73.9% (4.71 -> 8.19 EUR)"
+        "summary": "FY27/FY26 growth: +74.6% (4.69 -> 8.19 EUR)"
       },
       "consensus": {
         "reaction": "UP",
@@ -7953,9 +7990,9 @@ window.FUND_SENT_DATA = {
         "details": {
           "2026": {
             "pre": 4.64,
-            "post": 4.71,
-            "delta": 0.07,
-            "pct": 1.51,
+            "post": 4.69,
+            "delta": 0.05,
+            "pct": 1.08,
             "direction": "UP"
           },
           "2027": {
@@ -7979,12 +8016,12 @@ window.FUND_SENT_DATA = {
       "downs": 2,
       "lean": "UP",
       "drift": {
-        "2026": 0.43,
-        "2027": 17.0
+        "2026": 16.09,
+        "2027": 13.12
       },
       "market": {
-        "2026": -0.14,
-        "2027": -0.75
+        "2026": 0.0,
+        "2027": -1.18
       },
       "last_event": "UP 2026-12-04",
       "basis": "4 up / 2 down revision events, 90d, FY26,27",
@@ -7994,32 +8031,32 @@ window.FUND_SENT_DATA = {
       "subsector": "Steel & Other Metals",
       "tech_state": "PAUSE",
       "tech_family": "PAUSE",
-      "tech_state_date": "2026-11-23",
-      "tech_confidence": 0.47,
+      "tech_state_date": "2026-12-11",
+      "tech_confidence": 0.49,
       "price_reading": "Healthy pause",
       "lead_lag": {
-        "timing": "PRICE_LEADS",
-        "delta_days": 11,
+        "timing": "FUNDAMENTALS_LEAD",
+        "delta_days": -7,
         "eps_date": "2026-12-04",
-        "tech_date": "2026-11-23",
-        "summary": "Price leads fundamentals by 11 days"
+        "tech_date": "2026-12-11",
+        "summary": "Fundamentals lead price by 7 days"
       }
     },
     "DEZ": {
       "code": "DEZ",
-      "as_of": "2026-12-11",
+      "as_of": "2026-12-19",
       "window_days": 90,
       "periods": [
         "2026",
         "2027"
       ],
-      "gap_days": 11,
-      "last_change": "2026-11-27",
+      "gap_days": 7,
+      "last_change": "2026-12-18",
       "last_sig_rev": "2026-11-20",
       "last_report": "2026-10-11",
       "analyst": {
         "code": "DEZ",
-        "as_of": "2026-12-11",
+        "as_of": "2026-12-19",
         "window_days": 90,
         "bias": "POSITIVE",
         "event_count": 1,
@@ -8042,16 +8079,16 @@ window.FUND_SENT_DATA = {
         "summary": "POSITIVE (1 BUY / 0 HOLD / 0 SELL across 1 banks, 90d)"
       },
       "growth": {
-        "growth_pct": 65.28,
-        "growth_step": 0.47,
+        "growth_pct": 61.64,
+        "growth_step": 0.45,
         "is_growing": true,
         "growth_ok": true,
         "p_base": "2026",
         "p_next": "2027",
-        "base_eps": 0.72,
-        "next_eps": 1.19,
+        "base_eps": 0.73,
+        "next_eps": 1.18,
         "zero_guard": false,
-        "summary": "FY27/FY26 growth: +65.3% (0.72 -> 1.19 EUR)",
+        "summary": "FY27/FY26 growth: +61.6% (0.73 -> 1.18 EUR)",
         "pre_growth_pct": 56.47,
         "effective_growth_pct": 56.47
       },
@@ -8071,16 +8108,16 @@ window.FUND_SENT_DATA = {
         "details": {
           "2026": {
             "pre": 0.85,
-            "post": 0.72,
-            "delta": -0.13,
-            "pct": -15.29,
+            "post": 0.73,
+            "delta": -0.12,
+            "pct": -14.12,
             "direction": "DOWN"
           },
           "2027": {
             "pre": 1.33,
-            "post": 1.19,
-            "delta": -0.14,
-            "pct": -10.53,
+            "post": 1.18,
+            "delta": -0.15,
+            "pct": -11.28,
             "direction": "DOWN"
           }
         },
@@ -8095,14 +8132,14 @@ window.FUND_SENT_DATA = {
       ],
       "ups": 1,
       "downs": 3,
-      "lean": "MIXED",
+      "lean": "DOWN",
       "drift": {
-        "2026": -21.74,
-        "2027": 9.17
+        "2026": -17.05,
+        "2027": -9.92
       },
       "market": {
-        "2026": -0.14,
-        "2027": -0.75
+        "2026": 0.0,
+        "2027": -1.18
       },
       "last_event": "DOWN 2026-11-20",
       "basis": "1 up / 3 down revision events, 90d, FY26,27",
@@ -8113,7 +8150,7 @@ window.FUND_SENT_DATA = {
       "tech_state": "PAUSE",
       "tech_family": "PAUSE",
       "tech_state_date": "2026-12-10",
-      "tech_confidence": 0.47,
+      "tech_confidence": 0.55,
       "price_reading": "Unresolved, wait",
       "lead_lag": {
         "timing": "FUNDAMENTALS_LEAD",
@@ -8125,19 +8162,19 @@ window.FUND_SENT_DATA = {
     },
     "KRN": {
       "code": "KRN",
-      "as_of": "2026-12-11",
+      "as_of": "2026-12-19",
       "window_days": 90,
       "periods": [
         "2026",
         "2027"
       ],
-      "gap_days": 11,
+      "gap_days": 7,
       "last_change": "2026-11-11",
       "last_sig_rev": "2026-10-23",
       "last_report": "2026-11-06",
       "analyst": {
         "code": "KRN",
-        "as_of": "2026-12-11",
+        "as_of": "2026-12-19",
         "window_days": 90,
         "bias": "POSITIVE",
         "event_count": 2,
@@ -8213,12 +8250,12 @@ window.FUND_SENT_DATA = {
       "downs": 1,
       "lean": "DOWN",
       "drift": {
-        "2026": -3.61,
-        "2027": -9.96
+        "2026": -2.85,
+        "2027": -7.88
       },
       "market": {
-        "2026": -0.14,
-        "2027": -0.75
+        "2026": 0.0,
+        "2027": -1.18
       },
       "last_event": "DOWN 2026-10-23",
       "basis": "0 up / 1 down revision events, 90d, FY26,27",
@@ -8228,52 +8265,52 @@ window.FUND_SENT_DATA = {
       "subsector": "Industrial Machinery",
       "tech_state": "PAUSE",
       "tech_family": "PAUSE",
-      "tech_state_date": "2026-11-13",
-      "tech_confidence": 0.0,
+      "tech_state_date": "2026-12-14",
+      "tech_confidence": 0.54,
       "price_reading": "Healthy pause",
       "lead_lag": {
         "timing": "FUNDAMENTALS_LEAD",
-        "delta_days": -21,
+        "delta_days": -52,
         "eps_date": "2026-10-23",
-        "tech_date": "2026-11-13",
-        "summary": "Fundamentals lead price by 21 days"
+        "tech_date": "2026-12-14",
+        "summary": "Fundamentals lead price by 52 days"
       }
     },
     "NEM": {
       "code": "NEM",
-      "as_of": "2026-12-11",
+      "as_of": "2026-12-19",
       "window_days": 90,
       "periods": [
         "2026",
         "2027"
       ],
-      "gap_days": 11,
+      "gap_days": 7,
       "last_change": "2026-11-20",
       "last_sig_rev": "2026-11-11",
       "last_report": "2026-11-05",
       "analyst": {
         "code": "NEM",
-        "as_of": "2026-12-11",
+        "as_of": "2026-12-19",
         "window_days": 90,
-        "bias": "NEUTRAL",
-        "event_count": 2,
-        "buy_count": 1,
+        "bias": "POSITIVE",
+        "event_count": 3,
+        "buy_count": 2,
         "hold_count": 0,
         "sell_count": 1,
-        "distinct_banks": 2,
+        "distinct_banks": 3,
         "flags": [],
         "latest_event": {
-          "date": "2026-12-01",
-          "bank": "JPMorgan",
-          "bank_short": "JPMorgan",
-          "sentiment": "SELL",
-          "headline": "ANALYSE-FLASH: JPMorgan belaesst Nemetschek auf 'Underweight' - Ziel 50 Euro",
+          "date": "2026-12-15",
+          "bank": "Jefferies",
+          "bank_short": "Jefferies",
+          "sentiment": "BUY",
+          "headline": "ANALYSE-FLASH: Jefferies senkt Ziel fuer Nemetschek auf 70 Euro - 'Buy'",
           "ret_w1": null,
           "ret_w2": null,
-          "w1_disp": "n/a",
+          "w1_disp": "pending",
           "w2_disp": "pending"
         },
-        "summary": "NEUTRAL (1 BUY / 0 HOLD / 1 SELL across 2 banks, 90d)"
+        "summary": "POSITIVE (2 BUY / 0 HOLD / 1 SELL across 3 banks, 90d)"
       },
       "growth": {
         "growth_pct": 20.0,
@@ -8322,56 +8359,56 @@ window.FUND_SENT_DATA = {
       },
       "direction": "GROWTH_SLOWING",
       "base_direction": "DETERIORATING",
-      "stance": "NEUTRAL",
-      "stance_reading": "Growth intact, revisions negative; watch",
+      "stance": "CONFLICT",
+      "stance_reading": "Growth intact but slowing while analysts remain bullish",
       "flags": [
         "POST_REPORT_EARLY"
       ],
       "ups": 0,
-      "downs": 3,
+      "downs": 2,
       "lean": "DOWN",
       "drift": {
-        "2026": -11.26,
-        "2027": -12.14
+        "2026": -8.48,
+        "2027": -10.55
       },
       "market": {
-        "2026": -0.14,
-        "2027": -0.75
+        "2026": 0.0,
+        "2027": -1.18
       },
       "last_event": "DOWN 2026-11-11",
-      "basis": "0 up / 3 down revision events, 90d, FY26,27",
+      "basis": "0 up / 2 down revision events, 90d, FY26,27",
       "sector_key": "software",
       "subsector_key": "software",
       "sector": "Software",
       "subsector": "Software",
       "tech_state": "TRANSITION",
       "tech_family": "TURNING",
-      "tech_state_date": "2026-11-06",
-      "tech_confidence": 0.53,
-      "price_reading": "Technical reading stands alone",
+      "tech_state_date": "2026-12-14",
+      "tech_confidence": 0.48,
+      "price_reading": "Turn without clear backing",
       "lead_lag": {
-        "timing": "SYNCHRONOUS",
-        "delta_days": 5,
+        "timing": "FUNDAMENTALS_LEAD",
+        "delta_days": -33,
         "eps_date": "2026-11-11",
-        "tech_date": "2026-11-06",
-        "summary": "Contemporaneous (+5d)"
+        "tech_date": "2026-12-14",
+        "summary": "Fundamentals lead price by 33 days"
       }
     },
     "NDA": {
       "code": "NDA",
-      "as_of": "2026-12-11",
+      "as_of": "2026-12-19",
       "window_days": 90,
       "periods": [
         "2026",
         "2027"
       ],
-      "gap_days": 11,
+      "gap_days": 7,
       "last_change": "2026-12-11",
       "last_sig_rev": "2026-12-11",
       "last_report": "2026-12-02",
       "analyst": {
         "code": "NDA",
-        "as_of": "2026-12-11",
+        "as_of": "2026-12-19",
         "window_days": 90,
         "bias": "NEUTRAL",
         "event_count": 1,
@@ -8440,12 +8477,12 @@ window.FUND_SENT_DATA = {
       "downs": 4,
       "lean": "DOWN",
       "drift": {
-        "2026": 0.89,
-        "2027": -18.75
+        "2026": -0.33,
+        "2027": -16.67
       },
       "market": {
-        "2026": -0.14,
-        "2027": -0.75
+        "2026": 0.0,
+        "2027": -1.18
       },
       "last_event": "DOWN 2026-12-11",
       "basis": "0 up / 4 down revision events, 90d, FY26,27",
@@ -8453,34 +8490,34 @@ window.FUND_SENT_DATA = {
       "subsector_key": "steel_other_metals",
       "sector": "Basic resources",
       "subsector": "Steel & Other Metals",
-      "tech_state": "PAUSE",
-      "tech_family": "PAUSE",
-      "tech_state_date": "2026-11-19",
-      "tech_confidence": 0.37,
-      "price_reading": "Pause may resolve down [Caution: Negative forward growth -7.0%]",
+      "tech_state": "TRANSITION",
+      "tech_family": "TURNING",
+      "tech_state_date": "2026-12-15",
+      "tech_confidence": 0.55,
+      "price_reading": "Rebound without fundamental backing [Caution: Negative forward growth -7.0%]",
       "lead_lag": {
-        "timing": "PRICE_LEADS",
-        "delta_days": 22,
+        "timing": "SYNCHRONOUS",
+        "delta_days": -4,
         "eps_date": "2026-12-11",
-        "tech_date": "2026-11-19",
-        "summary": "Price leads fundamentals by 22 days"
+        "tech_date": "2026-12-15",
+        "summary": "Contemporaneous (-4d)"
       }
     },
     "PUM": {
       "code": "PUM",
-      "as_of": "2026-12-11",
+      "as_of": "2026-12-19",
       "window_days": 90,
       "periods": [
         "2026",
         "2027"
       ],
-      "gap_days": 11,
-      "last_change": "2026-12-11",
-      "last_sig_rev": "2026-12-04",
+      "gap_days": 7,
+      "last_change": "2026-12-18",
+      "last_sig_rev": "2026-12-18",
       "last_report": "2026-10-30",
       "analyst": {
         "code": "PUM",
-        "as_of": "2026-12-11",
+        "as_of": "2026-12-19",
         "window_days": 90,
         "bias": "NEUTRAL",
         "event_count": 3,
@@ -8498,23 +8535,23 @@ window.FUND_SENT_DATA = {
           "ret_w1": null,
           "ret_w2": null,
           "w1_disp": "n/a",
-          "w2_disp": "pending"
+          "w2_disp": "n/a"
         },
         "summary": "NEUTRAL (0 BUY / 3 HOLD / 0 SELL across 3 banks, 90d)"
       },
       "growth": {
-        "growth_pct": 100.0,
-        "growth_step": 1.68,
+        "growth_pct": 92.05,
+        "growth_step": 1.62,
         "is_growing": true,
         "growth_ok": true,
         "p_base": "2026",
         "p_next": "2027",
-        "base_eps": -1.59,
-        "next_eps": 0.09,
-        "zero_guard": true,
-        "summary": "FY27/FY26 growth: +100.0% (-1.59 -> 0.09 EUR) [near-zero guard]",
+        "base_eps": -1.76,
+        "next_eps": -0.14,
+        "zero_guard": false,
+        "summary": "FY27/FY26 growth: +92.0% (-1.76 -> -0.14 EUR)",
         "pre_growth_pct": 116.77,
-        "effective_growth_pct": 100.0
+        "effective_growth_pct": 92.05
       },
       "consensus": {
         "reaction": "DOWN",
@@ -8532,16 +8569,16 @@ window.FUND_SENT_DATA = {
         "details": {
           "2026": {
             "pre": -1.55,
-            "post": -1.59,
-            "delta": -0.04,
-            "pct": -2.58,
+            "post": -1.76,
+            "delta": -0.21,
+            "pct": -13.55,
             "direction": "DOWN"
           },
           "2027": {
             "pre": 0.26,
-            "post": 0.09,
-            "delta": -0.17,
-            "pct": -65.38,
+            "post": -0.14,
+            "delta": -0.4,
+            "pct": -153.85,
             "direction": "DOWN"
           }
         },
@@ -8556,47 +8593,47 @@ window.FUND_SENT_DATA = {
       "downs": 5,
       "lean": "DOWN",
       "drift": {
-        "2026": -3.92,
-        "2027": -73.53
+        "2026": -14.29,
+        "2027": -150.0
       },
       "market": {
-        "2026": -0.14,
-        "2027": -0.75
+        "2026": 0.0,
+        "2027": -1.18
       },
-      "last_event": "DOWN 2026-12-04",
+      "last_event": "DOWN 2026-12-18",
       "basis": "0 up / 5 down revision events, 90d, FY26,27",
       "sector_key": "consumer",
       "subsector_key": "clothing_footwear",
       "sector": "Consumer",
       "subsector": "Clothing & Footwear",
-      "tech_state": "PAUSE",
-      "tech_family": "PAUSE",
+      "tech_state": "TRANSITION",
+      "tech_family": "TURNING",
       "tech_state_date": "2026-11-23",
-      "tech_confidence": 0.42,
+      "tech_confidence": 0.46,
       "price_reading": "Technical reading stands alone",
       "lead_lag": {
         "timing": "PRICE_LEADS",
-        "delta_days": 11,
-        "eps_date": "2026-12-04",
+        "delta_days": 25,
+        "eps_date": "2026-12-18",
         "tech_date": "2026-11-23",
-        "summary": "Price leads fundamentals by 11 days"
+        "summary": "Price leads fundamentals by 25 days"
       }
     },
     "RAA": {
       "code": "RAA",
-      "as_of": "2026-12-11",
+      "as_of": "2026-12-19",
       "window_days": 90,
       "periods": [
         "2026",
         "2027"
       ],
-      "gap_days": 11,
-      "last_change": "2026-12-11",
+      "gap_days": 7,
+      "last_change": "2026-12-18",
       "last_sig_rev": "2024-05-31",
       "last_report": "2026-11-05",
       "analyst": {
         "code": "RAA",
-        "as_of": "2026-12-11",
+        "as_of": "2026-12-19",
         "window_days": 90,
         "bias": "INSUFFICIENT",
         "event_count": 0,
@@ -8609,23 +8646,23 @@ window.FUND_SENT_DATA = {
         "summary": "no analyst events within 90d"
       },
       "growth": {
-        "growth_pct": 5.54,
-        "growth_step": 1.33,
+        "growth_pct": 6.21,
+        "growth_step": 1.49,
         "is_growing": true,
         "growth_ok": true,
         "p_base": "2026",
         "p_next": "2027",
-        "base_eps": 24.02,
-        "next_eps": 25.35,
+        "base_eps": 23.98,
+        "next_eps": 25.47,
         "zero_guard": false,
-        "summary": "FY27/FY26 growth: +5.5% (24.02 -> 25.35 EUR)"
+        "summary": "FY27/FY26 growth: +6.2% (23.98 -> 25.47 EUR)"
       },
       "consensus": {
-        "reaction": "DOWN",
-        "reaction_breadth": "1/2",
+        "reaction": "NONE",
+        "reaction_breadth": "0/2",
         "up_periods": 0,
-        "down_periods": 1,
-        "flat_periods": 1,
+        "down_periods": 0,
+        "flat_periods": 2,
         "last_report_date": "2026-11-05",
         "last_report_period": "26Q3",
         "is_stale": false,
@@ -8636,20 +8673,20 @@ window.FUND_SENT_DATA = {
         "details": {
           "2026": {
             "pre": 23.87,
-            "post": 24.02,
-            "delta": 0.15,
-            "pct": 0.63,
+            "post": 23.98,
+            "delta": 0.11,
+            "pct": 0.46,
             "direction": "FLAT"
           },
           "2027": {
             "pre": 25.69,
-            "post": 25.35,
-            "delta": -0.34,
-            "pct": -1.32,
-            "direction": "DOWN"
+            "post": 25.47,
+            "delta": -0.22,
+            "pct": -0.86,
+            "direction": "FLAT"
           }
         },
-        "summary": "Reaction after 26Q3 (2026-11-05): DOWN (0 UP / 1 DOWN across 2 periods)"
+        "summary": "Reaction after 26Q3 (2026-11-05): NONE (0 UP / 0 DOWN across 2 periods)"
       },
       "direction": "STABLE",
       "base_direction": "STABLE",
@@ -8660,12 +8697,12 @@ window.FUND_SENT_DATA = {
       "downs": 0,
       "lean": "FLAT",
       "drift": {
-        "2026": 1.09,
-        "2027": -0.63
+        "2026": 0.46,
+        "2027": -0.39
       },
       "market": {
-        "2026": -0.14,
-        "2027": -0.75
+        "2026": 0.0,
+        "2027": -1.18
       },
       "last_event": null,
       "basis": "0 up / 0 down revision events, 90d, FY26,27",
@@ -8676,31 +8713,31 @@ window.FUND_SENT_DATA = {
       "tech_state": "PAUSE",
       "tech_family": "PAUSE",
       "tech_state_date": "2026-12-07",
-      "tech_confidence": 0.58,
+      "tech_confidence": 0.69,
       "price_reading": "Technical reading stands alone",
       "lead_lag": {
         "timing": "STALE_REVISION",
         "delta_days": null,
         "eps_date": "2024-05-31",
         "tech_date": "2026-12-07",
-        "summary": "last revision was 924d ago (> 90d)"
+        "summary": "last revision was 932d ago (> 90d)"
       }
     },
     "SRT3": {
       "code": "SRT3",
-      "as_of": "2026-12-11",
+      "as_of": "2026-12-19",
       "window_days": 90,
       "periods": [
         "2026",
         "2027"
       ],
-      "gap_days": 11,
+      "gap_days": 7,
       "last_change": "2026-12-04",
       "last_sig_rev": "2026-05-03",
       "last_report": "2026-10-22",
       "analyst": {
         "code": "SRT3",
-        "as_of": "2026-12-11",
+        "as_of": "2026-12-19",
         "window_days": 90,
         "bias": "POSITIVE",
         "event_count": 5,
@@ -8776,14 +8813,14 @@ window.FUND_SENT_DATA = {
       ],
       "ups": 0,
       "downs": 0,
-      "lean": "FLAT",
+      "lean": "UP",
       "drift": {
-        "2026": -0.37,
-        "2027": 0.16
+        "2026": 0.95,
+        "2027": 1.1
       },
       "market": {
-        "2026": -0.14,
-        "2027": -0.75
+        "2026": 0.0,
+        "2027": -1.18
       },
       "last_event": null,
       "basis": "0 up / 0 down revision events, 90d, FY26,27",
@@ -8791,34 +8828,34 @@ window.FUND_SENT_DATA = {
       "subsector_key": "biotechnology",
       "sector": "Pharma & Healthcare",
       "subsector": "Biotechnology",
-      "tech_state": "PAUSE",
+      "tech_state": "PULLBACK",
       "tech_family": "PAUSE",
       "tech_state_date": "2026-11-27",
-      "tech_confidence": 0.82,
+      "tech_confidence": 0.85,
       "price_reading": "Healthy pause",
       "lead_lag": {
         "timing": "STALE_REVISION",
         "delta_days": null,
         "eps_date": "2026-05-03",
         "tech_date": "2026-11-27",
-        "summary": "last revision was 222d ago (> 90d)"
+        "summary": "last revision was 230d ago (> 90d)"
       }
     },
     "SAX": {
       "code": "SAX",
-      "as_of": "2026-12-11",
+      "as_of": "2026-12-19",
       "window_days": 90,
       "periods": [
         "2026",
         "2027"
       ],
-      "gap_days": 11,
+      "gap_days": 7,
       "last_change": "2026-12-11",
       "last_sig_rev": "2026-11-13",
       "last_report": "2026-11-12",
       "analyst": {
         "code": "SAX",
-        "as_of": "2026-12-11",
+        "as_of": "2026-12-19",
         "window_days": 90,
         "bias": "INSUFFICIENT",
         "event_count": 0,
@@ -8889,8 +8926,8 @@ window.FUND_SENT_DATA = {
         "2027": -6.27
       },
       "market": {
-        "2026": -0.14,
-        "2027": -0.75
+        "2026": 0.0,
+        "2027": -1.18
       },
       "last_event": "DOWN 2026-11-13",
       "basis": "1 up / 2 down revision events, 90d, FY26,27",
@@ -8913,19 +8950,19 @@ window.FUND_SENT_DATA = {
     },
     "TKA": {
       "code": "TKA",
-      "as_of": "2026-12-11",
+      "as_of": "2026-12-19",
       "window_days": 90,
       "periods": [
         "2026",
         "2027"
       ],
-      "gap_days": 11,
-      "last_change": "2026-12-11",
+      "gap_days": 7,
+      "last_change": "2026-12-18",
       "last_sig_rev": "2026-12-11",
       "last_report": "2026-12-08",
       "analyst": {
         "code": "TKA",
-        "as_of": "2026-12-11",
+        "as_of": "2026-12-19",
         "window_days": 90,
         "bias": "POSITIVE",
         "event_count": 2,
@@ -8943,21 +8980,21 @@ window.FUND_SENT_DATA = {
           "ret_w1": null,
           "ret_w2": null,
           "w1_disp": "n/a",
-          "w2_disp": "pending"
+          "w2_disp": "n/a"
         },
         "summary": "POSITIVE (1 BUY / 0 HOLD / 0 SELL across 1 banks, 90d)"
       },
       "growth": {
         "growth_pct": 100.0,
-        "growth_step": 1.45,
+        "growth_step": 1.43,
         "is_growing": true,
         "growth_ok": true,
         "p_base": "2026",
         "p_next": "2027",
         "base_eps": -0.62,
-        "next_eps": 0.83,
+        "next_eps": 0.81,
         "zero_guard": true,
-        "summary": "FY27/FY26 growth: +100.0% (-0.62 -> 0.83 EUR) [near-zero guard]"
+        "summary": "FY27/FY26 growth: +100.0% (-0.62 -> 0.81 EUR) [near-zero guard]"
       },
       "consensus": {
         "reaction": "DOWN",
@@ -8975,9 +9012,9 @@ window.FUND_SENT_DATA = {
         "details": {
           "2027": {
             "pre": 1.04,
-            "post": 0.83,
-            "delta": -0.21,
-            "pct": -20.19,
+            "post": 0.81,
+            "delta": -0.23,
+            "pct": -22.12,
             "direction": "DOWN"
           }
         },
@@ -8993,14 +9030,14 @@ window.FUND_SENT_DATA = {
       ],
       "ups": 1,
       "downs": 2,
-      "lean": "DOWN",
+      "lean": "MIXED",
       "drift": {
-        "2026": -306.67,
-        "2027": -23.85
+        "2026": 25.3,
+        "2027": -33.06
       },
       "market": {
-        "2026": -0.14,
-        "2027": -0.75
+        "2026": 0.0,
+        "2027": -1.18
       },
       "last_event": "DOWN 2026-12-11",
       "basis": "1 up / 2 down revision events, 90d, FY26,27",
@@ -9008,34 +9045,34 @@ window.FUND_SENT_DATA = {
       "subsector_key": "industrial_diversified",
       "sector": "Industrial",
       "subsector": "Industrial, Diversified",
-      "tech_state": "TRANSITION",
+      "tech_state": "BASING",
       "tech_family": "TURNING",
-      "tech_state_date": "2026-10-30",
-      "tech_confidence": 0.51,
+      "tech_state_date": "2026-12-17",
+      "tech_confidence": 0.56,
       "price_reading": "Turn without clear backing",
       "lead_lag": {
-        "timing": "PRICE_LEADS",
-        "delta_days": 42,
+        "timing": "FUNDAMENTALS_LEAD",
+        "delta_days": -6,
         "eps_date": "2026-12-11",
-        "tech_date": "2026-10-30",
-        "summary": "Price leads fundamentals by 42 days"
+        "tech_date": "2026-12-17",
+        "summary": "Fundamentals lead price by 6 days"
       }
     },
     "LHA": {
       "code": "LHA",
-      "as_of": "2026-12-11",
+      "as_of": "2026-12-19",
       "window_days": 90,
       "periods": [
         "2026",
         "2027"
       ],
-      "gap_days": 11,
-      "last_change": "2026-12-11",
+      "gap_days": 7,
+      "last_change": "2026-12-18",
       "last_sig_rev": "2026-10-16",
       "last_report": "2026-11-03",
       "analyst": {
         "code": "LHA",
-        "as_of": "2026-12-11",
+        "as_of": "2026-12-19",
         "window_days": 90,
         "bias": "INSUFFICIENT",
         "event_count": 0,
@@ -9048,16 +9085,16 @@ window.FUND_SENT_DATA = {
         "summary": "no analyst events within 90d"
       },
       "growth": {
-        "growth_pct": 30.43,
-        "growth_step": 0.28,
+        "growth_pct": 28.72,
+        "growth_step": 0.27,
         "is_growing": true,
         "growth_ok": true,
         "p_base": "2026",
         "p_next": "2027",
-        "base_eps": 0.92,
-        "next_eps": 1.2,
+        "base_eps": 0.94,
+        "next_eps": 1.21,
         "zero_guard": false,
-        "summary": "FY27/FY26 growth: +30.4% (0.92 -> 1.20 EUR)"
+        "summary": "FY27/FY26 growth: +28.7% (0.94 -> 1.21 EUR)"
       },
       "consensus": {
         "reaction": "UP",
@@ -9075,16 +9112,16 @@ window.FUND_SENT_DATA = {
         "details": {
           "2026": {
             "pre": 0.86,
-            "post": 0.92,
-            "delta": 0.06,
-            "pct": 6.98,
+            "post": 0.94,
+            "delta": 0.08,
+            "pct": 9.3,
             "direction": "UP"
           },
           "2027": {
             "pre": 1.14,
-            "post": 1.2,
-            "delta": 0.06,
-            "pct": 5.26,
+            "post": 1.21,
+            "delta": 0.07,
+            "pct": 6.14,
             "direction": "UP"
           }
         },
@@ -9096,50 +9133,50 @@ window.FUND_SENT_DATA = {
       "stance_reading": "Growth intact, revisions negative; watch",
       "flags": [],
       "ups": 0,
-      "downs": 3,
-      "lean": "DOWN",
+      "downs": 2,
+      "lean": "FLAT",
       "drift": {
-        "2026": -11.54,
-        "2027": -13.04
+        "2026": 1.08,
+        "2027": -3.2
       },
       "market": {
-        "2026": -0.14,
-        "2027": -0.75
+        "2026": 0.0,
+        "2027": -1.18
       },
       "last_event": "DOWN 2026-10-16",
-      "basis": "0 up / 3 down revision events, 90d, FY26,27",
+      "basis": "0 up / 2 down revision events, 90d, FY26,27",
       "sector_key": "transportation_logistics",
       "subsector_key": "airlines",
       "sector": "Transportation & Logistics",
       "subsector": "Airlines",
-      "tech_state": "BREAKOUT",
+      "tech_state": "CONTINUATION",
       "tech_family": "UP",
-      "tech_state_date": "2026-12-03",
-      "tech_confidence": 0.79,
+      "tech_state_date": "2026-12-11",
+      "tech_confidence": 0.71,
       "price_reading": "Technical reading stands alone",
       "lead_lag": {
         "timing": "FUNDAMENTALS_LEAD",
-        "delta_days": -48,
+        "delta_days": -56,
         "eps_date": "2026-10-16",
-        "tech_date": "2026-12-03",
-        "summary": "Fundamentals lead price by 48 days"
+        "tech_date": "2026-12-11",
+        "summary": "Fundamentals lead price by 56 days"
       }
     },
     "TEG": {
       "code": "TEG",
-      "as_of": "2026-12-11",
+      "as_of": "2026-12-19",
       "window_days": 90,
       "periods": [
         "2026",
         "2027"
       ],
-      "gap_days": 11,
+      "gap_days": 7,
       "last_change": "2026-12-04",
       "last_sig_rev": "2026-10-23",
       "last_report": "2026-11-10",
       "analyst": {
         "code": "TEG",
-        "as_of": "2026-12-11",
+        "as_of": "2026-12-19",
         "window_days": 90,
         "bias": "INSUFFICIENT",
         "event_count": 0,
@@ -9194,33 +9231,35 @@ window.FUND_SENT_DATA = {
         },
         "summary": "Reaction after 26Q3 (2026-11-10): UP (1 UP / 0 DOWN across 2 periods)"
       },
-      "direction": "IMPROVING",
-      "base_direction": "IMPROVING",
-      "stance": "SUPPORTIVE",
-      "stance_reading": "Estimates lead, analysts not yet convinced / silent",
-      "flags": [],
-      "ups": 2,
+      "direction": "STABLE",
+      "base_direction": "STABLE",
+      "stance": "NEUTRAL",
+      "stance_reading": "Quiet, nothing to report",
+      "flags": [
+        "WATCH_UP"
+      ],
+      "ups": 1,
       "downs": 0,
       "lean": "UP",
       "drift": {
-        "2026": 14.71,
-        "2027": 16.82
+        "2026": 13.59,
+        "2027": 10.62
       },
       "market": {
-        "2026": -0.14,
-        "2027": -0.75
+        "2026": 0.0,
+        "2027": -1.18
       },
       "last_event": "UP 2026-10-23",
-      "basis": "2 up / 0 down revision events, 90d, FY26,27",
+      "basis": "1 up / 0 down revision events, 90d, FY26,27",
       "sector_key": "financial_services",
       "subsector_key": "real_estate",
       "sector": "Financial Services",
       "subsector": "Real Estate",
-      "tech_state": "TRANSITION",
-      "tech_family": "TURNING",
+      "tech_state": "CONTINUATION",
+      "tech_family": "UP",
       "tech_state_date": "2026-12-02",
-      "tech_confidence": 0.64,
-      "price_reading": "Turn backed by fundamentals",
+      "tech_confidence": 0.69,
+      "price_reading": "Technical reading stands alone",
       "lead_lag": {
         "timing": "FUNDAMENTALS_LEAD",
         "delta_days": -40,
@@ -9231,19 +9270,19 @@ window.FUND_SENT_DATA = {
     },
     "NDX1": {
       "code": "NDX1",
-      "as_of": "2026-12-11",
+      "as_of": "2026-12-19",
       "window_days": 90,
       "periods": [
         "2026",
         "2027"
       ],
-      "gap_days": 11,
-      "last_change": "2026-12-04",
+      "gap_days": 7,
+      "last_change": "2026-12-18",
       "last_sig_rev": "2026-11-09",
       "last_report": "2026-10-30",
       "analyst": {
         "code": "NDX1",
-        "as_of": "2026-12-11",
+        "as_of": "2026-12-19",
         "window_days": 90,
         "bias": "POSITIVE",
         "event_count": 2,
@@ -9266,16 +9305,16 @@ window.FUND_SENT_DATA = {
         "summary": "POSITIVE (2 BUY / 0 HOLD / 0 SELL across 2 banks, 90d)"
       },
       "growth": {
-        "growth_pct": 15.68,
-        "growth_step": 0.37,
+        "growth_pct": 16.1,
+        "growth_step": 0.38,
         "is_growing": true,
         "growth_ok": true,
         "p_base": "2026",
         "p_next": "2027",
         "base_eps": 2.36,
-        "next_eps": 2.73,
+        "next_eps": 2.74,
         "zero_guard": false,
-        "summary": "FY27/FY26 growth: +15.7% (2.36 -> 2.73 EUR)"
+        "summary": "FY27/FY26 growth: +16.1% (2.36 -> 2.74 EUR)"
       },
       "consensus": {
         "reaction": "UP",
@@ -9300,9 +9339,9 @@ window.FUND_SENT_DATA = {
           },
           "2027": {
             "pre": 2.62,
-            "post": 2.73,
-            "delta": 0.11,
-            "pct": 4.2,
+            "post": 2.74,
+            "delta": 0.12,
+            "pct": 4.58,
             "direction": "UP"
           }
         },
@@ -9315,51 +9354,51 @@ window.FUND_SENT_DATA = {
       "flags": [
         "POST_REPORT_EARLY"
       ],
-      "ups": 4,
+      "ups": 3,
       "downs": 0,
       "lean": "UP",
       "drift": {
-        "2026": 22.92,
-        "2027": 16.67
+        "2026": 16.83,
+        "2027": 11.84
       },
       "market": {
-        "2026": -0.14,
-        "2027": -0.75
+        "2026": 0.0,
+        "2027": -1.18
       },
       "last_event": "UP 2026-11-09",
-      "basis": "4 up / 0 down revision events, 90d, FY26,27",
+      "basis": "3 up / 0 down revision events, 90d, FY26,27",
       "sector_key": "industrial",
       "subsector_key": "renewable_energies",
       "sector": "Industrial",
       "subsector": "Renewable Energies",
-      "tech_state": "PAUSE",
-      "tech_family": "PAUSE",
-      "tech_state_date": "2026-11-25",
-      "tech_confidence": 0.57,
-      "price_reading": "Healthy pause",
+      "tech_state": "COUNTERTREND",
+      "tech_family": "TURNING",
+      "tech_state_date": "2026-12-14",
+      "tech_confidence": 0.73,
+      "price_reading": "Turn backed by fundamentals",
       "lead_lag": {
         "timing": "FUNDAMENTALS_LEAD",
-        "delta_days": -16,
+        "delta_days": -35,
         "eps_date": "2026-11-09",
-        "tech_date": "2026-11-25",
-        "summary": "Fundamentals lead price by 16 days"
+        "tech_date": "2026-12-14",
+        "summary": "Fundamentals lead price by 35 days"
       }
     },
     "AIXA": {
       "code": "AIXA",
-      "as_of": "2026-12-11",
+      "as_of": "2026-12-19",
       "window_days": 90,
       "periods": [
         "2026",
         "2027"
       ],
-      "gap_days": 11,
-      "last_change": "2026-12-04",
+      "gap_days": 7,
+      "last_change": "2026-12-18",
       "last_sig_rev": "2026-10-30",
       "last_report": "2026-10-29",
       "analyst": {
         "code": "AIXA",
-        "as_of": "2026-12-11",
+        "as_of": "2026-12-19",
         "window_days": 90,
         "bias": "POSITIVE",
         "event_count": 2,
@@ -9377,21 +9416,21 @@ window.FUND_SENT_DATA = {
           "ret_w1": null,
           "ret_w2": null,
           "w1_disp": "n/a",
-          "w2_disp": "pending"
+          "w2_disp": "n/a"
         },
         "summary": "POSITIVE (2 BUY / 0 HOLD / 0 SELL across 2 banks, 90d)"
       },
       "growth": {
-        "growth_pct": 125.71,
-        "growth_step": 0.88,
+        "growth_pct": 124.29,
+        "growth_step": 0.87,
         "is_growing": true,
         "growth_ok": true,
         "p_base": "2026",
         "p_next": "2027",
         "base_eps": 0.7,
-        "next_eps": 1.58,
+        "next_eps": 1.57,
         "zero_guard": false,
-        "summary": "FY27/FY26 growth: +125.7% (0.70 -> 1.58 EUR)"
+        "summary": "FY27/FY26 growth: +124.3% (0.70 -> 1.57 EUR)"
       },
       "consensus": {
         "reaction": "MIXED",
@@ -9416,66 +9455,67 @@ window.FUND_SENT_DATA = {
           },
           "2027": {
             "pre": 1.37,
-            "post": 1.58,
-            "delta": 0.21,
-            "pct": 15.33,
+            "post": 1.57,
+            "delta": 0.2,
+            "pct": 14.6,
             "direction": "UP"
           }
         },
         "summary": "Reaction after 26Q3 (2026-10-29): MIXED (1 UP / 1 DOWN across 2 periods)"
       },
-      "direction": "IMPROVING",
-      "base_direction": "IMPROVING",
+      "direction": "STABLE",
+      "base_direction": "STABLE",
       "stance": "SUPPORTIVE",
-      "stance_reading": "Estimates and recommendations align",
+      "stance_reading": "Recommendation support without meaningful EPS revisions",
       "flags": [
+        "WATCH_UP",
         "POST_REPORT_EARLY"
       ],
-      "ups": 2,
+      "ups": 1,
       "downs": 0,
       "lean": "MIXED",
       "drift": {
-        "2026": -4.11,
-        "2027": 22.48
+        "2026": -5.41,
+        "2027": 17.16
       },
       "market": {
-        "2026": -0.14,
-        "2027": -0.75
+        "2026": 0.0,
+        "2027": -1.18
       },
       "last_event": "UP 2026-10-30",
-      "basis": "2 up / 0 down revision events, 90d, FY26,27",
+      "basis": "1 up / 0 down revision events, 90d, FY26,27",
       "sector_key": "technology",
       "subsector_key": "semiconductors",
       "sector": "Technology",
       "subsector": "Semiconductors",
-      "tech_state": "PAUSE",
-      "tech_family": "PAUSE",
-      "tech_state_date": "2026-11-19",
-      "tech_confidence": 0.43,
-      "price_reading": "Healthy pause",
+      "tech_state": "TRANSITION",
+      "tech_family": "TURNING",
+      "tech_state_date": "2026-12-16",
+      "tech_confidence": 0.61,
+      "price_reading": "Turn backed by fundamentals",
       "lead_lag": {
         "timing": "FUNDAMENTALS_LEAD",
-        "delta_days": -20,
+        "delta_days": -47,
         "eps_date": "2026-10-30",
-        "tech_date": "2026-11-19",
-        "summary": "Fundamentals lead price by 20 days"
+        "tech_date": "2026-12-16",
+        "summary": "Fundamentals lead price by 47 days"
       }
     },
     "FNTN": {
       "code": "FNTN",
-      "as_of": "2026-12-11",
+      "as_of": "2026-12-19",
       "window_days": 90,
       "periods": [
         "2026",
         "2027"
       ],
-      "gap_days": 11,
+      "gap_days": 7,
       "last_change": "2026-11-20",
       "last_sig_rev": "2026-11-20",
       "last_report": "2026-11-11",
       "analyst": {
         "code": "FNTN",
-        "as_of": "2026-12-11",
+        "as_of": "2026-12-19",
         "window_days": 90,
         "bias": "NEUTRAL",
         "event_count": 1,
@@ -9550,14 +9590,14 @@ window.FUND_SENT_DATA = {
       ],
       "ups": 1,
       "downs": 0,
-      "lean": "MIXED",
+      "lean": "UP",
       "drift": {
-        "2026": -2.4,
-        "2027": 1.73
+        "2026": -1.93,
+        "2027": 0.86
       },
       "market": {
-        "2026": -0.14,
-        "2027": -0.75
+        "2026": 0.0,
+        "2027": -1.18
       },
       "last_event": "UP 2026-11-20",
       "basis": "1 up / 0 down revision events, 90d, FY26,27",
@@ -9568,7 +9608,7 @@ window.FUND_SENT_DATA = {
       "tech_state": "PULLBACK",
       "tech_family": "PAUSE",
       "tech_state_date": "2026-10-28",
-      "tech_confidence": 0.78,
+      "tech_confidence": 0.79,
       "price_reading": "Technical reading stands alone",
       "lead_lag": {
         "timing": "PRICE_LEADS",
@@ -9580,19 +9620,19 @@ window.FUND_SENT_DATA = {
     },
     "HLE": {
       "code": "HLE",
-      "as_of": "2026-12-11",
+      "as_of": "2026-12-19",
       "window_days": 90,
       "periods": [
         "2026",
         "2027"
       ],
-      "gap_days": 11,
-      "last_change": "2026-11-27",
-      "last_sig_rev": "2026-11-27",
+      "gap_days": 7,
+      "last_change": "2026-12-18",
+      "last_sig_rev": "2026-12-18",
       "last_report": "2026-11-12",
       "analyst": {
         "code": "HLE",
-        "as_of": "2026-12-11",
+        "as_of": "2026-12-19",
         "window_days": 90,
         "bias": "INSUFFICIENT",
         "event_count": 0,
@@ -9605,23 +9645,25 @@ window.FUND_SENT_DATA = {
         "summary": "no analyst events within 90d"
       },
       "growth": {
-        "growth_pct": 21.47,
-        "growth_step": 0.41,
+        "growth_pct": 10.56,
+        "growth_step": 0.19,
         "is_growing": true,
         "growth_ok": true,
         "p_base": "2026",
         "p_next": "2027",
-        "base_eps": 1.91,
-        "next_eps": 2.32,
+        "base_eps": 1.8,
+        "next_eps": 1.99,
         "zero_guard": false,
-        "summary": "FY27/FY26 growth: +21.5% (1.91 -> 2.32 EUR)"
+        "summary": "FY27/FY26 growth: +10.6% (1.80 -> 1.99 EUR)",
+        "pre_growth_pct": 19.37,
+        "effective_growth_pct": 10.56
       },
       "consensus": {
-        "reaction": "UP",
-        "reaction_breadth": "1/2",
-        "up_periods": 1,
-        "down_periods": 0,
-        "flat_periods": 1,
+        "reaction": "DOWN",
+        "reaction_breadth": "2/2",
+        "up_periods": 0,
+        "down_periods": 2,
+        "flat_periods": 0,
         "last_report_date": "2026-11-12",
         "last_report_period": "26Q3",
         "is_stale": false,
@@ -9632,73 +9674,73 @@ window.FUND_SENT_DATA = {
         "details": {
           "2026": {
             "pre": 1.91,
-            "post": 1.91,
-            "delta": 0.0,
-            "pct": 0.0,
-            "direction": "FLAT"
+            "post": 1.8,
+            "delta": -0.11,
+            "pct": -5.76,
+            "direction": "DOWN"
           },
           "2027": {
             "pre": 2.28,
-            "post": 2.32,
-            "delta": 0.04,
-            "pct": 1.75,
-            "direction": "UP"
+            "post": 1.99,
+            "delta": -0.29,
+            "pct": -12.72,
+            "direction": "DOWN"
           }
         },
-        "summary": "Reaction after 26Q3 (2026-11-12): UP (1 UP / 0 DOWN across 2 periods)"
+        "summary": "Reaction after 26Q3 (2026-11-12): DOWN (0 UP / 2 DOWN across 2 periods)"
       },
-      "direction": "STABLE",
-      "base_direction": "STABLE",
+      "direction": "GROWTH_SLOWING",
+      "base_direction": "DETERIORATING",
       "stance": "NEUTRAL",
-      "stance_reading": "Quiet, nothing to report",
+      "stance_reading": "Growth intact, revisions negative; watch",
       "flags": [
         "CONFLICT"
       ],
-      "ups": 2,
-      "downs": 3,
-      "lean": "UP",
+      "ups": 1,
+      "downs": 4,
+      "lean": "DOWN",
       "drift": {
-        "2026": 3.24,
-        "2027": 5.45
+        "2026": -32.08,
+        "2027": -34.32
       },
       "market": {
-        "2026": -0.14,
-        "2027": -0.75
+        "2026": 0.0,
+        "2027": -1.18
       },
-      "last_event": "DOWN 2026-11-27",
-      "basis": "2 up / 3 down revision events, 90d, FY26,27",
+      "last_event": "DOWN 2026-12-18",
+      "basis": "1 up / 4 down revision events, 90d, FY26,27",
       "sector_key": "automobile",
       "subsector_key": "auto_parts_equipment",
       "sector": "Automobile",
       "subsector": "Auto Parts & Equipment",
       "tech_state": "PAUSE",
       "tech_family": "PAUSE",
-      "tech_state_date": "2026-11-03",
-      "tech_confidence": 0.49,
+      "tech_state_date": "2026-12-15",
+      "tech_confidence": 0.53,
       "price_reading": "Technical reading stands alone",
       "lead_lag": {
-        "timing": "PRICE_LEADS",
-        "delta_days": 24,
-        "eps_date": "2026-11-27",
-        "tech_date": "2026-11-03",
-        "summary": "Price leads fundamentals by 24 days"
+        "timing": "SYNCHRONOUS",
+        "delta_days": 3,
+        "eps_date": "2026-12-18",
+        "tech_date": "2026-12-15",
+        "summary": "Contemporaneous (+3d)"
       }
     },
     "SMHN": {
       "code": "SMHN",
-      "as_of": "2026-12-11",
+      "as_of": "2026-12-19",
       "window_days": 90,
       "periods": [
         "2026",
         "2027"
       ],
-      "gap_days": 11,
-      "last_change": "2026-11-27",
-      "last_sig_rev": "2026-11-27",
+      "gap_days": 7,
+      "last_change": "2026-12-18",
+      "last_sig_rev": "2026-12-18",
       "last_report": "2026-11-05",
       "analyst": {
         "code": "SMHN",
-        "as_of": "2026-12-11",
+        "as_of": "2026-12-19",
         "window_days": 90,
         "bias": "POSITIVE",
         "event_count": 2,
@@ -9721,23 +9763,25 @@ window.FUND_SENT_DATA = {
         "summary": "POSITIVE (1 BUY / 0 HOLD / 0 SELL across 1 banks, 90d)"
       },
       "growth": {
-        "growth_pct": 233.04,
-        "growth_step": 2.61,
+        "growth_pct": 241.12,
+        "growth_step": 2.58,
         "is_growing": true,
         "growth_ok": true,
         "p_base": "2026",
         "p_next": "2027",
-        "base_eps": 1.12,
-        "next_eps": 3.73,
+        "base_eps": 1.07,
+        "next_eps": 3.65,
         "zero_guard": false,
-        "summary": "FY27/FY26 growth: +233.0% (1.12 -> 3.73 EUR)"
+        "summary": "FY27/FY26 growth: +241.1% (1.07 -> 3.65 EUR)",
+        "pre_growth_pct": 205.69,
+        "effective_growth_pct": 205.69
       },
       "consensus": {
         "reaction": "DOWN",
-        "reaction_breadth": "1/2",
+        "reaction_breadth": "2/2",
         "up_periods": 0,
-        "down_periods": 1,
-        "flat_periods": 1,
+        "down_periods": 2,
+        "flat_periods": 0,
         "last_report_date": "2026-11-05",
         "last_report_period": "26Q3",
         "is_stale": false,
@@ -9748,73 +9792,73 @@ window.FUND_SENT_DATA = {
         "details": {
           "2026": {
             "pre": 1.23,
-            "post": 1.12,
-            "delta": -0.11,
-            "pct": -8.94,
+            "post": 1.07,
+            "delta": -0.16,
+            "pct": -13.01,
             "direction": "DOWN"
           },
           "2027": {
             "pre": 3.76,
-            "post": 3.73,
-            "delta": -0.03,
-            "pct": -0.8,
-            "direction": "FLAT"
+            "post": 3.65,
+            "delta": -0.11,
+            "pct": -2.93,
+            "direction": "DOWN"
           }
         },
-        "summary": "Reaction after 26Q3 (2026-11-05): DOWN (0 UP / 1 DOWN across 2 periods)"
+        "summary": "Reaction after 26Q3 (2026-11-05): DOWN (0 UP / 2 DOWN across 2 periods)"
       },
-      "direction": "STABLE",
-      "base_direction": "STABLE",
-      "stance": "SUPPORTIVE",
-      "stance_reading": "Recommendation support without meaningful EPS revisions",
+      "direction": "GROWTH_SLOWING",
+      "base_direction": "DETERIORATING",
+      "stance": "CONFLICT",
+      "stance_reading": "Growth intact but slowing while analysts remain bullish",
       "flags": [
         "CONFLICT"
       ],
       "ups": 2,
-      "downs": 4,
-      "lean": "MIXED",
+      "downs": 5,
+      "lean": "DOWN",
       "drift": {
-        "2026": -43.72,
-        "2027": 6.27
+        "2026": -41.21,
+        "2027": -4.7
       },
       "market": {
-        "2026": -0.14,
-        "2027": -0.75
+        "2026": 0.0,
+        "2027": -1.18
       },
-      "last_event": "DOWN 2026-11-27",
-      "basis": "2 up / 4 down revision events, 90d, FY26,27",
+      "last_event": "DOWN 2026-12-18",
+      "basis": "2 up / 5 down revision events, 90d, FY26,27",
       "sector_key": "technology",
       "subsector_key": "semiconductors",
       "sector": "Technology",
       "subsector": "Semiconductors",
       "tech_state": "TRANSITION",
       "tech_family": "TURNING",
-      "tech_state_date": "2026-10-12",
-      "tech_confidence": 0.4,
-      "price_reading": "Turn backed by fundamentals",
+      "tech_state_date": "2026-12-16",
+      "tech_confidence": 0.51,
+      "price_reading": "Turn without clear backing",
       "lead_lag": {
-        "timing": "PRICE_LEADS",
-        "delta_days": 46,
-        "eps_date": "2026-11-27",
-        "tech_date": "2026-10-12",
-        "summary": "Price leads fundamentals by 46 days"
+        "timing": "SYNCHRONOUS",
+        "delta_days": 2,
+        "eps_date": "2026-12-18",
+        "tech_date": "2026-12-16",
+        "summary": "Contemporaneous (+2d)"
       }
     },
     "DHER": {
       "code": "DHER",
-      "as_of": "2026-12-11",
+      "as_of": "2026-12-19",
       "window_days": 90,
       "periods": [
         "2026",
         "2027"
       ],
-      "gap_days": 11,
-      "last_change": "2026-11-20",
-      "last_sig_rev": "2026-11-06",
+      "gap_days": 7,
+      "last_change": "2026-12-18",
+      "last_sig_rev": "2026-12-18",
       "last_report": "2026-08-27",
       "analyst": {
         "code": "DHER",
-        "as_of": "2026-12-11",
+        "as_of": "2026-12-19",
         "window_days": 90,
         "bias": "INSUFFICIENT",
         "event_count": 0,
@@ -9828,21 +9872,21 @@ window.FUND_SENT_DATA = {
       },
       "growth": {
         "growth_pct": 100.0,
-        "growth_step": 0.59,
+        "growth_step": 0.49,
         "is_growing": true,
         "growth_ok": true,
         "p_base": "2026",
         "p_next": "2027",
-        "base_eps": -0.27,
-        "next_eps": 0.32,
+        "base_eps": -0.07,
+        "next_eps": 0.42,
         "zero_guard": true,
-        "summary": "FY27/FY26 growth: +100.0% (-0.27 -> 0.32 EUR) [near-zero guard]"
+        "summary": "FY27/FY26 growth: +100.0% (-0.07 -> 0.42 EUR) [near-zero guard]"
       },
       "consensus": {
-        "reaction": "DOWN",
+        "reaction": "MIXED",
         "reaction_breadth": "2/2",
-        "up_periods": 0,
-        "down_periods": 2,
+        "up_periods": 1,
+        "down_periods": 1,
         "flat_periods": 0,
         "last_report_date": "2026-08-27",
         "last_report_period": "26H1",
@@ -9854,20 +9898,20 @@ window.FUND_SENT_DATA = {
         "details": {
           "2026": {
             "pre": -0.16,
-            "post": -0.27,
-            "delta": -0.11,
-            "pct": -68.75,
-            "direction": "DOWN"
+            "post": -0.07,
+            "delta": 0.09,
+            "pct": 56.25,
+            "direction": "UP"
           },
           "2027": {
             "pre": 0.53,
-            "post": 0.32,
-            "delta": -0.21,
-            "pct": -39.62,
+            "post": 0.42,
+            "delta": -0.11,
+            "pct": -20.75,
             "direction": "DOWN"
           }
         },
-        "summary": "Reaction after 26H1 (2026-08-27): DOWN (0 UP / 2 DOWN across 2 periods) [STALE]"
+        "summary": "Reaction after 26H1 (2026-08-27): MIXED (1 UP / 1 DOWN across 2 periods) [STALE]"
       },
       "direction": "STABLE",
       "base_direction": "STABLE",
@@ -9877,19 +9921,19 @@ window.FUND_SENT_DATA = {
         "CONFLICT",
         "STALE_REPORT"
       ],
-      "ups": 1,
-      "downs": 2,
-      "lean": "DOWN",
+      "ups": 2,
+      "downs": 1,
+      "lean": "MIXED",
       "drift": {
-        "2026": -68.75,
-        "2027": -39.62
+        "2026": 78.79,
+        "2027": -20.75
       },
       "market": {
-        "2026": -0.14,
-        "2027": -0.75
+        "2026": 0.0,
+        "2027": -1.18
       },
-      "last_event": "DOWN 2026-11-06",
-      "basis": "1 up / 2 down revision events, 90d, FY26,27",
+      "last_event": "UP 2026-12-18",
+      "basis": "2 up / 1 down revision events, 90d, FY26,27",
       "sector_key": "retail",
       "subsector_key": "retail_internet",
       "sector": "Retail",
@@ -9897,31 +9941,31 @@ window.FUND_SENT_DATA = {
       "tech_state": "PULLBACK",
       "tech_family": "PAUSE",
       "tech_state_date": "2026-12-04",
-      "tech_confidence": 0.67,
+      "tech_confidence": 0.7,
       "price_reading": "Technical reading stands alone",
       "lead_lag": {
-        "timing": "FUNDAMENTALS_LEAD",
-        "delta_days": -28,
-        "eps_date": "2026-11-06",
+        "timing": "PRICE_LEADS",
+        "delta_days": 14,
+        "eps_date": "2026-12-18",
         "tech_date": "2026-12-04",
-        "summary": "Fundamentals lead price by 28 days"
+        "summary": "Price leads fundamentals by 14 days"
       }
     },
     "AG1": {
       "code": "AG1",
-      "as_of": "2026-12-11",
+      "as_of": "2026-12-19",
       "window_days": 90,
       "periods": [
         "2026",
         "2027"
       ],
-      "gap_days": 11,
-      "last_change": "2026-11-27",
-      "last_sig_rev": "2026-11-27",
+      "gap_days": 7,
+      "last_change": "2026-12-18",
+      "last_sig_rev": "2026-12-18",
       "last_report": "2026-11-04",
       "analyst": {
         "code": "AG1",
-        "as_of": "2026-12-11",
+        "as_of": "2026-12-19",
         "window_days": 90,
         "bias": "POSITIVE",
         "event_count": 1,
@@ -9944,18 +9988,18 @@ window.FUND_SENT_DATA = {
         "summary": "POSITIVE (1 BUY / 0 HOLD / 0 SELL across 1 banks, 90d)"
       },
       "growth": {
-        "growth_pct": 51.79,
-        "growth_step": 0.29,
+        "growth_pct": 49.09,
+        "growth_step": 0.27,
         "is_growing": true,
         "growth_ok": true,
         "p_base": "2026",
         "p_next": "2027",
-        "base_eps": 0.56,
-        "next_eps": 0.85,
+        "base_eps": 0.55,
+        "next_eps": 0.82,
         "zero_guard": false,
-        "summary": "FY27/FY26 growth: +51.8% (0.56 -> 0.85 EUR)",
+        "summary": "FY27/FY26 growth: +49.1% (0.55 -> 0.82 EUR)",
         "pre_growth_pct": 57.38,
-        "effective_growth_pct": 51.79
+        "effective_growth_pct": 49.09
       },
       "consensus": {
         "reaction": "DOWN",
@@ -9973,16 +10017,16 @@ window.FUND_SENT_DATA = {
         "details": {
           "2026": {
             "pre": 0.61,
-            "post": 0.56,
-            "delta": -0.05,
-            "pct": -8.2,
+            "post": 0.55,
+            "delta": -0.06,
+            "pct": -9.84,
             "direction": "DOWN"
           },
           "2027": {
             "pre": 0.96,
-            "post": 0.85,
-            "delta": -0.11,
-            "pct": -11.46,
+            "post": 0.82,
+            "delta": -0.14,
+            "pct": -14.58,
             "direction": "DOWN"
           }
         },
@@ -9994,50 +10038,50 @@ window.FUND_SENT_DATA = {
       "stance_reading": "Growth intact but slowing while analysts remain bullish",
       "flags": [],
       "ups": 0,
-      "downs": 3,
+      "downs": 4,
       "lean": "DOWN",
       "drift": {
-        "2026": -11.11,
-        "2027": -15.0
+        "2026": -12.7,
+        "2027": -19.61
       },
       "market": {
-        "2026": -0.14,
-        "2027": -0.75
+        "2026": 0.0,
+        "2027": -1.18
       },
-      "last_event": "DOWN 2026-11-27",
-      "basis": "0 up / 3 down revision events, 90d, FY26,27",
+      "last_event": "DOWN 2026-12-18",
+      "basis": "0 up / 4 down revision events, 90d, FY26,27",
       "sector_key": "retail",
       "subsector_key": "retail_internet",
       "sector": "Retail",
       "subsector": "Retail, Internet",
-      "tech_state": "PAUSE",
-      "tech_family": "PAUSE",
-      "tech_state_date": "2026-12-08",
-      "tech_confidence": 0.43,
-      "price_reading": "Unresolved, wait",
+      "tech_state": "TRANSITION",
+      "tech_family": "TURNING",
+      "tech_state_date": "2026-12-17",
+      "tech_confidence": 0.39,
+      "price_reading": "Turn without clear backing",
       "lead_lag": {
-        "timing": "FUNDAMENTALS_LEAD",
-        "delta_days": -11,
-        "eps_date": "2026-11-27",
-        "tech_date": "2026-12-08",
-        "summary": "Fundamentals lead price by 11 days"
+        "timing": "SYNCHRONOUS",
+        "delta_days": 1,
+        "eps_date": "2026-12-18",
+        "tech_date": "2026-12-17",
+        "summary": "Contemporaneous (+1d)"
       }
     },
     "JEN": {
       "code": "JEN",
-      "as_of": "2026-12-11",
+      "as_of": "2026-12-19",
       "window_days": 90,
       "periods": [
         "2026",
         "2027"
       ],
-      "gap_days": 11,
+      "gap_days": 7,
       "last_change": "2026-12-11",
       "last_sig_rev": "2026-10-23",
       "last_report": "2026-11-10",
       "analyst": {
         "code": "JEN",
-        "as_of": "2026-12-11",
+        "as_of": "2026-12-19",
         "window_days": 90,
         "bias": "POSITIVE",
         "event_count": 2,
@@ -10054,7 +10098,7 @@ window.FUND_SENT_DATA = {
           "headline": "ANALYSE-FLASH: Berenberg hebt Ziel fuer Jenoptik auf 55 Euro - 'Buy'",
           "ret_w1": null,
           "ret_w2": null,
-          "w1_disp": "pending",
+          "w1_disp": "n/a",
           "w2_disp": "pending"
         },
         "summary": "POSITIVE (2 BUY / 0 HOLD / 0 SELL across 2 banks, 90d)"
@@ -10102,56 +10146,58 @@ window.FUND_SENT_DATA = {
         },
         "summary": "Reaction after 26Q3 (2026-11-10): UP (2 UP / 0 DOWN across 2 periods)"
       },
-      "direction": "IMPROVING",
-      "base_direction": "IMPROVING",
+      "direction": "STABLE",
+      "base_direction": "STABLE",
       "stance": "SUPPORTIVE",
-      "stance_reading": "Estimates and recommendations align",
-      "flags": [],
-      "ups": 2,
+      "stance_reading": "Recommendation support without meaningful EPS revisions",
+      "flags": [
+        "WATCH_UP"
+      ],
+      "ups": 1,
       "downs": 0,
       "lean": "UP",
       "drift": {
-        "2026": 14.29,
-        "2027": 18.18
+        "2026": 8.7,
+        "2027": 10.17
       },
       "market": {
-        "2026": -0.14,
-        "2027": -0.75
+        "2026": 0.0,
+        "2027": -1.18
       },
       "last_event": "UP 2026-10-23",
-      "basis": "2 up / 0 down revision events, 90d, FY26,27",
+      "basis": "1 up / 0 down revision events, 90d, FY26,27",
       "sector_key": "industrial",
       "subsector_key": "advanced_industrial_equipment",
       "sector": "Industrial",
       "subsector": "Advanced Industrial Equipment",
-      "tech_state": "PAUSE",
-      "tech_family": "PAUSE",
-      "tech_state_date": "2026-11-13",
-      "tech_confidence": 0.37,
-      "price_reading": "Healthy pause",
+      "tech_state": "COUNTERTREND",
+      "tech_family": "TURNING",
+      "tech_state_date": "2026-12-11",
+      "tech_confidence": 0.57,
+      "price_reading": "Turn backed by fundamentals",
       "lead_lag": {
         "timing": "FUNDAMENTALS_LEAD",
-        "delta_days": -21,
+        "delta_days": -49,
         "eps_date": "2026-10-23",
-        "tech_date": "2026-11-13",
-        "summary": "Fundamentals lead price by 21 days"
+        "tech_date": "2026-12-11",
+        "summary": "Fundamentals lead price by 49 days"
       }
     },
     "IOS": {
       "code": "IOS",
-      "as_of": "2026-12-11",
+      "as_of": "2026-12-19",
       "window_days": 90,
       "periods": [
         "2026",
         "2027"
       ],
-      "gap_days": 11,
+      "gap_days": 7,
       "last_change": "2026-12-11",
       "last_sig_rev": "2026-01-16",
       "last_report": "2026-11-12",
       "analyst": {
         "code": "IOS",
-        "as_of": "2026-12-11",
+        "as_of": "2026-12-19",
         "window_days": 90,
         "bias": "NEUTRAL",
         "event_count": 1,
@@ -10225,12 +10271,12 @@ window.FUND_SENT_DATA = {
       "downs": 0,
       "lean": "MIXED",
       "drift": {
-        "2026": -4.19,
-        "2027": 3.6
+        "2026": -3.68,
+        "2027": 1.77
       },
       "market": {
-        "2026": -0.14,
-        "2027": -0.75
+        "2026": 0.0,
+        "2027": -1.18
       },
       "last_event": null,
       "basis": "0 up / 0 down revision events, 90d, FY26,27",
@@ -10238,34 +10284,34 @@ window.FUND_SENT_DATA = {
       "subsector_key": "internet",
       "sector": "Software",
       "subsector": "Internet",
-      "tech_state": "PAUSE",
+      "tech_state": "PULLBACK",
       "tech_family": "PAUSE",
       "tech_state_date": "2026-12-09",
-      "tech_confidence": 0.59,
+      "tech_confidence": 0.79,
       "price_reading": "Technical reading stands alone",
       "lead_lag": {
         "timing": "STALE_REVISION",
         "delta_days": null,
         "eps_date": "2026-01-16",
         "tech_date": "2026-12-09",
-        "summary": "last revision was 329d ago (> 90d)"
+        "summary": "last revision was 337d ago (> 90d)"
       }
     },
     "FPE3": {
       "code": "FPE3",
-      "as_of": "2026-12-11",
+      "as_of": "2026-12-19",
       "window_days": 90,
       "periods": [
         "2026",
         "2027"
       ],
-      "gap_days": 11,
+      "gap_days": 7,
       "last_change": "2026-11-20",
       "last_sig_rev": "2026-10-23",
       "last_report": "2026-10-30",
       "analyst": {
         "code": "FPE3",
-        "as_of": "2026-12-11",
+        "as_of": "2026-12-19",
         "window_days": 90,
         "bias": "INSUFFICIENT",
         "event_count": 0,
@@ -10320,56 +10366,58 @@ window.FUND_SENT_DATA = {
         },
         "summary": "Reaction after 26Q3 (2026-10-30): UP (2 UP / 0 DOWN across 2 periods)"
       },
-      "direction": "IMPROVING",
-      "base_direction": "IMPROVING",
-      "stance": "SUPPORTIVE",
-      "stance_reading": "Estimates lead, analysts not yet convinced / silent",
-      "flags": [],
-      "ups": 2,
+      "direction": "STABLE",
+      "base_direction": "STABLE",
+      "stance": "NEUTRAL",
+      "stance_reading": "Quiet, nothing to report",
+      "flags": [
+        "WATCH_UP"
+      ],
+      "ups": 1,
       "downs": 0,
       "lean": "UP",
       "drift": {
-        "2026": 11.43,
+        "2026": 6.64,
         "2027": 3.36
       },
       "market": {
-        "2026": -0.14,
-        "2027": -0.75
+        "2026": 0.0,
+        "2027": -1.18
       },
       "last_event": "UP 2026-10-23",
-      "basis": "2 up / 0 down revision events, 90d, FY26,27",
+      "basis": "1 up / 0 down revision events, 90d, FY26,27",
       "sector_key": "chemicals",
       "subsector_key": "chemicals_specialty",
       "sector": "Chemicals",
       "subsector": "Chemicals, Specialty",
       "tech_state": "PAUSE",
       "tech_family": "PAUSE",
-      "tech_state_date": "2026-12-04",
-      "tech_confidence": 0.0,
-      "price_reading": "Healthy pause",
+      "tech_state_date": "2026-12-16",
+      "tech_confidence": 0.53,
+      "price_reading": "Technical reading stands alone",
       "lead_lag": {
         "timing": "FUNDAMENTALS_LEAD",
-        "delta_days": -42,
+        "delta_days": -54,
         "eps_date": "2026-10-23",
-        "tech_date": "2026-12-04",
-        "summary": "Fundamentals lead price by 42 days"
+        "tech_date": "2026-12-16",
+        "summary": "Fundamentals lead price by 54 days"
       }
     },
     "AMV0": {
       "code": "AMV0",
-      "as_of": "2026-12-11",
+      "as_of": "2026-12-19",
       "window_days": 90,
       "periods": [
         "2026",
         "2027"
       ],
-      "gap_days": 11,
-      "last_change": "2026-12-11",
-      "last_sig_rev": "2026-12-11",
+      "gap_days": 7,
+      "last_change": "2026-12-18",
+      "last_sig_rev": "2026-12-18",
       "last_report": "2026-11-05",
       "analyst": {
         "code": "AMV0",
-        "as_of": "2026-12-11",
+        "as_of": "2026-12-19",
         "window_days": 90,
         "bias": "POSITIVE",
         "event_count": 2,
@@ -10387,21 +10435,21 @@ window.FUND_SENT_DATA = {
           "ret_w1": null,
           "ret_w2": null,
           "w1_disp": "n/a",
-          "w2_disp": "pending"
+          "w2_disp": "n/a"
         },
         "summary": "POSITIVE (1 BUY / 1 HOLD / 0 SELL across 2 banks, 90d)"
       },
       "growth": {
         "growth_pct": 100.0,
-        "growth_step": 6.53,
+        "growth_step": 5.82,
         "is_growing": true,
         "growth_ok": true,
         "p_base": "2026",
         "p_next": "2027",
-        "base_eps": -3.49,
-        "next_eps": 3.04,
+        "base_eps": -2.68,
+        "next_eps": 3.14,
         "zero_guard": true,
-        "summary": "FY27/FY26 growth: +100.0% (-3.49 -> 3.04 EUR) [near-zero guard]",
+        "summary": "FY27/FY26 growth: +100.0% (-2.68 -> 3.14 EUR) [near-zero guard]",
         "pre_growth_pct": 258.3,
         "effective_growth_pct": 100.0
       },
@@ -10421,74 +10469,73 @@ window.FUND_SENT_DATA = {
         "details": {
           "2026": {
             "pre": -2.59,
-            "post": -3.49,
-            "delta": -0.9,
-            "pct": -34.75,
+            "post": -2.68,
+            "delta": -0.09,
+            "pct": -3.47,
             "direction": "DOWN"
           },
           "2027": {
             "pre": 4.1,
-            "post": 3.04,
-            "delta": -1.06,
-            "pct": -25.85,
+            "post": 3.14,
+            "delta": -0.96,
+            "pct": -23.41,
             "direction": "DOWN"
           }
         },
         "summary": "Reaction after 26Q3 (2026-11-05): DOWN (0 UP / 2 DOWN across 2 periods)"
       },
-      "direction": "DETERIORATING",
+      "direction": "GROWTH_SLOWING",
       "base_direction": "DETERIORATING",
       "stance": "CONFLICT",
-      "stance_reading": "Conflict: analyst optimism against falling EPS expectations",
+      "stance_reading": "Growth intact but slowing while analysts remain bullish",
       "flags": [
-        "CONFLICT",
-        "SEVERE_CUT"
+        "CONFLICT"
       ],
-      "ups": 1,
+      "ups": 2,
       "downs": 6,
       "lean": "DOWN",
       "drift": {
-        "2026": -237.4,
-        "2027": -33.91
+        "2026": -182.46,
+        "2027": -23.41
       },
       "market": {
-        "2026": -0.14,
-        "2027": -0.75
+        "2026": 0.0,
+        "2027": -1.18
       },
-      "last_event": "DOWN 2026-12-11",
-      "basis": "1 up / 6 down revision events, 90d, FY26,27",
+      "last_event": "UP 2026-12-18",
+      "basis": "2 up / 6 down revision events, 90d, FY26,27",
       "sector_key": "automobile",
       "subsector_key": "auto_parts_equipment",
       "sector": "Automobile",
       "subsector": "Auto Parts & Equipment",
       "tech_state": "PAUSE",
       "tech_family": "PAUSE",
-      "tech_state_date": "2026-12-09",
-      "tech_confidence": 0.0,
+      "tech_state_date": "2026-12-17",
+      "tech_confidence": 0.37,
       "price_reading": "Unresolved, wait",
       "lead_lag": {
         "timing": "SYNCHRONOUS",
-        "delta_days": 2,
-        "eps_date": "2026-12-11",
-        "tech_date": "2026-12-09",
-        "summary": "Contemporaneous (+2d)"
+        "delta_days": 1,
+        "eps_date": "2026-12-18",
+        "tech_date": "2026-12-17",
+        "summary": "Contemporaneous (+1d)"
       }
     },
     "DWS": {
       "code": "DWS",
-      "as_of": "2026-12-11",
+      "as_of": "2026-12-19",
       "window_days": 90,
       "periods": [
         "2026",
         "2027"
       ],
-      "gap_days": 11,
+      "gap_days": 7,
       "last_change": "2026-11-20",
       "last_sig_rev": "2026-09-19",
       "last_report": "2026-07-29",
       "analyst": {
         "code": "DWS",
-        "as_of": "2026-12-11",
+        "as_of": "2026-12-19",
         "window_days": 90,
         "bias": "NEUTRAL",
         "event_count": 1,
@@ -10558,22 +10605,21 @@ window.FUND_SENT_DATA = {
       "stance": "NEUTRAL",
       "stance_reading": "Quiet, nothing to report",
       "flags": [
-        "WATCH_UP",
         "STALE_REPORT"
       ],
-      "ups": 1,
+      "ups": 0,
       "downs": 0,
       "lean": "FLAT",
       "drift": {
-        "2026": 1.75,
-        "2027": -0.18
+        "2026": -0.95,
+        "2027": -1.61
       },
       "market": {
-        "2026": -0.14,
-        "2027": -0.75
+        "2026": 0.0,
+        "2027": -1.18
       },
-      "last_event": "UP 2026-09-19",
-      "basis": "1 up / 0 down revision events, 90d, FY26,27",
+      "last_event": null,
+      "basis": "0 up / 0 down revision events, 90d, FY26,27",
       "sector_key": "financial_services",
       "subsector_key": "diversified_financial",
       "sector": "Financial Services",
@@ -10581,31 +10627,31 @@ window.FUND_SENT_DATA = {
       "tech_state": "PAUSE",
       "tech_family": "PAUSE",
       "tech_state_date": "2026-12-10",
-      "tech_confidence": 0.43,
+      "tech_confidence": 0.55,
       "price_reading": "Technical reading stands alone",
       "lead_lag": {
-        "timing": "FUNDAMENTALS_LEAD",
-        "delta_days": -82,
+        "timing": "STALE_REVISION",
+        "delta_days": null,
         "eps_date": "2026-09-19",
         "tech_date": "2026-12-10",
-        "summary": "Fundamentals lead price by 82 days"
+        "summary": "last revision was 91d ago (> 90d)"
       }
     },
     "EVK": {
       "code": "EVK",
-      "as_of": "2026-12-11",
+      "as_of": "2026-12-19",
       "window_days": 90,
       "periods": [
         "2026",
         "2027"
       ],
-      "gap_days": 11,
-      "last_change": "2026-12-11",
+      "gap_days": 7,
+      "last_change": "2026-12-18",
       "last_sig_rev": "2026-09-19",
       "last_report": "2026-11-03",
       "analyst": {
         "code": "EVK",
-        "as_of": "2026-12-11",
+        "as_of": "2026-12-19",
         "window_days": 90,
         "bias": "NEUTRAL",
         "event_count": 4,
@@ -10623,28 +10669,28 @@ window.FUND_SENT_DATA = {
           "ret_w1": null,
           "ret_w2": null,
           "w1_disp": "n/a",
-          "w2_disp": "pending"
+          "w2_disp": "n/a"
         },
         "summary": "NEUTRAL (0 BUY / 4 HOLD / 0 SELL across 4 banks, 90d)"
       },
       "growth": {
-        "growth_pct": -17.98,
-        "growth_step": -0.32,
+        "growth_pct": -18.64,
+        "growth_step": -0.33,
         "is_growing": false,
         "growth_ok": false,
         "p_base": "2026",
         "p_next": "2027",
-        "base_eps": 1.78,
-        "next_eps": 1.46,
+        "base_eps": 1.77,
+        "next_eps": 1.44,
         "zero_guard": false,
-        "summary": "FY27/FY26 growth: -18.0% (1.78 -> 1.46 EUR)"
+        "summary": "FY27/FY26 growth: -18.6% (1.77 -> 1.44 EUR)"
       },
       "consensus": {
         "reaction": "UP",
-        "reaction_breadth": "2/2",
-        "up_periods": 2,
+        "reaction_breadth": "1/2",
+        "up_periods": 1,
         "down_periods": 0,
-        "flat_periods": 0,
+        "flat_periods": 1,
         "last_report_date": "2026-11-03",
         "last_report_period": "26Q3",
         "is_stale": false,
@@ -10655,73 +10701,71 @@ window.FUND_SENT_DATA = {
         "details": {
           "2026": {
             "pre": 1.71,
-            "post": 1.78,
-            "delta": 0.07,
-            "pct": 4.09,
+            "post": 1.77,
+            "delta": 0.06,
+            "pct": 3.51,
             "direction": "UP"
           },
           "2027": {
             "pre": 1.44,
-            "post": 1.46,
-            "delta": 0.02,
-            "pct": 1.39,
-            "direction": "UP"
+            "post": 1.44,
+            "delta": 0.0,
+            "pct": 0.0,
+            "direction": "FLAT"
           }
         },
-        "summary": "Reaction after 26Q3 (2026-11-03): UP (2 UP / 0 DOWN across 2 periods)"
+        "summary": "Reaction after 26Q3 (2026-11-03): UP (1 UP / 0 DOWN across 2 periods)"
       },
       "direction": "STABLE",
       "base_direction": "STABLE",
       "stance": "NEUTRAL",
       "stance_reading": "Quiet, nothing to report",
-      "flags": [
-        "WATCH_UP"
-      ],
-      "ups": 1,
+      "flags": [],
+      "ups": 0,
       "downs": 0,
-      "lean": "UP",
+      "lean": "FLAT",
       "drift": {
-        "2026": 14.1,
-        "2027": 0.0
+        "2026": 2.31,
+        "2027": -2.04
       },
       "market": {
-        "2026": -0.14,
-        "2027": -0.75
+        "2026": 0.0,
+        "2027": -1.18
       },
-      "last_event": "UP 2026-09-19",
-      "basis": "1 up / 0 down revision events, 90d, FY26,27",
+      "last_event": null,
+      "basis": "0 up / 0 down revision events, 90d, FY26,27",
       "sector_key": "chemicals",
       "subsector_key": "chemicals_specialty",
       "sector": "Chemicals",
       "subsector": "Chemicals, Specialty",
-      "tech_state": "DOWNTREND",
-      "tech_family": "DOWN",
-      "tech_state_date": "2026-11-18",
-      "tech_confidence": 0.47,
+      "tech_state": "TRANSITION",
+      "tech_family": "TURNING",
+      "tech_state_date": "2026-12-15",
+      "tech_confidence": 0.57,
       "price_reading": "Technical reading stands alone",
       "lead_lag": {
-        "timing": "FUNDAMENTALS_LEAD",
-        "delta_days": -60,
+        "timing": "STALE_REVISION",
+        "delta_days": null,
         "eps_date": "2026-09-19",
-        "tech_date": "2026-11-18",
-        "summary": "Fundamentals lead price by 60 days"
+        "tech_date": "2026-12-15",
+        "summary": "last revision was 91d ago (> 90d)"
       }
     },
     "FTK": {
       "code": "FTK",
-      "as_of": "2026-12-11",
+      "as_of": "2026-12-19",
       "window_days": 90,
       "periods": [
         "2026",
         "2027"
       ],
-      "gap_days": 11,
+      "gap_days": 7,
       "last_change": "2026-11-12",
       "last_sig_rev": "2026-11-12",
       "last_report": "2026-08-14",
       "analyst": {
         "code": "FTK",
-        "as_of": "2026-12-11",
+        "as_of": "2026-12-19",
         "window_days": 90,
         "bias": "POSITIVE",
         "event_count": 1,
@@ -10802,8 +10846,8 @@ window.FUND_SENT_DATA = {
         "2027": 0.0
       },
       "market": {
-        "2026": -0.14,
-        "2027": -0.75
+        "2026": 0.0,
+        "2027": -1.18
       },
       "last_event": "UP 2026-11-12",
       "basis": "1 up / 0 down revision events, 90d, FY26,27",
@@ -10811,11 +10855,11 @@ window.FUND_SENT_DATA = {
       "subsector_key": "securities_brokers",
       "sector": "Financial Services",
       "subsector": "Securities Brokers",
-      "tech_state": "TRANSITION",
-      "tech_family": "TURNING",
+      "tech_state": "PAUSE",
+      "tech_family": "PAUSE",
       "tech_state_date": "2026-11-30",
-      "tech_confidence": 0.56,
-      "price_reading": "Turn backed by fundamentals",
+      "tech_confidence": 0.0,
+      "price_reading": "Healthy pause",
       "lead_lag": {
         "timing": "FUNDAMENTALS_LEAD",
         "delta_days": -18,
@@ -10826,19 +10870,19 @@ window.FUND_SENT_DATA = {
     },
     "HAG": {
       "code": "HAG",
-      "as_of": "2026-12-11",
+      "as_of": "2026-12-19",
       "window_days": 90,
       "periods": [
         "2026",
         "2027"
       ],
-      "gap_days": 11,
+      "gap_days": 7,
       "last_change": "2026-12-11",
       "last_sig_rev": "2026-06-26",
       "last_report": "2026-11-05",
       "analyst": {
         "code": "HAG",
-        "as_of": "2026-12-11",
+        "as_of": "2026-12-19",
         "window_days": 90,
         "bias": "POSITIVE",
         "event_count": 2,
@@ -10855,7 +10899,7 @@ window.FUND_SENT_DATA = {
           "headline": "ANALYSE-FLASH: JPMorgan hebt Ziel fuer Hensoldt auf 115 Euro - 'Overweight'",
           "ret_w1": null,
           "ret_w2": null,
-          "w1_disp": "pending",
+          "w1_disp": "n/a",
           "w2_disp": "pending"
         },
         "summary": "POSITIVE (2 BUY / 0 HOLD / 0 SELL across 2 banks, 90d)"
@@ -10912,12 +10956,12 @@ window.FUND_SENT_DATA = {
       "downs": 0,
       "lean": "UP",
       "drift": {
-        "2026": 5.49,
-        "2027": 4.96
+        "2026": 3.78,
+        "2027": 4.53
       },
       "market": {
-        "2026": -0.14,
-        "2027": -0.75
+        "2026": 0.0,
+        "2027": -1.18
       },
       "last_event": null,
       "basis": "0 up / 0 down revision events, 90d, FY26,27",
@@ -10925,34 +10969,34 @@ window.FUND_SENT_DATA = {
       "subsector_key": "advanced_industrial_equipment",
       "sector": "Industrial",
       "subsector": "Advanced Industrial Equipment",
-      "tech_state": "PULLBACK",
-      "tech_family": "PAUSE",
+      "tech_state": "CONTINUATION",
+      "tech_family": "UP",
       "tech_state_date": "2026-12-03",
       "tech_confidence": 0.0,
-      "price_reading": "Healthy pause",
+      "price_reading": "Confirmed strength",
       "lead_lag": {
         "timing": "STALE_REVISION",
         "delta_days": null,
         "eps_date": "2026-06-26",
         "tech_date": "2026-12-03",
-        "summary": "last revision was 168d ago (> 90d)"
+        "summary": "last revision was 176d ago (> 90d)"
       }
     },
     "KBX": {
       "code": "KBX",
-      "as_of": "2026-12-11",
+      "as_of": "2026-12-19",
       "window_days": 90,
       "periods": [
         "2026",
         "2027"
       ],
-      "gap_days": 11,
-      "last_change": "2026-11-13",
+      "gap_days": 7,
+      "last_change": "2026-12-18",
       "last_sig_rev": "2026-02-21",
       "last_report": "2026-10-29",
       "analyst": {
         "code": "KBX",
-        "as_of": "2026-12-11",
+        "as_of": "2026-12-19",
         "window_days": 90,
         "bias": "POSITIVE",
         "event_count": 1,
@@ -10975,16 +11019,16 @@ window.FUND_SENT_DATA = {
         "summary": "POSITIVE (1 BUY / 0 HOLD / 0 SELL across 1 banks, 90d)"
       },
       "growth": {
-        "growth_pct": 15.79,
-        "growth_step": 0.72,
+        "growth_pct": 15.13,
+        "growth_step": 0.69,
         "is_growing": true,
         "growth_ok": true,
         "p_base": "2026",
         "p_next": "2027",
         "base_eps": 4.56,
-        "next_eps": 5.28,
+        "next_eps": 5.25,
         "zero_guard": false,
-        "summary": "FY27/FY26 growth: +15.8% (4.56 -> 5.28 EUR)"
+        "summary": "FY27/FY26 growth: +15.1% (4.56 -> 5.25 EUR)"
       },
       "consensus": {
         "reaction": "DOWN",
@@ -11009,9 +11053,9 @@ window.FUND_SENT_DATA = {
           },
           "2027": {
             "pre": 5.36,
-            "post": 5.28,
-            "delta": -0.08,
-            "pct": -1.49,
+            "post": 5.25,
+            "delta": -0.11,
+            "pct": -2.05,
             "direction": "DOWN"
           }
         },
@@ -11024,14 +11068,14 @@ window.FUND_SENT_DATA = {
       "flags": [],
       "ups": 0,
       "downs": 0,
-      "lean": "FLAT",
+      "lean": "DOWN",
       "drift": {
-        "2026": -0.22,
-        "2027": -2.58
+        "2026": -2.15,
+        "2027": -2.42
       },
       "market": {
-        "2026": -0.14,
-        "2027": -0.75
+        "2026": 0.0,
+        "2027": -1.18
       },
       "last_event": null,
       "basis": "0 up / 0 down revision events, 90d, FY26,27",
@@ -11049,24 +11093,24 @@ window.FUND_SENT_DATA = {
         "delta_days": null,
         "eps_date": "2026-02-21",
         "tech_date": "2026-12-09",
-        "summary": "last revision was 293d ago (> 90d)"
+        "summary": "last revision was 301d ago (> 90d)"
       }
     },
     "KGX": {
       "code": "KGX",
-      "as_of": "2026-12-11",
+      "as_of": "2026-12-19",
       "window_days": 90,
       "periods": [
         "2026",
         "2027"
       ],
-      "gap_days": 11,
+      "gap_days": 7,
       "last_change": "2026-11-20",
       "last_sig_rev": "2026-11-06",
       "last_report": "2026-10-29",
       "analyst": {
         "code": "KGX",
-        "as_of": "2026-12-11",
+        "as_of": "2026-12-19",
         "window_days": 90,
         "bias": "POSITIVE",
         "event_count": 4,
@@ -11142,12 +11186,12 @@ window.FUND_SENT_DATA = {
       "downs": 3,
       "lean": "DOWN",
       "drift": {
-        "2026": -6.32,
-        "2027": -15.68
+        "2026": -8.17,
+        "2027": -16.06
       },
       "market": {
-        "2026": -0.14,
-        "2027": -0.75
+        "2026": 0.0,
+        "2027": -1.18
       },
       "last_event": "DOWN 2026-11-06",
       "basis": "0 up / 3 down revision events, 90d, FY26,27",
@@ -11155,34 +11199,34 @@ window.FUND_SENT_DATA = {
       "subsector_key": "industrial_machinery",
       "sector": "Industrial",
       "subsector": "Industrial Machinery",
-      "tech_state": "PAUSE",
-      "tech_family": "PAUSE",
-      "tech_state_date": "2026-11-19",
-      "tech_confidence": 0.34,
-      "price_reading": "Unresolved, wait",
+      "tech_state": "TRANSITION",
+      "tech_family": "TURNING",
+      "tech_state_date": "2026-12-11",
+      "tech_confidence": 0.46,
+      "price_reading": "Turn without clear backing",
       "lead_lag": {
         "timing": "FUNDAMENTALS_LEAD",
-        "delta_days": -13,
+        "delta_days": -35,
         "eps_date": "2026-11-06",
-        "tech_date": "2026-11-19",
-        "summary": "Fundamentals lead price by 13 days"
+        "tech_date": "2026-12-11",
+        "summary": "Fundamentals lead price by 35 days"
       }
     },
     "SDF": {
       "code": "SDF",
-      "as_of": "2026-12-11",
+      "as_of": "2026-12-19",
       "window_days": 90,
       "periods": [
         "2026",
         "2027"
       ],
-      "gap_days": 11,
-      "last_change": "2026-12-11",
-      "last_sig_rev": "2026-12-11",
+      "gap_days": 7,
+      "last_change": "2026-12-18",
+      "last_sig_rev": "2026-12-18",
       "last_report": "2026-11-10",
       "analyst": {
         "code": "SDF",
-        "as_of": "2026-12-11",
+        "as_of": "2026-12-19",
         "window_days": 90,
         "bias": "POSITIVE",
         "event_count": 1,
@@ -11205,22 +11249,22 @@ window.FUND_SENT_DATA = {
         "summary": "POSITIVE (1 BUY / 0 HOLD / 0 SELL across 1 banks, 90d)"
       },
       "growth": {
-        "growth_pct": 1.71,
-        "growth_step": 0.02,
-        "is_growing": true,
+        "growth_pct": -12.82,
+        "growth_step": -0.15,
+        "is_growing": false,
         "growth_ok": false,
         "p_base": "2026",
         "p_next": "2027",
         "base_eps": 1.17,
-        "next_eps": 1.19,
+        "next_eps": 1.02,
         "zero_guard": false,
-        "summary": "FY27/FY26 growth: +1.7% (1.17 -> 1.19 EUR)"
+        "summary": "FY27/FY26 growth: -12.8% (1.17 -> 1.02 EUR)"
       },
       "consensus": {
-        "reaction": "UP",
+        "reaction": "MIXED",
         "reaction_breadth": "2/2",
-        "up_periods": 2,
-        "down_periods": 0,
+        "up_periods": 1,
+        "down_periods": 1,
         "flat_periods": 0,
         "last_report_date": "2026-11-10",
         "last_report_period": "26Q3",
@@ -11239,13 +11283,13 @@ window.FUND_SENT_DATA = {
           },
           "2027": {
             "pre": 1.15,
-            "post": 1.19,
-            "delta": 0.04,
-            "pct": 3.48,
-            "direction": "UP"
+            "post": 1.02,
+            "delta": -0.13,
+            "pct": -11.3,
+            "direction": "DOWN"
           }
         },
-        "summary": "Reaction after 26Q3 (2026-11-10): UP (2 UP / 0 DOWN across 2 periods)"
+        "summary": "Reaction after 26Q3 (2026-11-10): MIXED (1 UP / 1 DOWN across 2 periods)"
       },
       "direction": "STABLE",
       "base_direction": "STABLE",
@@ -11255,50 +11299,50 @@ window.FUND_SENT_DATA = {
         "CONFLICT"
       ],
       "ups": 1,
-      "downs": 2,
-      "lean": "MIXED",
+      "downs": 3,
+      "lean": "DOWN",
       "drift": {
-        "2026": -10.0,
-        "2027": 29.35
+        "2026": -1.68,
+        "2027": -19.05
       },
       "market": {
-        "2026": -0.14,
-        "2027": -0.75
+        "2026": 0.0,
+        "2027": -1.18
       },
-      "last_event": "DOWN 2026-12-11",
-      "basis": "1 up / 2 down revision events, 90d, FY26,27",
+      "last_event": "DOWN 2026-12-18",
+      "basis": "1 up / 3 down revision events, 90d, FY26,27",
       "sector_key": "chemicals",
       "subsector_key": "chemicals_commodity",
       "sector": "Chemicals",
       "subsector": "Chemicals, Commodity",
-      "tech_state": "PAUSE",
-      "tech_family": "PAUSE",
-      "tech_state_date": "2026-11-18",
-      "tech_confidence": 0.5,
-      "price_reading": "Healthy pause",
+      "tech_state": "TRANSITION",
+      "tech_family": "TURNING",
+      "tech_state_date": "2026-12-14",
+      "tech_confidence": 0.55,
+      "price_reading": "Turn backed by fundamentals [Caution: Negative forward growth -12.8%]",
       "lead_lag": {
-        "timing": "PRICE_LEADS",
-        "delta_days": 23,
-        "eps_date": "2026-12-11",
-        "tech_date": "2026-11-18",
-        "summary": "Price leads fundamentals by 23 days"
+        "timing": "SYNCHRONOUS",
+        "delta_days": 4,
+        "eps_date": "2026-12-18",
+        "tech_date": "2026-12-14",
+        "summary": "Contemporaneous (+4d)"
       }
     },
     "LEG": {
       "code": "LEG",
-      "as_of": "2026-12-11",
+      "as_of": "2026-12-19",
       "window_days": 90,
       "periods": [
         "2026",
         "2027"
       ],
-      "gap_days": 11,
+      "gap_days": 7,
       "last_change": "2026-12-04",
       "last_sig_rev": "2026-01-23",
       "last_report": "2026-11-12",
       "analyst": {
         "code": "LEG",
-        "as_of": "2026-12-11",
+        "as_of": "2026-12-19",
         "window_days": 90,
         "bias": "INSUFFICIENT",
         "event_count": 0,
@@ -11360,14 +11404,14 @@ window.FUND_SENT_DATA = {
       "flags": [],
       "ups": 0,
       "downs": 0,
-      "lean": "DOWN",
+      "lean": "FLAT",
       "drift": {
-        "2026": -1.24,
-        "2027": -2.75
+        "2026": 0.0,
+        "2027": -1.24
       },
       "market": {
-        "2026": -0.14,
-        "2027": -0.75
+        "2026": 0.0,
+        "2027": -1.18
       },
       "last_event": null,
       "basis": "0 up / 0 down revision events, 90d, FY26,27",
@@ -11375,66 +11419,56 @@ window.FUND_SENT_DATA = {
       "subsector_key": "real_estate",
       "sector": "Financial Services",
       "subsector": "Real Estate",
-      "tech_state": "PULLBACK",
-      "tech_family": "PAUSE",
+      "tech_state": "CONTINUATION",
+      "tech_family": "UP",
       "tech_state_date": "2026-10-20",
-      "tech_confidence": 0.83,
+      "tech_confidence": 0.79,
       "price_reading": "Technical reading stands alone",
       "lead_lag": {
         "timing": "STALE_REVISION",
         "delta_days": null,
         "eps_date": "2026-01-23",
         "tech_date": "2026-10-20",
-        "summary": "last revision was 322d ago (> 90d)"
+        "summary": "last revision was 330d ago (> 90d)"
       }
     },
     "P911": {
       "code": "P911",
-      "as_of": "2026-12-11",
+      "as_of": "2026-12-19",
       "window_days": 90,
       "periods": [
         "2026",
         "2027"
       ],
-      "gap_days": 11,
-      "last_change": "2026-12-11",
-      "last_sig_rev": "2026-11-06",
+      "gap_days": 7,
+      "last_change": "2026-12-18",
+      "last_sig_rev": "2026-12-18",
       "last_report": "2026-10-27",
       "analyst": {
         "code": "P911",
-        "as_of": "2026-12-11",
+        "as_of": "2026-12-19",
         "window_days": 90,
-        "bias": "POSITIVE",
-        "event_count": 1,
-        "buy_count": 1,
+        "bias": "INSUFFICIENT",
+        "event_count": 0,
+        "buy_count": 0,
         "hold_count": 0,
         "sell_count": 0,
-        "distinct_banks": 1,
+        "distinct_banks": 0,
         "flags": [],
-        "latest_event": {
-          "date": "2026-09-17",
-          "bank": "Deutsche Bank",
-          "bank_short": "Deutsche Bk",
-          "sentiment": "BUY",
-          "headline": "ANALYSE-FLASH: Deutsche Bank hebt Ziel fuer Porsche AG auf 55 Euro - 'Buy'",
-          "ret_w1": -6.6625,
-          "ret_w2": -9.5839,
-          "w1_disp": "-6.7%",
-          "w2_disp": "-9.6%"
-        },
-        "summary": "POSITIVE (1 BUY / 0 HOLD / 0 SELL across 1 banks, 90d)"
+        "latest_event": null,
+        "summary": "no analyst events within 90d"
       },
       "growth": {
-        "growth_pct": -19.63,
-        "growth_step": -0.42,
+        "growth_pct": -21.46,
+        "growth_step": -0.47,
         "is_growing": false,
         "growth_ok": false,
         "p_base": "2026",
         "p_next": "2027",
-        "base_eps": 2.14,
+        "base_eps": 2.19,
         "next_eps": 1.72,
         "zero_guard": false,
-        "summary": "FY27/FY26 growth: -19.6% (2.14 -> 1.72 EUR)"
+        "summary": "FY27/FY26 growth: -21.5% (2.19 -> 1.72 EUR)"
       },
       "consensus": {
         "reaction": "MIXED",
@@ -11452,9 +11486,9 @@ window.FUND_SENT_DATA = {
         "details": {
           "2026": {
             "pre": 1.95,
-            "post": 2.14,
-            "delta": 0.19,
-            "pct": 9.74,
+            "post": 2.19,
+            "delta": 0.24,
+            "pct": 12.31,
             "direction": "UP"
           },
           "2027": {
@@ -11469,57 +11503,56 @@ window.FUND_SENT_DATA = {
       },
       "direction": "STABLE",
       "base_direction": "STABLE",
-      "stance": "SUPPORTIVE",
-      "stance_reading": "Recommendation support without meaningful EPS revisions",
+      "stance": "NEUTRAL",
+      "stance_reading": "Quiet, nothing to report",
       "flags": [
-        "CONFLICT",
-        "POST_REPORT_EARLY"
+        "CONFLICT"
       ],
-      "ups": 1,
-      "downs": 3,
+      "ups": 2,
+      "downs": 2,
       "lean": "MIXED",
       "drift": {
-        "2026": 12.63,
-        "2027": -24.89
+        "2026": 12.31,
+        "2027": -14.85
       },
       "market": {
-        "2026": -0.14,
-        "2027": -0.75
+        "2026": 0.0,
+        "2027": -1.18
       },
-      "last_event": "DOWN 2026-11-06",
-      "basis": "1 up / 3 down revision events, 90d, FY26,27",
+      "last_event": "UP 2026-12-18",
+      "basis": "2 up / 2 down revision events, 90d, FY26,27",
       "sector_key": "automobile",
       "subsector_key": "automobile_manufacturers",
       "sector": "Automobile",
       "subsector": "Automobile Manufacturers",
-      "tech_state": "PAUSE",
-      "tech_family": "PAUSE",
+      "tech_state": "CONTINUATION",
+      "tech_family": "UP",
       "tech_state_date": "2026-12-07",
       "tech_confidence": 0.0,
-      "price_reading": "Healthy pause [Caution: Negative forward growth -19.6%]",
+      "price_reading": "Technical reading stands alone",
       "lead_lag": {
-        "timing": "FUNDAMENTALS_LEAD",
-        "delta_days": -31,
-        "eps_date": "2026-11-06",
+        "timing": "PRICE_LEADS",
+        "delta_days": 11,
+        "eps_date": "2026-12-18",
         "tech_date": "2026-12-07",
-        "summary": "Fundamentals lead price by 31 days"
+        "summary": "Price leads fundamentals by 11 days"
       }
     },
     "PAH3": {
       "code": "PAH3",
-      "as_of": "2026-12-11",
+      "as_of": "2026-12-19",
       "window_days": 90,
       "periods": [
         "2026",
         "2027"
       ],
-      "gap_days": 11,
-      "last_change": "2026-12-11",
-      "last_sig_rev": "2026-11-27",
+      "gap_days": 7,
+      "last_change": "2026-12-18",
+      "last_sig_rev": "2026-12-18",
       "last_report": "2026-01-11",
       "analyst": {
         "code": "PAH3",
-        "as_of": "2026-12-11",
+        "as_of": "2026-12-19",
         "window_days": 90,
         "bias": "INSUFFICIENT",
         "event_count": 0,
@@ -11532,16 +11565,16 @@ window.FUND_SENT_DATA = {
         "summary": "no analyst events within 90d"
       },
       "growth": {
-        "growth_pct": 182.2,
-        "growth_step": 6.14,
+        "growth_pct": 172.4,
+        "growth_step": 5.81,
         "is_growing": true,
         "growth_ok": true,
         "p_base": "2026",
         "p_next": "2027",
         "base_eps": 3.37,
-        "next_eps": 9.51,
+        "next_eps": 9.18,
         "zero_guard": false,
-        "summary": "FY27/FY26 growth: +182.2% (3.37 -> 9.51 EUR)"
+        "summary": "FY27/FY26 growth: +172.4% (3.37 -> 9.18 EUR)"
       },
       "consensus": {
         "reaction": "DOWN",
@@ -11566,9 +11599,9 @@ window.FUND_SENT_DATA = {
           },
           "2027": {
             "pre": 13.27,
-            "post": 9.51,
-            "delta": -3.76,
-            "pct": -28.33,
+            "post": 9.18,
+            "delta": -4.09,
+            "pct": -30.82,
             "direction": "DOWN"
           }
         },
@@ -11582,51 +11615,51 @@ window.FUND_SENT_DATA = {
         "CONFLICT",
         "STALE_REPORT"
       ],
-      "ups": 3,
-      "downs": 3,
+      "ups": 2,
+      "downs": 4,
       "lean": "DOWN",
       "drift": {
-        "2026": -66.1,
-        "2027": -25.76
+        "2026": -68.09,
+        "2027": -28.78
       },
       "market": {
-        "2026": -0.14,
-        "2027": -0.75
+        "2026": 0.0,
+        "2027": -1.18
       },
-      "last_event": "UP 2026-11-27",
-      "basis": "3 up / 3 down revision events, 90d, FY26,27",
+      "last_event": "DOWN 2026-12-18",
+      "basis": "2 up / 4 down revision events, 90d, FY26,27",
       "sector_key": "automobile",
       "subsector_key": "automobile_manufacturers",
       "sector": "Automobile",
       "subsector": "Automobile Manufacturers",
       "tech_state": "PAUSE",
       "tech_family": "PAUSE",
-      "tech_state_date": "2026-12-10",
-      "tech_confidence": 0.56,
+      "tech_state_date": "2026-12-17",
+      "tech_confidence": 0.4,
       "price_reading": "Technical reading stands alone",
       "lead_lag": {
-        "timing": "FUNDAMENTALS_LEAD",
-        "delta_days": -13,
-        "eps_date": "2026-11-27",
-        "tech_date": "2026-12-10",
-        "summary": "Fundamentals lead price by 13 days"
+        "timing": "SYNCHRONOUS",
+        "delta_days": 1,
+        "eps_date": "2026-12-18",
+        "tech_date": "2026-12-17",
+        "summary": "Contemporaneous (+1d)"
       }
     },
     "R3NK": {
       "code": "R3NK",
-      "as_of": "2026-12-11",
+      "as_of": "2026-12-19",
       "window_days": 90,
       "periods": [
         "2026",
         "2027"
       ],
-      "gap_days": 11,
-      "last_change": "2026-12-11",
+      "gap_days": 7,
+      "last_change": "2026-12-18",
       "last_sig_rev": "2026-10-23",
       "last_report": "2026-11-05",
       "analyst": {
         "code": "R3NK",
-        "as_of": "2026-12-11",
+        "as_of": "2026-12-19",
         "window_days": 90,
         "bias": "POSITIVE",
         "event_count": 1,
@@ -11649,16 +11682,16 @@ window.FUND_SENT_DATA = {
         "summary": "POSITIVE (1 BUY / 0 HOLD / 0 SELL across 1 banks, 90d)"
       },
       "growth": {
-        "growth_pct": 33.77,
-        "growth_step": 0.52,
+        "growth_pct": 34.64,
+        "growth_step": 0.53,
         "is_growing": true,
         "growth_ok": true,
         "p_base": "2026",
         "p_next": "2027",
-        "base_eps": 1.54,
+        "base_eps": 1.53,
         "next_eps": 2.06,
         "zero_guard": false,
-        "summary": "FY27/FY26 growth: +33.8% (1.54 -> 2.06 EUR)"
+        "summary": "FY27/FY26 growth: +34.6% (1.53 -> 2.06 EUR)"
       },
       "consensus": {
         "reaction": "DOWN",
@@ -11676,9 +11709,9 @@ window.FUND_SENT_DATA = {
         "details": {
           "2026": {
             "pre": 1.62,
-            "post": 1.54,
-            "delta": -0.08,
-            "pct": -4.94,
+            "post": 1.53,
+            "delta": -0.09,
+            "pct": -5.56,
             "direction": "DOWN"
           },
           "2027": {
@@ -11702,12 +11735,12 @@ window.FUND_SENT_DATA = {
       "downs": 1,
       "lean": "DOWN",
       "drift": {
-        "2026": -8.33,
-        "2027": -3.29
+        "2026": -11.05,
+        "2027": -5.07
       },
       "market": {
-        "2026": -0.14,
-        "2027": -0.75
+        "2026": 0.0,
+        "2027": -1.18
       },
       "last_event": "DOWN 2026-10-23",
       "basis": "0 up / 1 down revision events, 90d, FY26,27",
@@ -11730,19 +11763,19 @@ window.FUND_SENT_DATA = {
     },
     "SHA0": {
       "code": "SHA0",
-      "as_of": "2026-12-11",
+      "as_of": "2026-12-19",
       "window_days": 90,
       "periods": [
         "2026",
         "2027"
       ],
-      "gap_days": 11,
+      "gap_days": 7,
       "last_change": "2026-12-11",
       "last_sig_rev": "2026-12-11",
       "last_report": "2026-11-03",
       "analyst": {
         "code": "SHA0",
-        "as_of": "2026-12-11",
+        "as_of": "2026-12-19",
         "window_days": 90,
         "bias": "INSUFFICIENT",
         "event_count": 0,
@@ -11807,18 +11840,18 @@ window.FUND_SENT_DATA = {
         "SEVERE_CUT"
       ],
       "ups": 0,
-      "downs": 3,
+      "downs": 2,
       "lean": "DOWN",
       "drift": {
-        "2026": -55.26,
-        "2027": -19.7
+        "2026": -45.16,
+        "2027": -11.67
       },
       "market": {
-        "2026": -0.14,
-        "2027": -0.75
+        "2026": 0.0,
+        "2027": -1.18
       },
       "last_event": "DOWN 2026-12-11",
-      "basis": "0 up / 3 down revision events, 90d, FY26,27",
+      "basis": "0 up / 2 down revision events, 90d, FY26,27",
       "sector_key": "automobile",
       "subsector_key": "auto_parts_equipment",
       "sector": "Automobile",
@@ -11826,7 +11859,7 @@ window.FUND_SENT_DATA = {
       "tech_state": "PAUSE",
       "tech_family": "PAUSE",
       "tech_state_date": "2026-12-10",
-      "tech_confidence": 0.55,
+      "tech_confidence": 0.57,
       "price_reading": "Pause may resolve down",
       "lead_lag": {
         "timing": "SYNCHRONOUS",
@@ -11838,19 +11871,19 @@ window.FUND_SENT_DATA = {
     },
     "TKMS": {
       "code": "TKMS",
-      "as_of": "2026-12-11",
+      "as_of": "2026-12-19",
       "window_days": 90,
       "periods": [
         "2026",
         "2027"
       ],
-      "gap_days": 11,
+      "gap_days": 7,
       "last_change": "2026-12-11",
       "last_sig_rev": "2026-10-30",
       "last_report": "2026-12-07",
       "analyst": {
         "code": "TKMS",
-        "as_of": "2026-12-11",
+        "as_of": "2026-12-19",
         "window_days": 90,
         "bias": "POSITIVE",
         "event_count": 1,
@@ -11908,36 +11941,35 @@ window.FUND_SENT_DATA = {
         },
         "summary": "Reaction after 26Q4 (2026-12-07): DOWN (0 UP / 1 DOWN across 1 periods)"
       },
-      "direction": "STABLE",
-      "base_direction": "STABLE",
-      "stance": "SUPPORTIVE",
-      "stance_reading": "Recommendation support without meaningful EPS revisions",
+      "direction": "GROWTH_SLOWING",
+      "base_direction": "DETERIORATING",
+      "stance": "CONFLICT",
+      "stance_reading": "Growth intact but slowing while analysts remain bullish",
       "flags": [
-        "CONFLICT",
         "POST_REPORT_EARLY"
       ],
-      "ups": 1,
+      "ups": 0,
       "downs": 2,
-      "lean": "FLAT",
+      "lean": "DOWN",
       "drift": {
-        "2026": -2.97,
-        "2027": 1.17
+        "2026": -6.22,
+        "2027": -3.36
       },
       "market": {
-        "2026": -0.14,
-        "2027": -0.75
+        "2026": 0.0,
+        "2027": -1.18
       },
       "last_event": "DOWN 2026-10-30",
-      "basis": "1 up / 2 down revision events, 90d, FY26,27",
+      "basis": "0 up / 2 down revision events, 90d, FY26,27",
       "sector_key": "industrial",
       "subsector_key": "heavy_machinery",
       "sector": "Industrial",
       "subsector": "Heavy Machinery",
-      "tech_state": "PULLBACK",
-      "tech_family": "PAUSE",
+      "tech_state": "CONTINUATION",
+      "tech_family": "UP",
       "tech_state_date": "2026-12-07",
-      "tech_confidence": 0.87,
-      "price_reading": "Healthy pause",
+      "tech_confidence": 0.83,
+      "price_reading": "Verify, mixed fundamentals",
       "lead_lag": {
         "timing": "FUNDAMENTALS_LEAD",
         "delta_days": -38,
@@ -11948,19 +11980,19 @@ window.FUND_SENT_DATA = {
     },
     "TLX": {
       "code": "TLX",
-      "as_of": "2026-12-11",
+      "as_of": "2026-12-19",
       "window_days": 90,
       "periods": [
         "2026",
         "2027"
       ],
-      "gap_days": 11,
-      "last_change": "2026-12-04",
+      "gap_days": 7,
+      "last_change": "2026-12-18",
       "last_sig_rev": "2025-11-14",
       "last_report": "2026-11-12",
       "analyst": {
         "code": "TLX",
-        "as_of": "2026-12-11",
+        "as_of": "2026-12-19",
         "window_days": 90,
         "bias": "POSITIVE",
         "event_count": 2,
@@ -11983,16 +12015,16 @@ window.FUND_SENT_DATA = {
         "summary": "POSITIVE (2 BUY / 0 HOLD / 0 SELL across 2 banks, 90d)"
       },
       "growth": {
-        "growth_pct": 6.54,
-        "growth_step": 0.73,
+        "growth_pct": 6.98,
+        "growth_step": 0.78,
         "is_growing": true,
         "growth_ok": true,
         "p_base": "2026",
         "p_next": "2027",
         "base_eps": 11.17,
-        "next_eps": 11.9,
+        "next_eps": 11.95,
         "zero_guard": false,
-        "summary": "FY27/FY26 growth: +6.5% (11.17 -> 11.90 EUR)"
+        "summary": "FY27/FY26 growth: +7.0% (11.17 -> 11.95 EUR)"
       },
       "consensus": {
         "reaction": "UP",
@@ -12017,9 +12049,9 @@ window.FUND_SENT_DATA = {
           },
           "2027": {
             "pre": 11.65,
-            "post": 11.9,
-            "delta": 0.25,
-            "pct": 2.15,
+            "post": 11.95,
+            "delta": 0.3,
+            "pct": 2.58,
             "direction": "UP"
           }
         },
@@ -12034,12 +12066,12 @@ window.FUND_SENT_DATA = {
       "downs": 0,
       "lean": "UP",
       "drift": {
-        "2026": 2.29,
-        "2027": 4.2
+        "2026": 0.81,
+        "2027": 3.02
       },
       "market": {
-        "2026": -0.14,
-        "2027": -0.75
+        "2026": 0.0,
+        "2027": -1.18
       },
       "last_event": null,
       "basis": "0 up / 0 down revision events, 90d, FY26,27",
@@ -12057,24 +12089,24 @@ window.FUND_SENT_DATA = {
         "delta_days": null,
         "eps_date": "2025-11-14",
         "tech_date": "2026-10-16",
-        "summary": "last revision was 392d ago (> 90d)"
+        "summary": "last revision was 400d ago (> 90d)"
       }
     },
     "8TRA": {
       "code": "8TRA",
-      "as_of": "2026-12-11",
+      "as_of": "2026-12-19",
       "window_days": 90,
       "periods": [
         "2026",
         "2027"
       ],
-      "gap_days": 11,
-      "last_change": "2026-12-11",
+      "gap_days": 7,
+      "last_change": "2026-12-18",
       "last_sig_rev": "2026-12-11",
       "last_report": "2026-10-28",
       "analyst": {
         "code": "8TRA",
-        "as_of": "2026-12-11",
+        "as_of": "2026-12-19",
         "window_days": 90,
         "bias": "POSITIVE",
         "event_count": 1,
@@ -12097,16 +12129,16 @@ window.FUND_SENT_DATA = {
         "summary": "POSITIVE (1 BUY / 0 HOLD / 0 SELL across 1 banks, 90d)"
       },
       "growth": {
-        "growth_pct": 0.17,
-        "growth_step": 0.01,
-        "is_growing": true,
+        "growth_pct": -1.2,
+        "growth_step": -0.07,
+        "is_growing": false,
         "growth_ok": false,
         "p_base": "2026",
         "p_next": "2027",
-        "base_eps": 5.77,
-        "next_eps": 5.78,
+        "base_eps": 5.84,
+        "next_eps": 5.77,
         "zero_guard": false,
-        "summary": "FY27/FY26 growth: +0.2% (5.77 -> 5.78 EUR)"
+        "summary": "FY27/FY26 growth: -1.2% (5.84 -> 5.77 EUR)"
       },
       "consensus": {
         "reaction": "MIXED",
@@ -12124,16 +12156,16 @@ window.FUND_SENT_DATA = {
         "details": {
           "2026": {
             "pre": 5.01,
-            "post": 5.77,
-            "delta": 0.76,
-            "pct": 15.17,
+            "post": 5.84,
+            "delta": 0.83,
+            "pct": 16.57,
             "direction": "UP"
           },
           "2027": {
             "pre": 5.94,
-            "post": 5.78,
-            "delta": -0.16,
-            "pct": -2.69,
+            "post": 5.77,
+            "delta": -0.17,
+            "pct": -2.86,
             "direction": "DOWN"
           }
         },
@@ -12144,19 +12176,19 @@ window.FUND_SENT_DATA = {
       "stance": "SUPPORTIVE",
       "stance_reading": "Estimates and recommendations align",
       "flags": [],
-      "ups": 3,
+      "ups": 2,
       "downs": 0,
       "lean": "UP",
       "drift": {
-        "2026": 21.47,
-        "2027": -1.37
+        "2026": 20.16,
+        "2027": -1.54
       },
       "market": {
-        "2026": -0.14,
-        "2027": -0.75
+        "2026": 0.0,
+        "2027": -1.18
       },
       "last_event": "UP 2026-12-11",
-      "basis": "3 up / 0 down revision events, 90d, FY26,27",
+      "basis": "2 up / 0 down revision events, 90d, FY26,27",
       "sector_key": "industrial",
       "subsector_key": "heavy_machinery",
       "sector": "Industrial",
@@ -12164,8 +12196,8 @@ window.FUND_SENT_DATA = {
       "tech_state": "PAUSE",
       "tech_family": "PAUSE",
       "tech_state_date": "2026-12-10",
-      "tech_confidence": 0.54,
-      "price_reading": "Healthy pause",
+      "tech_confidence": 0.0,
+      "price_reading": "Healthy pause [Caution: Negative forward growth -1.2%]",
       "lead_lag": {
         "timing": "SYNCHRONOUS",
         "delta_days": 1,
@@ -12176,19 +12208,19 @@ window.FUND_SENT_DATA = {
     },
     "TUI1": {
       "code": "TUI1",
-      "as_of": "2026-12-11",
+      "as_of": "2026-12-19",
       "window_days": 90,
       "periods": [
         "2026",
         "2027"
       ],
-      "gap_days": 11,
-      "last_change": "2026-12-11",
+      "gap_days": 7,
+      "last_change": "2026-12-18",
       "last_sig_rev": "2026-12-11",
       "last_report": "2026-12-09",
       "analyst": {
         "code": "TUI1",
-        "as_of": "2026-12-11",
+        "as_of": "2026-12-19",
         "window_days": 90,
         "bias": "INSUFFICIENT",
         "event_count": 0,
@@ -12201,16 +12233,16 @@ window.FUND_SENT_DATA = {
         "summary": "no analyst events within 90d"
       },
       "growth": {
-        "growth_pct": 21.36,
-        "growth_step": 0.22,
+        "growth_pct": 20.39,
+        "growth_step": 0.21,
         "is_growing": true,
         "growth_ok": true,
         "p_base": "2026",
         "p_next": "2027",
         "base_eps": 1.03,
-        "next_eps": 1.25,
+        "next_eps": 1.24,
         "zero_guard": false,
-        "summary": "FY27/FY26 growth: +21.4% (1.03 -> 1.25 EUR)"
+        "summary": "FY27/FY26 growth: +20.4% (1.03 -> 1.24 EUR)"
       },
       "consensus": {
         "reaction": "DOWN",
@@ -12228,9 +12260,9 @@ window.FUND_SENT_DATA = {
         "details": {
           "2027": {
             "pre": 1.34,
-            "post": 1.25,
-            "delta": -0.09,
-            "pct": -6.72,
+            "post": 1.24,
+            "delta": -0.1,
+            "pct": -7.46,
             "direction": "DOWN"
           }
         },
@@ -12241,53 +12273,54 @@ window.FUND_SENT_DATA = {
       "stance": "NEUTRAL",
       "stance_reading": "Growth intact, revisions negative; watch",
       "flags": [
+        "WATCH_DOWN",
         "POST_REPORT_EARLY"
       ],
       "ups": 0,
-      "downs": 2,
+      "downs": 1,
       "lean": "DOWN",
       "drift": {
-        "2026": -3.74,
-        "2027": -11.35
+        "2026": 0.98,
+        "2027": -9.49
       },
       "market": {
-        "2026": -0.14,
-        "2027": -0.75
+        "2026": 0.0,
+        "2027": -1.18
       },
       "last_event": "DOWN 2026-12-11",
-      "basis": "0 up / 2 down revision events, 90d, FY26,27",
+      "basis": "0 up / 1 down revision events, 90d, FY26,27",
       "sector_key": "consumer",
       "subsector_key": "leisure",
       "sector": "Consumer",
       "subsector": "Leisure",
-      "tech_state": "PULLBACK",
-      "tech_family": "PAUSE",
-      "tech_state_date": "2026-11-25",
+      "tech_state": "CONTINUATION",
+      "tech_family": "UP",
+      "tech_state_date": "2026-12-14",
       "tech_confidence": 0.0,
       "price_reading": "Technical reading stands alone",
       "lead_lag": {
-        "timing": "PRICE_LEADS",
-        "delta_days": 16,
+        "timing": "SYNCHRONOUS",
+        "delta_days": -3,
         "eps_date": "2026-12-11",
-        "tech_date": "2026-11-25",
-        "summary": "Price leads fundamentals by 16 days"
+        "tech_date": "2026-12-14",
+        "summary": "Contemporaneous (-3d)"
       }
     },
     "WAF": {
       "code": "WAF",
-      "as_of": "2026-12-11",
+      "as_of": "2026-12-19",
       "window_days": 90,
       "periods": [
         "2026",
         "2027"
       ],
-      "gap_days": 11,
-      "last_change": "2026-11-27",
+      "gap_days": 7,
+      "last_change": "2026-12-18",
       "last_sig_rev": "2026-11-20",
       "last_report": "2026-10-11",
       "analyst": {
         "code": "WAF",
-        "as_of": "2026-12-11",
+        "as_of": "2026-12-19",
         "window_days": 90,
         "bias": "POSITIVE",
         "event_count": 1,
@@ -12310,16 +12343,16 @@ window.FUND_SENT_DATA = {
         "summary": "POSITIVE (1 BUY / 0 HOLD / 0 SELL across 1 banks, 90d)"
       },
       "growth": {
-        "growth_pct": 39.64,
-        "growth_step": 2.39,
+        "growth_pct": 39.01,
+        "growth_step": 2.36,
         "is_growing": true,
         "growth_ok": true,
         "p_base": "2026",
         "p_next": "2027",
-        "base_eps": -6.03,
-        "next_eps": -3.64,
+        "base_eps": -6.05,
+        "next_eps": -3.69,
         "zero_guard": false,
-        "summary": "FY27/FY26 growth: +39.6% (-6.03 -> -3.64 EUR)"
+        "summary": "FY27/FY26 growth: +39.0% (-6.05 -> -3.69 EUR)"
       },
       "consensus": {
         "reaction": "UP",
@@ -12337,16 +12370,16 @@ window.FUND_SENT_DATA = {
         "details": {
           "2026": {
             "pre": -6.68,
-            "post": -6.03,
-            "delta": 0.65,
-            "pct": 9.73,
+            "post": -6.05,
+            "delta": 0.63,
+            "pct": 9.43,
             "direction": "UP"
           },
           "2027": {
             "pre": -3.8,
-            "post": -3.64,
-            "delta": 0.16,
-            "pct": 4.21,
+            "post": -3.69,
+            "delta": 0.11,
+            "pct": 2.89,
             "direction": "UP"
           }
         },
@@ -12359,51 +12392,51 @@ window.FUND_SENT_DATA = {
       "flags": [
         "CONFLICT"
       ],
-      "ups": 2,
+      "ups": 1,
       "downs": 2,
       "lean": "UP",
       "drift": {
-        "2026": 15.19,
-        "2027": 14.75
+        "2026": 8.05,
+        "2027": 0.81
       },
       "market": {
-        "2026": -0.14,
-        "2027": -0.75
+        "2026": 0.0,
+        "2027": -1.18
       },
       "last_event": "DOWN 2026-11-20",
-      "basis": "2 up / 2 down revision events, 90d, FY26,27",
+      "basis": "1 up / 2 down revision events, 90d, FY26,27",
       "sector_key": "technology",
       "subsector_key": "semiconductors",
       "sector": "Technology",
       "subsector": "Semiconductors",
-      "tech_state": "TRANSITION",
+      "tech_state": "COUNTERTREND",
       "tech_family": "TURNING",
-      "tech_state_date": "2026-10-19",
-      "tech_confidence": 0.4,
+      "tech_state_date": "2026-12-16",
+      "tech_confidence": 0.55,
       "price_reading": "Turn backed by fundamentals",
       "lead_lag": {
-        "timing": "PRICE_LEADS",
-        "delta_days": 32,
+        "timing": "FUNDAMENTALS_LEAD",
+        "delta_days": -26,
         "eps_date": "2026-11-20",
-        "tech_date": "2026-10-19",
-        "summary": "Price leads fundamentals by 32 days"
+        "tech_date": "2026-12-16",
+        "summary": "Fundamentals lead price by 26 days"
       }
     },
     "WCH": {
       "code": "WCH",
-      "as_of": "2026-12-11",
+      "as_of": "2026-12-19",
       "window_days": 90,
       "periods": [
         "2026",
         "2027"
       ],
-      "gap_days": 11,
-      "last_change": "2026-12-11",
-      "last_sig_rev": "2026-12-11",
+      "gap_days": 7,
+      "last_change": "2026-12-18",
+      "last_sig_rev": "2026-12-18",
       "last_report": "2026-10-29",
       "analyst": {
         "code": "WCH",
-        "as_of": "2026-12-11",
+        "as_of": "2026-12-19",
         "window_days": 90,
         "bias": "NEUTRAL",
         "event_count": 2,
@@ -12426,16 +12459,16 @@ window.FUND_SENT_DATA = {
         "summary": "NEUTRAL (1 BUY / 0 HOLD / 1 SELL across 2 banks, 90d)"
       },
       "growth": {
-        "growth_pct": -1.65,
-        "growth_step": -0.04,
+        "growth_pct": -4.96,
+        "growth_step": -0.12,
         "is_growing": false,
         "growth_ok": false,
         "p_base": "2026",
         "p_next": "2027",
         "base_eps": 2.42,
-        "next_eps": 2.38,
+        "next_eps": 2.3,
         "zero_guard": false,
-        "summary": "FY27/FY26 growth: -1.7% (2.42 -> 2.38 EUR)"
+        "summary": "FY27/FY26 growth: -5.0% (2.42 -> 2.30 EUR)"
       },
       "consensus": {
         "reaction": "UP",
@@ -12460,9 +12493,9 @@ window.FUND_SENT_DATA = {
           },
           "2027": {
             "pre": 2.21,
-            "post": 2.38,
-            "delta": 0.17,
-            "pct": 7.69,
+            "post": 2.3,
+            "delta": 0.09,
+            "pct": 4.07,
             "direction": "UP"
           }
         },
@@ -12480,13 +12513,13 @@ window.FUND_SENT_DATA = {
       "lean": "UP",
       "drift": {
         "2026": 28.72,
-        "2027": 0.0
+        "2027": -0.43
       },
       "market": {
-        "2026": -0.14,
-        "2027": -0.75
+        "2026": 0.0,
+        "2027": -1.18
       },
-      "last_event": "DOWN 2026-12-11",
+      "last_event": "DOWN 2026-12-18",
       "basis": "6 up / 4 down revision events, 90d, FY26,27",
       "sector_key": "chemicals",
       "subsector_key": "chemicals_specialty",
@@ -12494,32 +12527,32 @@ window.FUND_SENT_DATA = {
       "subsector": "Chemicals, Specialty",
       "tech_state": "PAUSE",
       "tech_family": "PAUSE",
-      "tech_state_date": "2026-10-21",
-      "tech_confidence": 0.44,
-      "price_reading": "Healthy pause [Caution: Negative forward growth -1.6%]",
+      "tech_state_date": "2026-12-15",
+      "tech_confidence": 0.51,
+      "price_reading": "Healthy pause [Caution: Negative forward growth -5.0%]",
       "lead_lag": {
-        "timing": "PRICE_LEADS",
-        "delta_days": 51,
-        "eps_date": "2026-12-11",
-        "tech_date": "2026-10-21",
-        "summary": "Price leads fundamentals by 51 days"
+        "timing": "SYNCHRONOUS",
+        "delta_days": 3,
+        "eps_date": "2026-12-18",
+        "tech_date": "2026-12-15",
+        "summary": "Contemporaneous (+3d)"
       }
     },
     "RRTL": {
       "code": "RRTL",
-      "as_of": "2026-12-11",
+      "as_of": "2026-12-19",
       "window_days": 90,
       "periods": [
         "2026",
         "2027"
       ],
-      "gap_days": 11,
+      "gap_days": 7,
       "last_change": "2026-11-27",
       "last_sig_rev": "2026-11-20",
       "last_report": "2026-08-11",
       "analyst": {
         "code": "RRTL",
-        "as_of": "2026-12-11",
+        "as_of": "2026-12-19",
         "window_days": 90,
         "bias": "NEUTRAL",
         "event_count": 1,
@@ -12593,50 +12626,50 @@ window.FUND_SENT_DATA = {
         "STALE_REPORT"
       ],
       "ups": 1,
-      "downs": 3,
+      "downs": 2,
       "lean": "DOWN",
       "drift": {
-        "2026": -15.53,
-        "2027": -7.17
+        "2026": -3.88,
+        "2027": -5.23
       },
       "market": {
-        "2026": -0.14,
-        "2027": -0.75
+        "2026": 0.0,
+        "2027": -1.18
       },
       "last_event": "DOWN 2026-11-20",
-      "basis": "1 up / 3 down revision events, 90d, FY26,27",
+      "basis": "1 up / 2 down revision events, 90d, FY26,27",
       "sector_key": "media",
       "subsector_key": "broadcasting",
       "sector": "Media",
       "subsector": "Broadcasting",
       "tech_state": "PAUSE",
       "tech_family": "PAUSE",
-      "tech_state_date": "2026-11-23",
-      "tech_confidence": 0.5,
+      "tech_state_date": "2026-12-14",
+      "tech_confidence": 0.47,
       "price_reading": "Technical reading stands alone",
       "lead_lag": {
-        "timing": "SYNCHRONOUS",
-        "delta_days": -3,
+        "timing": "FUNDAMENTALS_LEAD",
+        "delta_days": -24,
         "eps_date": "2026-11-20",
-        "tech_date": "2026-11-23",
-        "summary": "Contemporaneous (-3d)"
+        "tech_date": "2026-12-14",
+        "summary": "Fundamentals lead price by 24 days"
       }
     },
     "AT1": {
       "code": "AT1",
-      "as_of": "2026-12-11",
+      "as_of": "2026-12-19",
       "window_days": 90,
       "periods": [
         "2026",
         "2027"
       ],
-      "gap_days": 11,
+      "gap_days": 7,
       "last_change": "2026-12-04",
       "last_sig_rev": "2026-12-04",
       "last_report": "2026-05-27",
       "analyst": {
         "code": "AT1",
-        "as_of": "2026-12-11",
+        "as_of": "2026-12-19",
         "window_days": 90,
         "bias": "POSITIVE",
         "event_count": 4,
@@ -12654,7 +12687,7 @@ window.FUND_SENT_DATA = {
           "ret_w1": null,
           "ret_w2": null,
           "w1_disp": "n/a",
-          "w2_disp": "pending"
+          "w2_disp": "n/a"
         },
         "summary": "POSITIVE (2 BUY / 1 HOLD / 0 SELL across 3 banks, 90d)"
       },
@@ -12668,9 +12701,7 @@ window.FUND_SENT_DATA = {
         "base_eps": 0.33,
         "next_eps": 0.3,
         "zero_guard": false,
-        "summary": "FY27/FY26 growth: -9.1% (0.33 -> 0.30 EUR)",
-        "pre_growth_pct": 14.89,
-        "effective_growth_pct": -9.09
+        "summary": "FY27/FY26 growth: -9.1% (0.33 -> 0.30 EUR)"
       },
       "consensus": {
         "reaction": "DOWN",
@@ -12703,36 +12734,36 @@ window.FUND_SENT_DATA = {
         },
         "summary": "Reaction after 26Q1 (2026-05-27): DOWN (0 UP / 2 DOWN across 2 periods) [STALE]"
       },
-      "direction": "DETERIORATING",
-      "base_direction": "DETERIORATING",
-      "stance": "CONFLICT",
-      "stance_reading": "Conflict: analyst optimism against falling EPS expectations",
+      "direction": "STABLE",
+      "base_direction": "STABLE",
+      "stance": "SUPPORTIVE",
+      "stance_reading": "Recommendation support without meaningful EPS revisions",
       "flags": [
-        "SEVERE_CUT",
+        "WATCH_DOWN",
         "STALE_REPORT"
       ],
       "ups": 0,
-      "downs": 2,
+      "downs": 1,
       "lean": "DOWN",
       "drift": {
-        "2026": -8.33,
-        "2027": -33.33
+        "2026": 3.13,
+        "2027": -21.05
       },
       "market": {
-        "2026": -0.14,
-        "2027": -0.75
+        "2026": 0.0,
+        "2027": -1.18
       },
       "last_event": "FLAT 2026-12-04",
-      "basis": "0 up / 2 down revision events, 90d, FY26,27",
+      "basis": "0 up / 1 down revision events, 90d, FY26,27",
       "sector_key": "financial_services",
       "subsector_key": "real_estate",
       "sector": "Financial Services",
       "subsector": "Real Estate",
-      "tech_state": "PULLBACK",
-      "tech_family": "PAUSE",
+      "tech_state": "CONTINUATION",
+      "tech_family": "UP",
       "tech_state_date": "2026-11-02",
-      "tech_confidence": 0.8,
-      "price_reading": "Unresolved, wait [Caution: Negative forward growth -9.1%]",
+      "tech_confidence": 0.73,
+      "price_reading": "Confirmed strength [Caution: Negative forward growth -9.1%]",
       "lead_lag": {
         "timing": "PRICE_LEADS",
         "delta_days": 32,
@@ -12743,19 +12774,19 @@ window.FUND_SENT_DATA = {
     },
     "KTN": {
       "code": "KTN",
-      "as_of": "2026-12-11",
+      "as_of": "2026-12-19",
       "window_days": 90,
       "periods": [
         "2026",
         "2027"
       ],
-      "gap_days": 11,
+      "gap_days": 7,
       "last_change": "2026-11-11",
       "last_sig_rev": "2026-11-09",
       "last_report": "2026-11-05",
       "analyst": {
         "code": "KTN",
-        "as_of": "2026-12-11",
+        "as_of": "2026-12-19",
         "window_days": 90,
         "bias": "INSUFFICIENT",
         "event_count": 0,
@@ -12826,8 +12857,8 @@ window.FUND_SENT_DATA = {
         "2027": -0.99
       },
       "market": {
-        "2026": -0.14,
-        "2027": -0.75
+        "2026": 0.0,
+        "2027": -1.18
       },
       "last_event": "DOWN 2026-11-09",
       "basis": "1 up / 1 down revision events, 90d, FY26,27",
@@ -12835,34 +12866,34 @@ window.FUND_SENT_DATA = {
       "subsector_key": "it_services",
       "sector": "Software",
       "subsector": "IT-Services",
-      "tech_state": "TRANSITION",
-      "tech_family": "TURNING",
-      "tech_state_date": "2026-10-21",
-      "tech_confidence": 0.52,
+      "tech_state": "PAUSE",
+      "tech_family": "PAUSE",
+      "tech_state_date": "2026-12-11",
+      "tech_confidence": 0.58,
       "price_reading": "Technical reading stands alone",
       "lead_lag": {
-        "timing": "PRICE_LEADS",
-        "delta_days": 19,
+        "timing": "FUNDAMENTALS_LEAD",
+        "delta_days": -32,
         "eps_date": "2026-11-09",
-        "tech_date": "2026-10-21",
-        "summary": "Price leads fundamentals by 19 days"
+        "tech_date": "2026-12-11",
+        "summary": "Fundamentals lead price by 32 days"
       }
     },
     "1AST": {
       "code": "1AST",
-      "as_of": "2026-12-11",
+      "as_of": "2026-12-19",
       "window_days": 90,
       "periods": [
         "2026",
         "2027"
       ],
-      "gap_days": 11,
+      "gap_days": 7,
       "last_change": "2026-11-20",
       "last_sig_rev": "2026-11-20",
       "last_report": "2026-11-17",
       "analyst": {
         "code": "1AST",
-        "as_of": "2026-12-11",
+        "as_of": "2026-12-19",
         "window_days": 90,
         "bias": "INSUFFICIENT",
         "event_count": 0,
@@ -12925,51 +12956,51 @@ window.FUND_SENT_DATA = {
         "CONFLICT",
         "POST_REPORT_EARLY"
       ],
-      "ups": 4,
+      "ups": 3,
       "downs": 2,
       "lean": "UP",
       "drift": {
-        "2026": 9.91,
+        "2026": 6.55,
         "2027": -0.97
       },
       "market": {
-        "2026": -0.14,
-        "2027": -0.75
+        "2026": 0.0,
+        "2027": -1.18
       },
       "last_event": "UP 2026-11-20",
-      "basis": "4 up / 2 down revision events, 90d, FY26,27",
+      "basis": "3 up / 2 down revision events, 90d, FY26,27",
       "sector_key": "industrial",
       "subsector_key": "advanced_industrial_equipment",
       "sector": "Industrial",
       "subsector": "Advanced Industrial Equipment",
-      "tech_state": "PAUSE",
-      "tech_family": "PAUSE",
-      "tech_state_date": "2026-10-13",
-      "tech_confidence": 0.44,
+      "tech_state": "TRANSITION",
+      "tech_family": "TURNING",
+      "tech_state_date": "2026-12-11",
+      "tech_confidence": 0.54,
       "price_reading": "Technical reading stands alone",
       "lead_lag": {
-        "timing": "PRICE_LEADS",
-        "delta_days": 38,
+        "timing": "FUNDAMENTALS_LEAD",
+        "delta_days": -21,
         "eps_date": "2026-11-20",
-        "tech_date": "2026-10-13",
-        "summary": "Price leads fundamentals by 38 days"
+        "tech_date": "2026-12-11",
+        "summary": "Fundamentals lead price by 21 days"
       }
     },
     "SLYG": {
       "code": "SLYG",
-      "as_of": "2026-12-11",
+      "as_of": "2026-12-19",
       "window_days": 90,
       "periods": [
         "2026",
         "2027"
       ],
-      "gap_days": 11,
+      "gap_days": 7,
       "last_change": "2026-12-11",
       "last_sig_rev": "2026-12-11",
       "last_report": "2026-01-11",
       "analyst": {
         "code": "SLYG",
-        "as_of": "2026-12-11",
+        "as_of": "2026-12-19",
         "window_days": 90,
         "bias": "INSUFFICIENT",
         "event_count": 0,
@@ -13025,8 +13056,8 @@ window.FUND_SENT_DATA = {
         "2027": 0.0
       },
       "market": {
-        "2026": -0.14,
-        "2027": -0.75
+        "2026": 0.0,
+        "2027": -1.18
       },
       "last_event": "DOWN 2026-12-11",
       "basis": "0 up / 1 down revision events, 90d, FY26,27",
@@ -13034,8 +13065,8 @@ window.FUND_SENT_DATA = {
       "subsector_key": "communications_technology",
       "sector": "Technology",
       "subsector": "Communications Technology",
-      "tech_state": "CONTINUATION",
-      "tech_family": "UP",
+      "tech_state": "PULLBACK",
+      "tech_family": "PAUSE",
       "tech_state_date": "2026-11-24",
       "tech_confidence": 0.0,
       "price_reading": "Technical reading stands alone",
@@ -13049,19 +13080,19 @@ window.FUND_SENT_DATA = {
     },
     "BSL": {
       "code": "BSL",
-      "as_of": "2026-12-11",
+      "as_of": "2026-12-19",
       "window_days": 90,
       "periods": [
         "2026",
         "2027"
       ],
-      "gap_days": 11,
+      "gap_days": 7,
       "last_change": "2026-11-09",
       "last_sig_rev": "2026-11-09",
       "last_report": "2026-03-31",
       "analyst": {
         "code": "BSL",
-        "as_of": "2026-12-11",
+        "as_of": "2026-12-19",
         "window_days": 90,
         "bias": "POSITIVE",
         "event_count": 1,
@@ -13142,8 +13173,8 @@ window.FUND_SENT_DATA = {
         "2027": 10.34
       },
       "market": {
-        "2026": -0.14,
-        "2027": -0.75
+        "2026": 0.0,
+        "2027": -1.18
       },
       "last_event": "UP 2026-11-09",
       "basis": "1 up / 0 down revision events, 90d, FY26,27",
@@ -13151,33 +13182,33 @@ window.FUND_SENT_DATA = {
       "subsector_key": "advanced_industrial_equipment",
       "sector": "Industrial",
       "subsector": "Advanced Industrial Equipment",
-      "tech_state": "PAUSE",
+      "tech_state": "PULLBACK",
       "tech_family": "PAUSE",
-      "tech_state_date": "2026-11-26",
-      "tech_confidence": 0.48,
+      "tech_state_date": "2026-12-14",
+      "tech_confidence": 0.0,
       "price_reading": "Healthy pause [Caution: Negative forward growth -4.5%]",
       "lead_lag": {
         "timing": "FUNDAMENTALS_LEAD",
-        "delta_days": -17,
+        "delta_days": -35,
         "eps_date": "2026-11-09",
-        "tech_date": "2026-11-26",
-        "summary": "Fundamentals lead price by 17 days"
+        "tech_date": "2026-12-14",
+        "summary": "Fundamentals lead price by 35 days"
       }
     },
     "ADV": {
       "code": "ADV",
-      "as_of": "2026-12-11",
+      "as_of": "2026-12-19",
       "window_days": 90,
       "periods": [
         "2026"
       ],
-      "gap_days": 11,
+      "gap_days": 7,
       "last_change": "2024-11-10",
       "last_sig_rev": "2024-11-10",
       "last_report": "2024-02-27",
       "analyst": {
         "code": "ADV",
-        "as_of": "2026-12-11",
+        "as_of": "2026-12-19",
         "window_days": 90,
         "bias": "INSUFFICIENT",
         "event_count": 0,
@@ -13238,7 +13269,7 @@ window.FUND_SENT_DATA = {
         "2026": 0.0
       },
       "market": {
-        "2026": -0.14
+        "2026": 0.0
       },
       "last_event": null,
       "basis": "0 up / 0 down revision events, 90d, FY26",
@@ -13256,24 +13287,24 @@ window.FUND_SENT_DATA = {
         "delta_days": null,
         "eps_date": "2024-11-10",
         "tech_date": "2026-12-09",
-        "summary": "last revision was 761d ago (> 90d)"
+        "summary": "last revision was 769d ago (> 90d)"
       }
     },
     "AOF": {
       "code": "AOF",
-      "as_of": "2026-12-11",
+      "as_of": "2026-12-19",
       "window_days": 90,
       "periods": [
         "2026",
         "2027"
       ],
-      "gap_days": 11,
+      "gap_days": 7,
       "last_change": "2026-11-13",
       "last_sig_rev": "2026-10-30",
       "last_report": "2026-07-24",
       "analyst": {
         "code": "AOF",
-        "as_of": "2026-12-11",
+        "as_of": "2026-12-19",
         "window_days": 90,
         "bias": "POSITIVE",
         "event_count": 4,
@@ -13354,8 +13385,8 @@ window.FUND_SENT_DATA = {
         "2027": 1.6
       },
       "market": {
-        "2026": -0.14,
-        "2027": -0.75
+        "2026": 0.0,
+        "2027": -1.18
       },
       "last_event": "UP 2026-10-30",
       "basis": "1 up / 0 down revision events, 90d, FY26,27",
@@ -13378,19 +13409,19 @@ window.FUND_SENT_DATA = {
     },
     "EKT": {
       "code": "EKT",
-      "as_of": "2026-12-11",
+      "as_of": "2026-12-19",
       "window_days": 90,
       "periods": [
         "2026",
         "2027"
       ],
-      "gap_days": 11,
+      "gap_days": 7,
       "last_change": "2026-11-27",
       "last_sig_rev": "2026-11-27",
       "last_report": "2026-07-12",
       "analyst": {
         "code": "EKT",
-        "as_of": "2026-12-11",
+        "as_of": "2026-12-19",
         "window_days": 90,
         "bias": "POSITIVE",
         "event_count": 2,
@@ -13471,8 +13502,8 @@ window.FUND_SENT_DATA = {
         "2027": -3.26
       },
       "market": {
-        "2026": -0.14,
-        "2027": -0.75
+        "2026": 0.0,
+        "2027": -1.18
       },
       "last_event": "UP 2026-11-27",
       "basis": "1 up / 1 down revision events, 90d, FY26,27",
@@ -13480,106 +13511,116 @@ window.FUND_SENT_DATA = {
       "subsector_key": "renewable_energies",
       "sector": "Industrial",
       "subsector": "Renewable Energies",
-      "tech_state": "BASING",
+      "tech_state": "COUNTERTREND",
       "tech_family": "TURNING",
-      "tech_state_date": "2026-11-18",
-      "tech_confidence": 0.54,
+      "tech_state_date": "2026-12-15",
+      "tech_confidence": 0.71,
       "price_reading": "Turn backed by fundamentals",
       "lead_lag": {
-        "timing": "PRICE_LEADS",
-        "delta_days": 9,
+        "timing": "FUNDAMENTALS_LEAD",
+        "delta_days": -18,
         "eps_date": "2026-11-27",
-        "tech_date": "2026-11-18",
-        "summary": "Price leads fundamentals by 9 days"
+        "tech_date": "2026-12-15",
+        "summary": "Fundamentals lead price by 18 days"
       }
     },
     "AFX": {
       "code": "AFX",
-      "as_of": "2026-12-11",
+      "as_of": "2026-12-19",
       "window_days": 90,
       "periods": [
         "2026",
         "2027"
       ],
-      "gap_days": 11,
-      "last_change": "2026-12-11",
+      "gap_days": 7,
+      "last_change": "2026-12-18",
       "last_sig_rev": "2026-12-11",
-      "last_report": "2026-05-12",
+      "last_report": "2026-12-10",
       "analyst": {
         "code": "AFX",
-        "as_of": "2026-12-11",
+        "as_of": "2026-12-19",
         "window_days": 90,
-        "bias": "INSUFFICIENT",
-        "event_count": 0,
+        "bias": "NEGATIVE",
+        "event_count": 1,
         "buy_count": 0,
         "hold_count": 0,
-        "sell_count": 0,
-        "distinct_banks": 0,
+        "sell_count": 1,
+        "distinct_banks": 1,
         "flags": [],
-        "latest_event": null,
-        "summary": "no analyst events within 90d"
+        "latest_event": {
+          "date": "2026-12-14",
+          "bank": "Bernstein",
+          "bank_short": "Bernstein",
+          "sentiment": "SELL",
+          "headline": "ANALYSE-FLASH: Bernstein senkt Carl Zeiss Meditec auf 'Underperform'",
+          "ret_w1": null,
+          "ret_w2": null,
+          "w1_disp": "pending",
+          "w2_disp": "pending"
+        },
+        "summary": "NEGATIVE (0 BUY / 0 HOLD / 1 SELL across 1 banks, 90d)"
       },
       "growth": {
-        "growth_pct": 7.52,
-        "growth_step": 0.1,
+        "growth_pct": 6.02,
+        "growth_step": 0.08,
         "is_growing": true,
         "growth_ok": true,
         "p_base": "2026",
         "p_next": "2027",
         "base_eps": 1.33,
-        "next_eps": 1.43,
+        "next_eps": 1.41,
         "zero_guard": false,
-        "summary": "FY27/FY26 growth: +7.5% (1.33 -> 1.43 EUR)"
+        "summary": "FY27/FY26 growth: +6.0% (1.33 -> 1.41 EUR)"
       },
       "consensus": {
-        "reaction": "DOWN",
+        "reaction": "MIXED",
         "reaction_breadth": "2/2",
-        "up_periods": 0,
-        "down_periods": 2,
+        "up_periods": 1,
+        "down_periods": 1,
         "flat_periods": 0,
-        "last_report_date": "2026-05-12",
-        "last_report_period": "26H1",
-        "is_stale": true,
+        "last_report_date": "2026-12-10",
+        "last_report_period": "2026",
+        "is_stale": false,
         "periods_analyzed": [
           "2026",
           "2027"
         ],
         "details": {
           "2026": {
-            "pre": 1.49,
+            "pre": 1.29,
             "post": 1.33,
-            "delta": -0.16,
-            "pct": -10.74,
-            "direction": "DOWN"
+            "delta": 0.04,
+            "pct": 3.1,
+            "direction": "UP"
           },
           "2027": {
-            "pre": 1.89,
-            "post": 1.43,
-            "delta": -0.46,
-            "pct": -24.34,
+            "pre": 1.44,
+            "post": 1.41,
+            "delta": -0.03,
+            "pct": -2.08,
             "direction": "DOWN"
           }
         },
-        "summary": "Reaction after 26H1 (2026-05-12): DOWN (0 UP / 2 DOWN across 2 periods) [STALE]"
+        "summary": "Reaction after 2026 (2026-12-10): MIXED (1 UP / 1 DOWN across 2 periods)"
       },
       "direction": "STABLE",
       "base_direction": "STABLE",
-      "stance": "NEUTRAL",
-      "stance_reading": "Quiet, nothing to report",
+      "stance": "PRESSURE",
+      "stance_reading": "Caution without estimate change",
       "flags": [
         "WATCH_UP",
-        "STALE_REPORT"
+        "POST_REPORT_EARLY"
       ],
       "ups": 1,
       "downs": 0,
       "lean": "UP",
       "drift": {
         "2026": 3.1,
-        "2027": -2.05
+        "2027": -3.42
       },
       "market": {
-        "2026": -0.14,
-        "2027": -0.75
+        "2026": 0.0,
+        "2027": -1.18
       },
       "last_event": "UP 2026-12-11",
       "basis": "1 up / 0 down revision events, 90d, FY26,27",
@@ -13589,32 +13630,32 @@ window.FUND_SENT_DATA = {
       "subsector": "Medical Technology",
       "tech_state": "PAUSE",
       "tech_family": "PAUSE",
-      "tech_state_date": "2026-11-13",
-      "tech_confidence": 0.0,
-      "price_reading": "Technical reading stands alone",
+      "tech_state_date": "2026-12-15",
+      "tech_confidence": 0.68,
+      "price_reading": "Pause may resolve down",
       "lead_lag": {
-        "timing": "PRICE_LEADS",
-        "delta_days": 28,
+        "timing": "SYNCHRONOUS",
+        "delta_days": -4,
         "eps_date": "2026-12-11",
-        "tech_date": "2026-11-13",
-        "summary": "Price leads fundamentals by 28 days"
+        "tech_date": "2026-12-15",
+        "summary": "Contemporaneous (-4d)"
       }
     },
     "CWC": {
       "code": "CWC",
-      "as_of": "2026-12-11",
+      "as_of": "2026-12-19",
       "window_days": 90,
       "periods": [
         "2026",
         "2027"
       ],
-      "gap_days": 11,
+      "gap_days": 7,
       "last_change": "2026-11-20",
       "last_sig_rev": "2026-11-20",
       "last_report": "2026-03-26",
       "analyst": {
         "code": "CWC",
-        "as_of": "2026-12-11",
+        "as_of": "2026-12-19",
         "window_days": 90,
         "bias": "POSITIVE",
         "event_count": 1,
@@ -13679,36 +13720,35 @@ window.FUND_SENT_DATA = {
         },
         "summary": "Reaction after 2025 (2026-03-26): MIXED (1 UP / 1 DOWN across 2 periods) [STALE]"
       },
-      "direction": "STABLE",
-      "base_direction": "STABLE",
-      "stance": "SUPPORTIVE",
-      "stance_reading": "Recommendation support without meaningful EPS revisions",
+      "direction": "DETERIORATING",
+      "base_direction": "DETERIORATING",
+      "stance": "CONFLICT",
+      "stance_reading": "Conflict: analyst optimism against falling EPS expectations",
       "flags": [
-        "CONFLICT",
         "STALE_REPORT"
       ],
-      "ups": 1,
+      "ups": 0,
       "downs": 2,
-      "lean": "FLAT",
+      "lean": "DOWN",
       "drift": {
-        "2026": 0.76,
+        "2026": -6.63,
         "2027": -1.12
       },
       "market": {
-        "2026": -0.14,
-        "2027": -0.75
+        "2026": 0.0,
+        "2027": -1.18
       },
       "last_event": "DOWN 2026-11-20",
-      "basis": "1 up / 2 down revision events, 90d, FY26,27",
+      "basis": "0 up / 2 down revision events, 90d, FY26,27",
       "sector_key": "consumer",
       "subsector_key": "leisure",
       "sector": "Consumer",
       "subsector": "Leisure",
-      "tech_state": "PAUSE",
+      "tech_state": "PULLBACK",
       "tech_family": "PAUSE",
       "tech_state_date": "2026-12-10",
       "tech_confidence": 0.0,
-      "price_reading": "Healthy pause [Caution: Negative forward growth -7.8%]",
+      "price_reading": "Unresolved, wait [Caution: Negative forward growth -7.8%]",
       "lead_lag": {
         "timing": "FUNDAMENTALS_LEAD",
         "delta_days": -20,
@@ -13719,19 +13759,19 @@ window.FUND_SENT_DATA = {
     },
     "COK": {
       "code": "COK",
-      "as_of": "2026-12-11",
+      "as_of": "2026-12-19",
       "window_days": 90,
       "periods": [
         "2026",
         "2027"
       ],
-      "gap_days": 11,
+      "gap_days": 7,
       "last_change": "2026-12-11",
       "last_sig_rev": "2026-09-08",
       "last_report": "2026-11-12",
       "analyst": {
         "code": "COK",
-        "as_of": "2026-12-11",
+        "as_of": "2026-12-19",
         "window_days": 90,
         "bias": "POSITIVE",
         "event_count": 2,
@@ -13809,8 +13849,8 @@ window.FUND_SENT_DATA = {
         "2027": -1.4
       },
       "market": {
-        "2026": -0.14,
-        "2027": -0.75
+        "2026": 0.0,
+        "2027": -1.18
       },
       "last_event": null,
       "basis": "0 up / 0 down revision events, 90d, FY26,27",
@@ -13821,31 +13861,31 @@ window.FUND_SENT_DATA = {
       "tech_state": "PAUSE",
       "tech_family": "PAUSE",
       "tech_state_date": "2026-10-29",
-      "tech_confidence": 0.36,
+      "tech_confidence": 0.56,
       "price_reading": "Healthy pause",
       "lead_lag": {
         "timing": "STALE_REVISION",
         "delta_days": null,
         "eps_date": "2026-09-08",
         "tech_date": "2026-10-29",
-        "summary": "last revision was 94d ago (> 90d)"
+        "summary": "last revision was 102d ago (> 90d)"
       }
     },
     "HYQ": {
       "code": "HYQ",
-      "as_of": "2026-12-11",
+      "as_of": "2026-12-19",
       "window_days": 90,
       "periods": [
         "2026",
         "2027"
       ],
-      "gap_days": 11,
+      "gap_days": 7,
       "last_change": "2026-11-27",
       "last_sig_rev": "2026-11-27",
       "last_report": "2026-03-30",
       "analyst": {
         "code": "HYQ",
-        "as_of": "2026-12-11",
+        "as_of": "2026-12-19",
         "window_days": 90,
         "bias": "INSUFFICIENT",
         "event_count": 0,
@@ -13917,8 +13957,8 @@ window.FUND_SENT_DATA = {
         "2027": -15.53
       },
       "market": {
-        "2026": -0.14,
-        "2027": -0.75
+        "2026": 0.0,
+        "2027": -1.18
       },
       "last_event": "DOWN 2026-11-27",
       "basis": "0 up / 4 down revision events, 90d, FY26,27",
@@ -13926,34 +13966,34 @@ window.FUND_SENT_DATA = {
       "subsector_key": "diversified_financial",
       "sector": "Financial Services",
       "subsector": "Diversified Financial",
-      "tech_state": "COUNTERTREND",
-      "tech_family": "TURNING",
-      "tech_state_date": "2026-11-27",
-      "tech_confidence": 0.64,
+      "tech_state": "CONTINUATION",
+      "tech_family": "UP",
+      "tech_state_date": "2026-12-14",
+      "tech_confidence": 0.67,
       "price_reading": "Technical reading stands alone",
       "lead_lag": {
-        "timing": "SYNCHRONOUS",
-        "delta_days": 0,
+        "timing": "FUNDAMENTALS_LEAD",
+        "delta_days": -17,
         "eps_date": "2026-11-27",
-        "tech_date": "2026-11-27",
-        "summary": "Contemporaneous (+0d)"
+        "tech_date": "2026-12-14",
+        "summary": "Fundamentals lead price by 17 days"
       }
     },
     "1U1": {
       "code": "1U1",
-      "as_of": "2026-12-11",
+      "as_of": "2026-12-19",
       "window_days": 90,
       "periods": [
         "2026",
         "2027"
       ],
-      "gap_days": 11,
+      "gap_days": 7,
       "last_change": "2026-12-11",
       "last_sig_rev": "2026-12-04",
       "last_report": "2026-11-12",
       "analyst": {
         "code": "1U1",
-        "as_of": "2026-12-11",
+        "as_of": "2026-12-19",
         "window_days": 90,
         "bias": "NEUTRAL",
         "event_count": 1,
@@ -13971,7 +14011,7 @@ window.FUND_SENT_DATA = {
           "ret_w1": null,
           "ret_w2": null,
           "w1_disp": "n/a",
-          "w2_disp": "pending"
+          "w2_disp": "n/a"
         },
         "summary": "NEUTRAL (0 BUY / 1 HOLD / 0 SELL across 1 banks, 90d)"
       },
@@ -14028,50 +14068,50 @@ window.FUND_SENT_DATA = {
         "CONFLICT"
       ],
       "ups": 1,
-      "downs": 7,
+      "downs": 6,
       "lean": "DOWN",
       "drift": {
-        "2026": -40.86,
-        "2027": -18.42
+        "2026": -34.52,
+        "2027": -10.58
       },
       "market": {
-        "2026": -0.14,
-        "2027": -0.75
+        "2026": 0.0,
+        "2027": -1.18
       },
       "last_event": "DOWN 2026-12-04",
-      "basis": "1 up / 7 down revision events, 90d, FY26,27",
+      "basis": "1 up / 6 down revision events, 90d, FY26,27",
       "sector_key": "telecommunication",
       "subsector_key": "wireless_communication",
       "sector": "Telecommunication",
       "subsector": "Wireless Communication",
       "tech_state": "PAUSE",
       "tech_family": "PAUSE",
-      "tech_state_date": "2026-10-28",
+      "tech_state_date": "2026-12-16",
       "tech_confidence": 0.0,
       "price_reading": "Technical reading stands alone",
       "lead_lag": {
-        "timing": "PRICE_LEADS",
-        "delta_days": 37,
+        "timing": "FUNDAMENTALS_LEAD",
+        "delta_days": -12,
         "eps_date": "2026-12-04",
-        "tech_date": "2026-10-28",
-        "summary": "Price leads fundamentals by 37 days"
+        "tech_date": "2026-12-16",
+        "summary": "Fundamentals lead price by 12 days"
       }
     },
     "DRW3": {
       "code": "DRW3",
-      "as_of": "2026-12-11",
+      "as_of": "2026-12-19",
       "window_days": 90,
       "periods": [
         "2026",
         "2027"
       ],
-      "gap_days": 11,
+      "gap_days": 7,
       "last_change": "2026-12-11",
       "last_sig_rev": "2026-11-13",
       "last_report": "2026-10-29",
       "analyst": {
         "code": "DRW3",
-        "as_of": "2026-12-11",
+        "as_of": "2026-12-19",
         "window_days": 90,
         "bias": "INSUFFICIENT",
         "event_count": 0,
@@ -14141,8 +14181,8 @@ window.FUND_SENT_DATA = {
         "2027": 5.68
       },
       "market": {
-        "2026": -0.14,
-        "2027": -0.75
+        "2026": 0.0,
+        "2027": -1.18
       },
       "last_event": "UP 2026-11-13",
       "basis": "1 up / 2 down revision events, 90d, FY26,27",
@@ -14165,39 +14205,39 @@ window.FUND_SENT_DATA = {
     },
     "DUE": {
       "code": "DUE",
-      "as_of": "2026-12-11",
+      "as_of": "2026-12-19",
       "window_days": 90,
       "periods": [
         "2026",
         "2027"
       ],
-      "gap_days": 11,
+      "gap_days": 7,
       "last_change": "2026-12-11",
       "last_sig_rev": "2026-12-11",
       "last_report": "2026-11-12",
       "analyst": {
         "code": "DUE",
-        "as_of": "2026-12-11",
+        "as_of": "2026-12-19",
         "window_days": 90,
         "bias": "POSITIVE",
-        "event_count": 2,
+        "event_count": 3,
         "buy_count": 1,
-        "hold_count": 1,
+        "hold_count": 2,
         "sell_count": 0,
-        "distinct_banks": 2,
+        "distinct_banks": 3,
         "flags": [],
         "latest_event": {
-          "date": "2026-11-17",
-          "bank": "Bernstein",
-          "bank_short": "Bernstein",
-          "sentiment": "BUY",
-          "headline": "ANALYSE-FLASH: Bernstein senkt Ziel fuer Duerr auf 30 Euro - 'Outperform'",
-          "ret_w1": 0.3764,
+          "date": "2026-12-17",
+          "bank": "Berenberg",
+          "bank_short": "Berenberg",
+          "sentiment": "HOLD",
+          "headline": "ANALYSE-FLASH: Berenberg senkt Ziel fuer Duerr auf 17 Euro - 'Hold'",
+          "ret_w1": null,
           "ret_w2": null,
-          "w1_disp": "+0.4%",
-          "w2_disp": "n/a"
+          "w1_disp": "pending",
+          "w2_disp": "pending"
         },
-        "summary": "POSITIVE (1 BUY / 1 HOLD / 0 SELL across 2 banks, 90d)"
+        "summary": "POSITIVE (1 BUY / 2 HOLD / 0 SELL across 3 banks, 90d)"
       },
       "growth": {
         "growth_pct": 156.34,
@@ -14260,8 +14300,8 @@ window.FUND_SENT_DATA = {
         "2027": -25.71
       },
       "market": {
-        "2026": -0.14,
-        "2027": -0.75
+        "2026": 0.0,
+        "2027": -1.18
       },
       "last_event": "DOWN 2026-12-11",
       "basis": "1 up / 4 down revision events, 90d, FY26,27",
@@ -14271,32 +14311,32 @@ window.FUND_SENT_DATA = {
       "subsector": "Industrial Machinery",
       "tech_state": "PAUSE",
       "tech_family": "PAUSE",
-      "tech_state_date": "2026-12-09",
-      "tech_confidence": 0.46,
+      "tech_state_date": "2026-12-11",
+      "tech_confidence": 0.55,
       "price_reading": "Unresolved, wait",
       "lead_lag": {
         "timing": "SYNCHRONOUS",
-        "delta_days": 2,
+        "delta_days": 0,
         "eps_date": "2026-12-11",
-        "tech_date": "2026-12-09",
-        "summary": "Contemporaneous (+2d)"
+        "tech_date": "2026-12-11",
+        "summary": "Contemporaneous (+0d)"
       }
     },
     "EUZ": {
       "code": "EUZ",
-      "as_of": "2026-12-11",
+      "as_of": "2026-12-19",
       "window_days": 90,
       "periods": [
         "2026",
         "2027"
       ],
-      "gap_days": 11,
+      "gap_days": 7,
       "last_change": "2026-09-08",
       "last_sig_rev": "2026-03-27",
       "last_report": "2026-03-26",
       "analyst": {
         "code": "EUZ",
-        "as_of": "2026-12-11",
+        "as_of": "2026-12-19",
         "window_days": 90,
         "bias": "POSITIVE",
         "event_count": 2,
@@ -14376,8 +14416,8 @@ window.FUND_SENT_DATA = {
         "2027": 0.0
       },
       "market": {
-        "2026": -0.14,
-        "2027": -0.75
+        "2026": 0.0,
+        "2027": -1.18
       },
       "last_event": null,
       "basis": "0 up / 0 down revision events, 90d, FY26,27",
@@ -14385,34 +14425,34 @@ window.FUND_SENT_DATA = {
       "subsector_key": "medical_technology",
       "sector": "Pharma & Healthcare",
       "subsector": "Medical Technology",
-      "tech_state": "PAUSE",
+      "tech_state": "PULLBACK",
       "tech_family": "PAUSE",
       "tech_state_date": "2026-10-16",
-      "tech_confidence": 0.75,
+      "tech_confidence": 0.82,
       "price_reading": "Healthy pause",
       "lead_lag": {
         "timing": "STALE_REVISION",
         "delta_days": null,
         "eps_date": "2026-03-27",
         "tech_date": "2026-10-16",
-        "summary": "last revision was 259d ago (> 90d)"
+        "summary": "last revision was 267d ago (> 90d)"
       }
     },
     "EVT": {
       "code": "EVT",
-      "as_of": "2026-12-11",
+      "as_of": "2026-12-19",
       "window_days": 90,
       "periods": [
         "2026",
         "2027"
       ],
-      "gap_days": 11,
+      "gap_days": 7,
       "last_change": "2026-11-20",
       "last_sig_rev": "2026-11-12",
       "last_report": "2026-11-05",
       "analyst": {
         "code": "EVT",
-        "as_of": "2026-12-11",
+        "as_of": "2026-12-19",
         "window_days": 90,
         "bias": "NEGATIVE",
         "event_count": 1,
@@ -14495,8 +14535,8 @@ window.FUND_SENT_DATA = {
         "2027": -34.37
       },
       "market": {
-        "2026": -0.14,
-        "2027": -0.75
+        "2026": 0.0,
+        "2027": -1.18
       },
       "last_event": "DOWN 2026-11-12",
       "basis": "1 up / 3 down revision events, 90d, FY26,27",
@@ -14504,11 +14544,11 @@ window.FUND_SENT_DATA = {
       "subsector_key": "biotechnology",
       "sector": "Pharma & Healthcare",
       "subsector": "Biotechnology",
-      "tech_state": "PAUSE",
-      "tech_family": "PAUSE",
+      "tech_state": "COUNTERTREND",
+      "tech_family": "TURNING",
       "tech_state_date": "2026-12-09",
       "tech_confidence": 0.0,
-      "price_reading": "Pause may resolve down",
+      "price_reading": "Rebound without fundamental backing",
       "lead_lag": {
         "timing": "FUNDAMENTALS_LEAD",
         "delta_days": -27,
@@ -14519,19 +14559,19 @@ window.FUND_SENT_DATA = {
     },
     "IXX": {
       "code": "IXX",
-      "as_of": "2026-12-11",
+      "as_of": "2026-12-19",
       "window_days": 90,
       "periods": [
         "2026",
         "2027"
       ],
-      "gap_days": 11,
+      "gap_days": 7,
       "last_change": "2026-11-27",
       "last_sig_rev": "2026-11-27",
       "last_report": "2026-11-12",
       "analyst": {
         "code": "IXX",
-        "as_of": "2026-12-11",
+        "as_of": "2026-12-19",
         "window_days": 90,
         "bias": "INSUFFICIENT",
         "event_count": 0,
@@ -14601,8 +14641,8 @@ window.FUND_SENT_DATA = {
         "2027": -13.53
       },
       "market": {
-        "2026": -0.14,
-        "2027": -0.75
+        "2026": 0.0,
+        "2027": -1.18
       },
       "last_event": "DOWN 2026-11-27",
       "basis": "0 up / 3 down revision events, 90d, FY26,27",
@@ -14625,19 +14665,19 @@ window.FUND_SENT_DATA = {
     },
     "FIE": {
       "code": "FIE",
-      "as_of": "2026-12-11",
+      "as_of": "2026-12-19",
       "window_days": 90,
       "periods": [
         "2026",
         "2027"
       ],
-      "gap_days": 11,
+      "gap_days": 7,
       "last_change": "2026-11-09",
       "last_sig_rev": "2026-09-08",
       "last_report": "2026-07-09",
       "analyst": {
         "code": "FIE",
-        "as_of": "2026-12-11",
+        "as_of": "2026-12-19",
         "window_days": 90,
         "bias": "INSUFFICIENT",
         "event_count": 0,
@@ -14707,8 +14747,8 @@ window.FUND_SENT_DATA = {
         "2027": -1.08
       },
       "market": {
-        "2026": -0.14,
-        "2027": -0.75
+        "2026": 0.0,
+        "2027": -1.18
       },
       "last_event": null,
       "basis": "0 up / 0 down revision events, 90d, FY26,27",
@@ -14719,31 +14759,31 @@ window.FUND_SENT_DATA = {
       "tech_state": "PAUSE",
       "tech_family": "PAUSE",
       "tech_state_date": "2026-12-01",
-      "tech_confidence": 0.58,
+      "tech_confidence": 0.44,
       "price_reading": "Technical reading stands alone",
       "lead_lag": {
         "timing": "STALE_REVISION",
         "delta_days": null,
         "eps_date": "2026-09-08",
         "tech_date": "2026-12-01",
-        "summary": "last revision was 94d ago (> 90d)"
+        "summary": "last revision was 102d ago (> 90d)"
       }
     },
     "GFT": {
       "code": "GFT",
-      "as_of": "2026-12-11",
+      "as_of": "2026-12-19",
       "window_days": 90,
       "periods": [
         "2026",
         "2027"
       ],
-      "gap_days": 11,
+      "gap_days": 7,
       "last_change": "2026-11-20",
       "last_sig_rev": "2026-11-13",
       "last_report": "2026-11-12",
       "analyst": {
         "code": "GFT",
-        "as_of": "2026-12-11",
+        "as_of": "2026-12-19",
         "window_days": 90,
         "bias": "POSITIVE",
         "event_count": 1,
@@ -14824,8 +14864,8 @@ window.FUND_SENT_DATA = {
         "2027": 0.5
       },
       "market": {
-        "2026": -0.14,
-        "2027": -0.75
+        "2026": 0.0,
+        "2027": -1.18
       },
       "last_event": "DOWN 2026-11-13",
       "basis": "0 up / 1 down revision events, 90d, FY26,27",
@@ -14833,10 +14873,10 @@ window.FUND_SENT_DATA = {
       "subsector_key": "it_services",
       "sector": "Software",
       "subsector": "IT-Services",
-      "tech_state": "PAUSE",
+      "tech_state": "PULLBACK",
       "tech_family": "PAUSE",
       "tech_state_date": "2026-12-09",
-      "tech_confidence": 0.68,
+      "tech_confidence": 0.85,
       "price_reading": "Healthy pause",
       "lead_lag": {
         "timing": "FUNDAMENTALS_LEAD",
@@ -14848,19 +14888,19 @@ window.FUND_SENT_DATA = {
     },
     "OHB": {
       "code": "OHB",
-      "as_of": "2026-12-11",
+      "as_of": "2026-12-19",
       "window_days": 90,
       "periods": [
         "2026",
         "2027"
       ],
-      "gap_days": 11,
-      "last_change": "2026-12-11",
-      "last_sig_rev": "2026-11-20",
+      "gap_days": 7,
+      "last_change": "2026-12-18",
+      "last_sig_rev": "2026-12-18",
       "last_report": "2026-11-12",
       "analyst": {
         "code": "OHB",
-        "as_of": "2026-12-11",
+        "as_of": "2026-12-19",
         "window_days": 90,
         "bias": "POSITIVE",
         "event_count": 2,
@@ -14883,23 +14923,23 @@ window.FUND_SENT_DATA = {
         "summary": "POSITIVE (2 BUY / 0 HOLD / 0 SELL across 2 banks, 90d)"
       },
       "growth": {
-        "growth_pct": 65.02,
-        "growth_step": 1.97,
+        "growth_pct": 60.26,
+        "growth_step": 1.88,
         "is_growing": true,
         "growth_ok": true,
         "p_base": "2026",
         "p_next": "2027",
-        "base_eps": 3.03,
+        "base_eps": 3.12,
         "next_eps": 5.0,
         "zero_guard": false,
-        "summary": "FY27/FY26 growth: +65.0% (3.03 -> 5.00 EUR)"
+        "summary": "FY27/FY26 growth: +60.3% (3.12 -> 5.00 EUR)"
       },
       "consensus": {
         "reaction": "DOWN",
-        "reaction_breadth": "2/2",
+        "reaction_breadth": "1/2",
         "up_periods": 0,
-        "down_periods": 2,
-        "flat_periods": 0,
+        "down_periods": 1,
+        "flat_periods": 1,
         "last_report_date": "2026-11-12",
         "last_report_period": "26Q3",
         "is_stale": false,
@@ -14910,10 +14950,10 @@ window.FUND_SENT_DATA = {
         "details": {
           "2026": {
             "pre": 3.14,
-            "post": 3.03,
-            "delta": -0.11,
-            "pct": -3.5,
-            "direction": "DOWN"
+            "post": 3.12,
+            "delta": -0.02,
+            "pct": -0.64,
+            "direction": "FLAT"
           },
           "2027": {
             "pre": 5.09,
@@ -14923,29 +14963,28 @@ window.FUND_SENT_DATA = {
             "direction": "DOWN"
           }
         },
-        "summary": "Reaction after 26Q3 (2026-11-12): DOWN (0 UP / 2 DOWN across 2 periods)"
+        "summary": "Reaction after 26Q3 (2026-11-12): DOWN (0 UP / 1 DOWN across 2 periods)"
       },
       "direction": "STABLE",
       "base_direction": "STABLE",
       "stance": "SUPPORTIVE",
       "stance_reading": "Recommendation support without meaningful EPS revisions",
       "flags": [
-        "WATCH_DOWN",
-        "POST_REPORT_EARLY"
+        "CONFLICT"
       ],
-      "ups": 0,
+      "ups": 1,
       "downs": 1,
       "lean": "FLAT",
       "drift": {
-        "2026": -1.62,
+        "2026": 1.3,
         "2027": -1.38
       },
       "market": {
-        "2026": -0.14,
-        "2027": -0.75
+        "2026": 0.0,
+        "2027": -1.18
       },
-      "last_event": "DOWN 2026-11-20",
-      "basis": "0 up / 1 down revision events, 90d, FY26,27",
+      "last_event": "UP 2026-12-18",
+      "basis": "1 up / 1 down revision events, 90d, FY26,27",
       "sector_key": "technology",
       "subsector_key": "communications_technology",
       "sector": "Technology",
@@ -14956,28 +14995,28 @@ window.FUND_SENT_DATA = {
       "tech_confidence": 0.0,
       "price_reading": "Healthy pause",
       "lead_lag": {
-        "timing": "FUNDAMENTALS_LEAD",
-        "delta_days": -14,
-        "eps_date": "2026-11-20",
+        "timing": "PRICE_LEADS",
+        "delta_days": 14,
+        "eps_date": "2026-12-18",
         "tech_date": "2026-12-04",
-        "summary": "Fundamentals lead price by 14 days"
+        "summary": "Price leads fundamentals by 14 days"
       }
     },
     "HBH": {
       "code": "HBH",
-      "as_of": "2026-12-11",
+      "as_of": "2026-12-19",
       "window_days": 90,
       "periods": [
         "2026",
         "2027"
       ],
-      "gap_days": 11,
+      "gap_days": 7,
       "last_change": "2026-12-11",
       "last_sig_rev": "2026-06-26",
       "last_report": "2026-09-29",
       "analyst": {
         "code": "HBH",
-        "as_of": "2026-12-11",
+        "as_of": "2026-12-19",
         "window_days": 90,
         "bias": "INSUFFICIENT",
         "event_count": 0,
@@ -15041,12 +15080,12 @@ window.FUND_SENT_DATA = {
       "downs": 0,
       "lean": "FLAT",
       "drift": {
-        "2026": 0.65,
-        "2027": -0.1
+        "2026": -0.22,
+        "2027": -1.01
       },
       "market": {
-        "2026": -0.14,
-        "2027": -0.75
+        "2026": 0.0,
+        "2027": -1.18
       },
       "last_event": null,
       "basis": "0 up / 0 down revision events, 90d, FY26,27",
@@ -15054,34 +15093,34 @@ window.FUND_SENT_DATA = {
       "subsector_key": "retail_specialty",
       "sector": "Retail",
       "subsector": "Retail, Specialty",
-      "tech_state": "PULLBACK",
-      "tech_family": "PAUSE",
-      "tech_state_date": "2026-11-27",
-      "tech_confidence": 0.84,
+      "tech_state": "CONTINUATION",
+      "tech_family": "UP",
+      "tech_state_date": "2026-12-16",
+      "tech_confidence": 0.85,
       "price_reading": "Technical reading stands alone",
       "lead_lag": {
         "timing": "STALE_REVISION",
         "delta_days": null,
         "eps_date": "2026-06-26",
-        "tech_date": "2026-11-27",
-        "summary": "last revision was 168d ago (> 90d)"
+        "tech_date": "2026-12-16",
+        "summary": "last revision was 176d ago (> 90d)"
       }
     },
     "INH": {
       "code": "INH",
-      "as_of": "2026-12-11",
+      "as_of": "2026-12-19",
       "window_days": 90,
       "periods": [
         "2026",
         "2027"
       ],
-      "gap_days": 11,
+      "gap_days": 7,
       "last_change": "2026-11-27",
       "last_sig_rev": "2026-11-27",
       "last_report": "2026-11-12",
       "analyst": {
         "code": "INH",
-        "as_of": "2026-12-11",
+        "as_of": "2026-12-19",
         "window_days": 90,
         "bias": "NEUTRAL",
         "event_count": 1,
@@ -15161,8 +15200,8 @@ window.FUND_SENT_DATA = {
         "2027": 2.68
       },
       "market": {
-        "2026": -0.14,
-        "2027": -0.75
+        "2026": 0.0,
+        "2027": -1.18
       },
       "last_event": "UP 2026-11-27",
       "basis": "1 up / 0 down revision events, 90d, FY26,27",
@@ -15170,34 +15209,34 @@ window.FUND_SENT_DATA = {
       "subsector_key": "industrial_diversified",
       "sector": "Industrial",
       "subsector": "Industrial, Diversified",
-      "tech_state": "PAUSE",
-      "tech_family": "PAUSE",
-      "tech_state_date": "2026-10-16",
-      "tech_confidence": 0.56,
+      "tech_state": "DOWNTREND",
+      "tech_family": "DOWN",
+      "tech_state_date": "2026-12-11",
+      "tech_confidence": 0.53,
       "price_reading": "Technical reading stands alone",
       "lead_lag": {
-        "timing": "PRICE_LEADS",
-        "delta_days": 42,
+        "timing": "FUNDAMENTALS_LEAD",
+        "delta_days": -14,
         "eps_date": "2026-11-27",
-        "tech_date": "2026-10-16",
-        "summary": "Price leads fundamentals by 42 days"
+        "tech_date": "2026-12-11",
+        "summary": "Fundamentals lead price by 14 days"
       }
     },
     "JUN3": {
       "code": "JUN3",
-      "as_of": "2026-12-11",
+      "as_of": "2026-12-19",
       "window_days": 90,
       "periods": [
         "2026",
         "2027"
       ],
-      "gap_days": 11,
-      "last_change": "2026-12-11",
+      "gap_days": 7,
+      "last_change": "2026-12-18",
       "last_sig_rev": "2026-10-09",
       "last_report": "2026-03-27",
       "analyst": {
         "code": "JUN3",
-        "as_of": "2026-12-11",
+        "as_of": "2026-12-19",
         "window_days": 90,
         "bias": "NEUTRAL",
         "event_count": 2,
@@ -15220,16 +15259,16 @@ window.FUND_SENT_DATA = {
         "summary": "NEUTRAL (0 BUY / 2 HOLD / 0 SELL across 2 banks, 90d)"
       },
       "growth": {
-        "growth_pct": 22.17,
-        "growth_step": 0.49,
+        "growth_pct": 23.85,
+        "growth_step": 0.52,
         "is_growing": true,
         "growth_ok": true,
         "p_base": "2026",
         "p_next": "2027",
-        "base_eps": 2.21,
+        "base_eps": 2.18,
         "next_eps": 2.7,
         "zero_guard": false,
-        "summary": "FY27/FY26 growth: +22.2% (2.21 -> 2.70 EUR)"
+        "summary": "FY27/FY26 growth: +23.9% (2.18 -> 2.70 EUR)"
       },
       "consensus": {
         "reaction": "DOWN",
@@ -15247,9 +15286,9 @@ window.FUND_SENT_DATA = {
         "details": {
           "2026": {
             "pre": 2.89,
-            "post": 2.21,
-            "delta": -0.68,
-            "pct": -23.53,
+            "post": 2.18,
+            "delta": -0.71,
+            "pct": -24.57,
             "direction": "DOWN"
           },
           "2027": {
@@ -15274,12 +15313,12 @@ window.FUND_SENT_DATA = {
       "downs": 1,
       "lean": "DOWN",
       "drift": {
-        "2026": -2.64,
+        "2026": -3.96,
         "2027": -8.78
       },
       "market": {
-        "2026": -0.14,
-        "2027": -0.75
+        "2026": 0.0,
+        "2027": -1.18
       },
       "last_event": "DOWN 2026-10-09",
       "basis": "0 up / 1 down revision events, 90d, FY26,27",
@@ -15290,7 +15329,7 @@ window.FUND_SENT_DATA = {
       "tech_state": "PAUSE",
       "tech_family": "PAUSE",
       "tech_state_date": "2026-11-24",
-      "tech_confidence": 0.36,
+      "tech_confidence": 0.51,
       "price_reading": "Technical reading stands alone",
       "lead_lag": {
         "timing": "FUNDAMENTALS_LEAD",
@@ -15302,19 +15341,19 @@ window.FUND_SENT_DATA = {
     },
     "KSB3": {
       "code": "KSB3",
-      "as_of": "2026-12-11",
+      "as_of": "2026-12-19",
       "window_days": 90,
       "periods": [
         "2026",
         "2027"
       ],
-      "gap_days": 11,
+      "gap_days": 7,
       "last_change": "2026-12-11",
       "last_sig_rev": "2026-07-25",
       "last_report": "2026-02-03",
       "analyst": {
         "code": "KSB3",
-        "as_of": "2026-12-11",
+        "as_of": "2026-12-19",
         "window_days": 90,
         "bias": "INSUFFICIENT",
         "event_count": 0,
@@ -15384,8 +15423,8 @@ window.FUND_SENT_DATA = {
         "2027": -0.72
       },
       "market": {
-        "2026": -0.14,
-        "2027": -0.75
+        "2026": 0.0,
+        "2027": -1.18
       },
       "last_event": null,
       "basis": "0 up / 0 down revision events, 90d, FY26,27",
@@ -15396,31 +15435,31 @@ window.FUND_SENT_DATA = {
       "tech_state": "PAUSE",
       "tech_family": "PAUSE",
       "tech_state_date": "2026-12-09",
-      "tech_confidence": 0.0,
+      "tech_confidence": 0.53,
       "price_reading": "Technical reading stands alone",
       "lead_lag": {
         "timing": "STALE_REVISION",
         "delta_days": null,
         "eps_date": "2026-07-25",
         "tech_date": "2026-12-09",
-        "summary": "last revision was 139d ago (> 90d)"
+        "summary": "last revision was 147d ago (> 90d)"
       }
     },
     "LPK": {
       "code": "LPK",
-      "as_of": "2026-12-11",
+      "as_of": "2026-12-19",
       "window_days": 90,
       "periods": [
         "2026",
         "2027"
       ],
-      "gap_days": 11,
-      "last_change": "2026-10-30",
-      "last_sig_rev": "2026-10-09",
+      "gap_days": 7,
+      "last_change": "2026-12-18",
+      "last_sig_rev": "2026-12-18",
       "last_report": "2026-10-29",
       "analyst": {
         "code": "LPK",
-        "as_of": "2026-12-11",
+        "as_of": "2026-12-19",
         "window_days": 90,
         "bias": "POSITIVE",
         "event_count": 3,
@@ -15444,21 +15483,23 @@ window.FUND_SENT_DATA = {
       },
       "growth": {
         "growth_pct": 100.0,
-        "growth_step": 0.72,
+        "growth_step": 0.63,
         "is_growing": true,
         "growth_ok": true,
         "p_base": "2026",
         "p_next": "2027",
-        "base_eps": -0.38,
-        "next_eps": 0.34,
+        "base_eps": -0.42,
+        "next_eps": 0.21,
         "zero_guard": true,
-        "summary": "FY27/FY26 growth: +100.0% (-0.38 -> 0.34 EUR) [near-zero guard]"
+        "summary": "FY27/FY26 growth: +100.0% (-0.42 -> 0.21 EUR) [near-zero guard]",
+        "pre_growth_pct": 190.0,
+        "effective_growth_pct": 100.0
       },
       "consensus": {
-        "reaction": "MIXED",
+        "reaction": "DOWN",
         "reaction_breadth": "2/2",
-        "up_periods": 1,
-        "down_periods": 1,
+        "up_periods": 0,
+        "down_periods": 2,
         "flat_periods": 0,
         "last_report_date": "2026-10-29",
         "last_report_period": "26Q3",
@@ -15470,20 +15511,20 @@ window.FUND_SENT_DATA = {
         "details": {
           "2026": {
             "pre": -0.4,
-            "post": -0.38,
-            "delta": 0.02,
-            "pct": 5.0,
-            "direction": "UP"
+            "post": -0.42,
+            "delta": -0.02,
+            "pct": -5.0,
+            "direction": "DOWN"
           },
           "2027": {
             "pre": 0.36,
-            "post": 0.34,
-            "delta": -0.02,
-            "pct": -5.56,
+            "post": 0.21,
+            "delta": -0.15,
+            "pct": -41.67,
             "direction": "DOWN"
           }
         },
-        "summary": "Reaction after 26Q3 (2026-10-29): MIXED (1 UP / 1 DOWN across 2 periods)"
+        "summary": "Reaction after 26Q3 (2026-10-29): DOWN (0 UP / 2 DOWN across 2 periods)"
       },
       "direction": "GROWTH_SLOWING",
       "base_direction": "DETERIORATING",
@@ -15491,50 +15532,50 @@ window.FUND_SENT_DATA = {
       "stance_reading": "Growth intact but slowing while analysts remain bullish",
       "flags": [],
       "ups": 0,
-      "downs": 2,
+      "downs": 3,
       "lean": "DOWN",
       "drift": {
-        "2026": -22.58,
-        "2027": -5.56
+        "2026": -35.48,
+        "2027": -41.67
       },
       "market": {
-        "2026": -0.14,
-        "2027": -0.75
+        "2026": 0.0,
+        "2027": -1.18
       },
-      "last_event": "DOWN 2026-10-09",
-      "basis": "0 up / 2 down revision events, 90d, FY26,27",
+      "last_event": "DOWN 2026-12-18",
+      "basis": "0 up / 3 down revision events, 90d, FY26,27",
       "sector_key": "industrial",
       "subsector_key": "advanced_industrial_equipment",
       "sector": "Industrial",
       "subsector": "Advanced Industrial Equipment",
       "tech_state": "TRANSITION",
       "tech_family": "TURNING",
-      "tech_state_date": "2026-10-16",
-      "tech_confidence": 0.42,
+      "tech_state_date": "2026-12-11",
+      "tech_confidence": 0.54,
       "price_reading": "Turn without clear backing",
       "lead_lag": {
-        "timing": "FUNDAMENTALS_LEAD",
-        "delta_days": -7,
-        "eps_date": "2026-10-09",
-        "tech_date": "2026-10-16",
-        "summary": "Fundamentals lead price by 7 days"
+        "timing": "PRICE_LEADS",
+        "delta_days": 7,
+        "eps_date": "2026-12-18",
+        "tech_date": "2026-12-11",
+        "summary": "Price leads fundamentals by 7 days"
       }
     },
     "MLP": {
       "code": "MLP",
-      "as_of": "2026-12-11",
+      "as_of": "2026-12-19",
       "window_days": 90,
       "periods": [
         "2026",
         "2027"
       ],
-      "gap_days": 11,
+      "gap_days": 7,
       "last_change": "2026-11-20",
       "last_sig_rev": "2026-10-09",
       "last_report": "2026-11-12",
       "analyst": {
         "code": "MLP",
-        "as_of": "2026-12-11",
+        "as_of": "2026-12-19",
         "window_days": 90,
         "bias": "POSITIVE",
         "event_count": 2,
@@ -15614,8 +15655,8 @@ window.FUND_SENT_DATA = {
         "2027": 6.33
       },
       "market": {
-        "2026": -0.14,
-        "2027": -0.75
+        "2026": 0.0,
+        "2027": -1.18
       },
       "last_event": "UP 2026-10-09",
       "basis": "1 up / 0 down revision events, 90d, FY26,27",
@@ -15623,10 +15664,10 @@ window.FUND_SENT_DATA = {
       "subsector_key": "diversified_financial",
       "sector": "Financial Services",
       "subsector": "Diversified Financial",
-      "tech_state": "PAUSE",
+      "tech_state": "PULLBACK",
       "tech_family": "PAUSE",
       "tech_state_date": "2026-11-30",
-      "tech_confidence": 0.61,
+      "tech_confidence": 0.87,
       "price_reading": "Healthy pause",
       "lead_lag": {
         "timing": "FUNDAMENTALS_LEAD",
@@ -15638,19 +15679,19 @@ window.FUND_SENT_DATA = {
     },
     "KWS": {
       "code": "KWS",
-      "as_of": "2026-12-11",
+      "as_of": "2026-12-19",
       "window_days": 90,
       "periods": [
         "2026",
         "2027"
       ],
-      "gap_days": 11,
+      "gap_days": 7,
       "last_change": "2026-11-20",
       "last_sig_rev": "2026-11-20",
       "last_report": "2026-11-11",
       "analyst": {
         "code": "KWS",
-        "as_of": "2026-12-11",
+        "as_of": "2026-12-19",
         "window_days": 90,
         "bias": "POSITIVE",
         "event_count": 1,
@@ -15723,8 +15764,8 @@ window.FUND_SENT_DATA = {
         "2027": -14.26
       },
       "market": {
-        "2026": -0.14,
-        "2027": -0.75
+        "2026": 0.0,
+        "2027": -1.18
       },
       "last_event": "DOWN 2026-11-20",
       "basis": "0 up / 3 down revision events, 90d, FY26,27",
@@ -15735,7 +15776,7 @@ window.FUND_SENT_DATA = {
       "tech_state": "PAUSE",
       "tech_family": "PAUSE",
       "tech_state_date": "2026-09-22",
-      "tech_confidence": 0.45,
+      "tech_confidence": 0.55,
       "price_reading": "Unresolved, wait [Caution: Negative forward growth -11.5%]",
       "lead_lag": {
         "timing": "PRICE_LEADS",
@@ -15747,19 +15788,19 @@ window.FUND_SENT_DATA = {
     },
     "SIX2": {
       "code": "SIX2",
-      "as_of": "2026-12-11",
+      "as_of": "2026-12-19",
       "window_days": 90,
       "periods": [
         "2026",
         "2027"
       ],
-      "gap_days": 11,
-      "last_change": "2026-12-04",
-      "last_sig_rev": "2026-03-17",
+      "gap_days": 7,
+      "last_change": "2026-12-18",
+      "last_sig_rev": "2026-12-18",
       "last_report": "2026-11-12",
       "analyst": {
         "code": "SIX2",
-        "as_of": "2026-12-11",
+        "as_of": "2026-12-19",
         "window_days": 90,
         "bias": "INSUFFICIENT",
         "event_count": 0,
@@ -15772,23 +15813,23 @@ window.FUND_SENT_DATA = {
         "summary": "no analyst events within 90d"
       },
       "growth": {
-        "growth_pct": 8.33,
-        "growth_step": 0.59,
+        "growth_pct": 6.45,
+        "growth_step": 0.48,
         "is_growing": true,
         "growth_ok": true,
         "p_base": "2026",
         "p_next": "2027",
-        "base_eps": 7.08,
-        "next_eps": 7.67,
+        "base_eps": 7.44,
+        "next_eps": 7.92,
         "zero_guard": false,
-        "summary": "FY27/FY26 growth: +8.3% (7.08 -> 7.67 EUR)"
+        "summary": "FY27/FY26 growth: +6.5% (7.44 -> 7.92 EUR)"
       },
       "consensus": {
-        "reaction": "NONE",
-        "reaction_breadth": "0/2",
-        "up_periods": 0,
+        "reaction": "UP",
+        "reaction_breadth": "2/2",
+        "up_periods": 2,
         "down_periods": 0,
-        "flat_periods": 2,
+        "flat_periods": 0,
         "last_report_date": "2026-11-12",
         "last_report_period": "26Q3",
         "is_stale": false,
@@ -15799,39 +15840,41 @@ window.FUND_SENT_DATA = {
         "details": {
           "2026": {
             "pre": 7.1,
-            "post": 7.08,
-            "delta": -0.02,
-            "pct": -0.28,
-            "direction": "FLAT"
+            "post": 7.44,
+            "delta": 0.34,
+            "pct": 4.79,
+            "direction": "UP"
           },
           "2027": {
             "pre": 7.7,
-            "post": 7.67,
-            "delta": -0.03,
-            "pct": -0.39,
-            "direction": "FLAT"
+            "post": 7.92,
+            "delta": 0.22,
+            "pct": 2.86,
+            "direction": "UP"
           }
         },
-        "summary": "Reaction after 26Q3 (2026-11-12): NONE (0 UP / 0 DOWN across 2 periods)"
+        "summary": "Reaction after 26Q3 (2026-11-12): UP (2 UP / 0 DOWN across 2 periods)"
       },
       "direction": "STABLE",
       "base_direction": "STABLE",
       "stance": "NEUTRAL",
       "stance_reading": "Quiet, nothing to report",
-      "flags": [],
-      "ups": 0,
+      "flags": [
+        "WATCH_UP"
+      ],
+      "ups": 1,
       "downs": 0,
       "lean": "UP",
       "drift": {
-        "2026": 2.16,
-        "2027": 0.79
+        "2026": 6.74,
+        "2027": 3.66
       },
       "market": {
-        "2026": -0.14,
-        "2027": -0.75
+        "2026": 0.0,
+        "2027": -1.18
       },
-      "last_event": null,
-      "basis": "0 up / 0 down revision events, 90d, FY26,27",
+      "last_event": "UP 2026-12-18",
+      "basis": "1 up / 0 down revision events, 90d, FY26,27",
       "sector_key": "transportation_logistics",
       "subsector_key": "transportation_services",
       "sector": "Transportation & Logistics",
@@ -15839,31 +15882,31 @@ window.FUND_SENT_DATA = {
       "tech_state": "CONTINUATION",
       "tech_family": "UP",
       "tech_state_date": "2026-12-04",
-      "tech_confidence": 0.72,
+      "tech_confidence": 0.7,
       "price_reading": "Technical reading stands alone",
       "lead_lag": {
-        "timing": "STALE_REVISION",
-        "delta_days": null,
-        "eps_date": "2026-03-17",
+        "timing": "PRICE_LEADS",
+        "delta_days": 14,
+        "eps_date": "2026-12-18",
         "tech_date": "2026-12-04",
-        "summary": "last revision was 269d ago (> 90d)"
+        "summary": "Price leads fundamentals by 14 days"
       }
     },
     "SGL": {
       "code": "SGL",
-      "as_of": "2026-12-11",
+      "as_of": "2026-12-19",
       "window_days": 90,
       "periods": [
         "2026",
         "2027"
       ],
-      "gap_days": 11,
+      "gap_days": 7,
       "last_change": "2026-11-20",
       "last_sig_rev": "2026-11-09",
       "last_report": "2026-03-19",
       "analyst": {
         "code": "SGL",
-        "as_of": "2026-12-11",
+        "as_of": "2026-12-19",
         "window_days": 90,
         "bias": "NEUTRAL",
         "event_count": 2,
@@ -15943,8 +15986,8 @@ window.FUND_SENT_DATA = {
         "2027": 25.0
       },
       "market": {
-        "2026": -0.14,
-        "2027": -0.75
+        "2026": 0.0,
+        "2027": -1.18
       },
       "last_event": "UP 2026-11-09",
       "basis": "2 up / 0 down revision events, 90d, FY26,27",
@@ -15952,34 +15995,34 @@ window.FUND_SENT_DATA = {
       "subsector_key": "chemicals_specialty",
       "sector": "Chemicals",
       "subsector": "Chemicals, Specialty",
-      "tech_state": "PAUSE",
+      "tech_state": "PULLBACK",
       "tech_family": "PAUSE",
-      "tech_state_date": "2026-11-16",
-      "tech_confidence": 0.53,
+      "tech_state_date": "2026-12-14",
+      "tech_confidence": 0.0,
       "price_reading": "Healthy pause",
       "lead_lag": {
         "timing": "FUNDAMENTALS_LEAD",
-        "delta_days": -7,
+        "delta_days": -35,
         "eps_date": "2026-11-09",
-        "tech_date": "2026-11-16",
-        "summary": "Fundamentals lead price by 7 days"
+        "tech_date": "2026-12-14",
+        "summary": "Fundamentals lead price by 35 days"
       }
     },
     "STO3": {
       "code": "STO3",
-      "as_of": "2026-12-11",
+      "as_of": "2026-12-19",
       "window_days": 90,
       "periods": [
         "2026",
         "2027"
       ],
-      "gap_days": 11,
+      "gap_days": 7,
       "last_change": "2026-11-27",
       "last_sig_rev": "2026-11-27",
       "last_report": "2026-01-11",
       "analyst": {
         "code": "STO3",
-        "as_of": "2026-12-11",
+        "as_of": "2026-12-19",
         "window_days": 90,
         "bias": "POSITIVE",
         "event_count": 1,
@@ -16049,31 +16092,31 @@ window.FUND_SENT_DATA = {
       "stance": "SUPPORTIVE",
       "stance_reading": "Recommendation support without meaningful EPS revisions",
       "flags": [
-        "CONFLICT",
+        "WATCH_DOWN",
         "STALE_REPORT"
       ],
-      "ups": 1,
+      "ups": 0,
       "downs": 1,
-      "lean": "MIXED",
+      "lean": "DOWN",
       "drift": {
-        "2026": 5.3,
-        "2027": -25.59
+        "2026": -1.56,
+        "2027": -26.76
       },
       "market": {
-        "2026": -0.14,
-        "2027": -0.75
+        "2026": 0.0,
+        "2027": -1.18
       },
       "last_event": "DOWN 2026-11-27",
-      "basis": "1 up / 1 down revision events, 90d, FY26,27",
+      "basis": "0 up / 1 down revision events, 90d, FY26,27",
       "sector_key": "construction",
       "subsector_key": "building_materials",
       "sector": "Construction",
       "subsector": "Building Materials",
-      "tech_state": "PAUSE",
-      "tech_family": "PAUSE",
+      "tech_state": "TRANSITION",
+      "tech_family": "TURNING",
       "tech_state_date": "2026-11-19",
-      "tech_confidence": 0.0,
-      "price_reading": "Healthy pause",
+      "tech_confidence": 0.45,
+      "price_reading": "Turn backed by fundamentals",
       "lead_lag": {
         "timing": "PRICE_LEADS",
         "delta_days": 8,
@@ -16084,19 +16127,19 @@ window.FUND_SENT_DATA = {
     },
     "YSN": {
       "code": "YSN",
-      "as_of": "2026-12-11",
+      "as_of": "2026-12-19",
       "window_days": 90,
       "periods": [
         "2026",
         "2027"
       ],
-      "gap_days": 11,
+      "gap_days": 7,
       "last_change": "2026-11-20",
       "last_sig_rev": "2026-11-20",
       "last_report": "2026-08-13",
       "analyst": {
         "code": "YSN",
-        "as_of": "2026-12-11",
+        "as_of": "2026-12-19",
         "window_days": 90,
         "bias": "INSUFFICIENT",
         "event_count": 0,
@@ -16167,8 +16210,8 @@ window.FUND_SENT_DATA = {
         "2027": 2.53
       },
       "market": {
-        "2026": -0.14,
-        "2027": -0.75
+        "2026": 0.0,
+        "2027": -1.18
       },
       "last_event": "DOWN 2026-11-20",
       "basis": "1 up / 1 down revision events, 90d, FY26,27",
@@ -16179,7 +16222,7 @@ window.FUND_SENT_DATA = {
       "tech_state": "PULLBACK",
       "tech_family": "PAUSE",
       "tech_state_date": "2026-12-07",
-      "tech_confidence": 0.78,
+      "tech_confidence": 0.0,
       "price_reading": "Technical reading stands alone",
       "lead_lag": {
         "timing": "FUNDAMENTALS_LEAD",
@@ -16191,19 +16234,19 @@ window.FUND_SENT_DATA = {
     },
     "SZU": {
       "code": "SZU",
-      "as_of": "2026-12-11",
+      "as_of": "2026-12-19",
       "window_days": 90,
       "periods": [
         "2026",
         "2027"
       ],
-      "gap_days": 11,
+      "gap_days": 7,
       "last_change": "2026-12-04",
       "last_sig_rev": "2026-12-04",
       "last_report": "2025-10-09",
       "analyst": {
         "code": "SZU",
-        "as_of": "2026-12-11",
+        "as_of": "2026-12-19",
         "window_days": 90,
         "bias": "INSUFFICIENT",
         "event_count": 0,
@@ -16276,8 +16319,8 @@ window.FUND_SENT_DATA = {
         "2027": -10.98
       },
       "market": {
-        "2026": -0.14,
-        "2027": -0.75
+        "2026": 0.0,
+        "2027": -1.18
       },
       "last_event": "DOWN 2026-12-04",
       "basis": "0 up / 2 down revision events, 90d, FY26,27",
@@ -16285,34 +16328,34 @@ window.FUND_SENT_DATA = {
       "subsector_key": "food",
       "sector": "Food & Beverages",
       "subsector": "Food",
-      "tech_state": "TRANSITION",
-      "tech_family": "TURNING",
-      "tech_state_date": "2026-10-16",
-      "tech_confidence": 0.69,
-      "price_reading": "Rebound without fundamental backing",
+      "tech_state": "PAUSE",
+      "tech_family": "PAUSE",
+      "tech_state_date": "2026-12-11",
+      "tech_confidence": 0.64,
+      "price_reading": "Pause may resolve down",
       "lead_lag": {
-        "timing": "PRICE_LEADS",
-        "delta_days": 49,
+        "timing": "FUNDAMENTALS_LEAD",
+        "delta_days": -7,
         "eps_date": "2026-12-04",
-        "tech_date": "2026-10-16",
-        "summary": "Price leads fundamentals by 49 days"
+        "tech_date": "2026-12-11",
+        "summary": "Fundamentals lead price by 7 days"
       }
     },
     "HDD": {
       "code": "HDD",
-      "as_of": "2026-12-11",
+      "as_of": "2026-12-19",
       "window_days": 90,
       "periods": [
         "2026",
         "2027"
       ],
-      "gap_days": 11,
+      "gap_days": 7,
       "last_change": "2026-11-06",
       "last_sig_rev": "2026-11-06",
       "last_report": "2025-11-12",
       "analyst": {
         "code": "HDD",
-        "as_of": "2026-12-11",
+        "as_of": "2026-12-19",
         "window_days": 90,
         "bias": "INSUFFICIENT",
         "event_count": 0,
@@ -16385,8 +16428,8 @@ window.FUND_SENT_DATA = {
         "2027": -38.89
       },
       "market": {
-        "2026": -0.14,
-        "2027": -0.75
+        "2026": 0.0,
+        "2027": -1.18
       },
       "last_event": "DOWN 2026-11-06",
       "basis": "0 up / 2 down revision events, 90d, FY26,27",
@@ -16394,34 +16437,34 @@ window.FUND_SENT_DATA = {
       "subsector_key": "industrial_machinery",
       "sector": "Industrial",
       "subsector": "Industrial Machinery",
-      "tech_state": "PAUSE",
-      "tech_family": "PAUSE",
-      "tech_state_date": "2026-12-08",
-      "tech_confidence": 0.6,
-      "price_reading": "Pause may resolve down",
+      "tech_state": "TRANSITION",
+      "tech_family": "TURNING",
+      "tech_state_date": "2026-12-17",
+      "tech_confidence": 0.5,
+      "price_reading": "Rebound without fundamental backing",
       "lead_lag": {
         "timing": "FUNDAMENTALS_LEAD",
-        "delta_days": -32,
+        "delta_days": -41,
         "eps_date": "2026-11-06",
-        "tech_date": "2026-12-08",
-        "summary": "Fundamentals lead price by 32 days"
+        "tech_date": "2026-12-17",
+        "summary": "Fundamentals lead price by 41 days"
       }
     },
     "TPE": {
       "code": "TPE",
-      "as_of": "2026-12-11",
+      "as_of": "2026-12-19",
       "window_days": 90,
       "periods": [
         "2026",
         "2027"
       ],
-      "gap_days": 11,
-      "last_change": "2026-11-20",
+      "gap_days": 7,
+      "last_change": "2026-12-18",
       "last_sig_rev": "2026-11-20",
       "last_report": "2026-11-05",
       "analyst": {
         "code": "TPE",
-        "as_of": "2026-12-11",
+        "as_of": "2026-12-19",
         "window_days": 90,
         "bias": "POSITIVE",
         "event_count": 2,
@@ -16439,28 +16482,28 @@ window.FUND_SENT_DATA = {
           "ret_w1": null,
           "ret_w2": null,
           "w1_disp": "n/a",
-          "w2_disp": "pending"
+          "w2_disp": "n/a"
         },
         "summary": "POSITIVE (1 BUY / 0 HOLD / 0 SELL across 1 banks, 90d)"
       },
       "growth": {
-        "growth_pct": 204.76,
-        "growth_step": 0.86,
+        "growth_pct": 207.32,
+        "growth_step": 0.85,
         "is_growing": true,
         "growth_ok": true,
         "p_base": "2026",
         "p_next": "2027",
-        "base_eps": 0.42,
-        "next_eps": 1.28,
+        "base_eps": 0.41,
+        "next_eps": 1.26,
         "zero_guard": false,
-        "summary": "FY27/FY26 growth: +204.8% (0.42 -> 1.28 EUR)"
+        "summary": "FY27/FY26 growth: +207.3% (0.41 -> 1.26 EUR)"
       },
       "consensus": {
-        "reaction": "MIXED",
-        "reaction_breadth": "2/2",
-        "up_periods": 1,
+        "reaction": "DOWN",
+        "reaction_breadth": "1/2",
+        "up_periods": 0,
         "down_periods": 1,
-        "flat_periods": 0,
+        "flat_periods": 1,
         "last_report_date": "2026-11-05",
         "last_report_period": "26Q3",
         "is_stale": false,
@@ -16471,20 +16514,20 @@ window.FUND_SENT_DATA = {
         "details": {
           "2026": {
             "pre": 0.44,
-            "post": 0.42,
-            "delta": -0.02,
-            "pct": -4.55,
+            "post": 0.41,
+            "delta": -0.03,
+            "pct": -6.82,
             "direction": "DOWN"
           },
           "2027": {
             "pre": 1.25,
-            "post": 1.28,
-            "delta": 0.03,
-            "pct": 2.4,
-            "direction": "UP"
+            "post": 1.26,
+            "delta": 0.01,
+            "pct": 0.8,
+            "direction": "FLAT"
           }
         },
-        "summary": "Reaction after 26Q3 (2026-11-05): MIXED (1 UP / 1 DOWN across 2 periods)"
+        "summary": "Reaction after 26Q3 (2026-11-05): DOWN (0 UP / 1 DOWN across 2 periods)"
       },
       "direction": "STABLE",
       "base_direction": "STABLE",
@@ -16495,14 +16538,14 @@ window.FUND_SENT_DATA = {
       ],
       "ups": 1,
       "downs": 0,
-      "lean": "UP",
+      "lean": "DOWN",
       "drift": {
-        "2026": -2.33,
-        "2027": 3.23
+        "2026": -4.65,
+        "2027": 1.61
       },
       "market": {
-        "2026": -0.14,
-        "2027": -0.75
+        "2026": 0.0,
+        "2027": -1.18
       },
       "last_event": "UP 2026-11-20",
       "basis": "1 up / 0 down revision events, 90d, FY26,27",
@@ -16510,34 +16553,34 @@ window.FUND_SENT_DATA = {
       "subsector_key": "advanced_industrial_equipment",
       "sector": "Industrial",
       "subsector": "Advanced Industrial Equipment",
-      "tech_state": "PAUSE",
-      "tech_family": "PAUSE",
-      "tech_state_date": "2026-10-21",
-      "tech_confidence": 0.37,
-      "price_reading": "Healthy pause",
+      "tech_state": "TRANSITION",
+      "tech_family": "TURNING",
+      "tech_state_date": "2026-12-15",
+      "tech_confidence": 0.47,
+      "price_reading": "Turn backed by fundamentals",
       "lead_lag": {
-        "timing": "PRICE_LEADS",
-        "delta_days": 30,
+        "timing": "FUNDAMENTALS_LEAD",
+        "delta_days": -25,
         "eps_date": "2026-11-20",
-        "tech_date": "2026-10-21",
-        "summary": "Price leads fundamentals by 30 days"
+        "tech_date": "2026-12-15",
+        "summary": "Fundamentals lead price by 25 days"
       }
     },
     "DEQ": {
       "code": "DEQ",
-      "as_of": "2026-12-11",
+      "as_of": "2026-12-19",
       "window_days": 90,
       "periods": [
         "2026",
         "2027"
       ],
-      "gap_days": 11,
+      "gap_days": 7,
       "last_change": "2026-11-27",
       "last_sig_rev": "2026-11-09",
       "last_report": "2026-11-12",
       "analyst": {
         "code": "DEQ",
-        "as_of": "2026-12-11",
+        "as_of": "2026-12-19",
         "window_days": 90,
         "bias": "INSUFFICIENT",
         "event_count": 0,
@@ -16597,21 +16640,21 @@ window.FUND_SENT_DATA = {
       "stance": "NEUTRAL",
       "stance_reading": "Quiet, nothing to report",
       "flags": [
-        "CONFLICT"
+        "WATCH_DOWN"
       ],
-      "ups": 1,
+      "ups": 0,
       "downs": 1,
-      "lean": "MIXED",
+      "lean": "DOWN",
       "drift": {
-        "2026": 3.7,
-        "2027": -5.29
+        "2026": -3.45,
+        "2027": -5.85
       },
       "market": {
-        "2026": -0.14,
-        "2027": -0.75
+        "2026": 0.0,
+        "2027": -1.18
       },
       "last_event": "DOWN 2026-11-09",
-      "basis": "1 up / 1 down revision events, 90d, FY26,27",
+      "basis": "0 up / 1 down revision events, 90d, FY26,27",
       "sector_key": "financial_services",
       "subsector_key": "real_estate",
       "sector": "Financial Services",
@@ -16619,7 +16662,7 @@ window.FUND_SENT_DATA = {
       "tech_state": "COUNTERTREND",
       "tech_family": "TURNING",
       "tech_state_date": "2026-11-27",
-      "tech_confidence": 0.54,
+      "tech_confidence": 0.56,
       "price_reading": "Technical reading stands alone",
       "lead_lag": {
         "timing": "FUNDAMENTALS_LEAD",
@@ -16631,19 +16674,19 @@ window.FUND_SENT_DATA = {
     },
     "F3C": {
       "code": "F3C",
-      "as_of": "2026-12-11",
+      "as_of": "2026-12-19",
       "window_days": 90,
       "periods": [
         "2026",
         "2027"
       ],
-      "gap_days": 11,
+      "gap_days": 7,
       "last_change": "2026-11-06",
       "last_sig_rev": "2026-11-06",
       "last_report": "2026-11-11",
       "analyst": {
         "code": "F3C",
-        "as_of": "2026-12-11",
+        "as_of": "2026-12-19",
         "window_days": 90,
         "bias": "POSITIVE",
         "event_count": 2,
@@ -16708,8 +16751,8 @@ window.FUND_SENT_DATA = {
         "2027": 1.92
       },
       "market": {
-        "2026": -0.14,
-        "2027": -0.75
+        "2026": 0.0,
+        "2027": -1.18
       },
       "last_event": "UP 2026-11-06",
       "basis": "1 up / 1 down revision events, 90d, FY26,27",
@@ -16717,11 +16760,11 @@ window.FUND_SENT_DATA = {
       "subsector_key": "renewable_energies",
       "sector": "Industrial",
       "subsector": "Renewable Energies",
-      "tech_state": "PAUSE",
-      "tech_family": "PAUSE",
+      "tech_state": "TRANSITION",
+      "tech_family": "TURNING",
       "tech_state_date": "2026-11-25",
-      "tech_confidence": 0.0,
-      "price_reading": "Healthy pause",
+      "tech_confidence": 0.52,
+      "price_reading": "Turn backed by fundamentals",
       "lead_lag": {
         "timing": "FUNDAMENTALS_LEAD",
         "delta_days": -19,
@@ -16732,19 +16775,19 @@ window.FUND_SENT_DATA = {
     },
     "VOS": {
       "code": "VOS",
-      "as_of": "2026-12-11",
+      "as_of": "2026-12-19",
       "window_days": 90,
       "periods": [
         "2026",
         "2027"
       ],
-      "gap_days": 11,
+      "gap_days": 7,
       "last_change": "2026-11-20",
       "last_sig_rev": "2026-11-20",
       "last_report": "2026-10-22",
       "analyst": {
         "code": "VOS",
-        "as_of": "2026-12-11",
+        "as_of": "2026-12-19",
         "window_days": 90,
         "bias": "POSITIVE",
         "event_count": 3,
@@ -16824,8 +16867,8 @@ window.FUND_SENT_DATA = {
         "2027": -17.38
       },
       "market": {
-        "2026": -0.14,
-        "2027": -0.75
+        "2026": 0.0,
+        "2027": -1.18
       },
       "last_event": "DOWN 2026-11-20",
       "basis": "0 up / 6 down revision events, 90d, FY26,27",
@@ -16833,11 +16876,11 @@ window.FUND_SENT_DATA = {
       "subsector_key": "construction_engineering",
       "sector": "Construction",
       "subsector": "Construction & Engineering",
-      "tech_state": "COUNTERTREND",
-      "tech_family": "TURNING",
+      "tech_state": "PAUSE",
+      "tech_family": "PAUSE",
       "tech_state_date": "2026-12-09",
-      "tech_confidence": 0.6,
-      "price_reading": "Turn without clear backing",
+      "tech_confidence": 0.0,
+      "price_reading": "Unresolved, wait",
       "lead_lag": {
         "timing": "FUNDAMENTALS_LEAD",
         "delta_days": -19,
@@ -16848,19 +16891,19 @@ window.FUND_SENT_DATA = {
     },
     "PBB": {
       "code": "PBB",
-      "as_of": "2026-12-11",
+      "as_of": "2026-12-19",
       "window_days": 90,
       "periods": [
         "2026",
         "2027"
       ],
-      "gap_days": 11,
+      "gap_days": 7,
       "last_change": "2026-11-20",
       "last_sig_rev": "2026-11-13",
       "last_report": "2026-03-05",
       "analyst": {
         "code": "PBB",
-        "as_of": "2026-12-11",
+        "as_of": "2026-12-19",
         "window_days": 90,
         "bias": "INSUFFICIENT",
         "event_count": 0,
@@ -16931,8 +16974,8 @@ window.FUND_SENT_DATA = {
         "2027": -15.91
       },
       "market": {
-        "2026": -0.14,
-        "2027": -0.75
+        "2026": 0.0,
+        "2027": -1.18
       },
       "last_event": "DOWN 2026-11-13",
       "basis": "0 up / 1 down revision events, 90d, FY26,27",
@@ -16942,32 +16985,32 @@ window.FUND_SENT_DATA = {
       "subsector": "Credit Banks",
       "tech_state": "PAUSE",
       "tech_family": "PAUSE",
-      "tech_state_date": "2026-11-23",
-      "tech_confidence": 0.51,
+      "tech_state_date": "2026-12-15",
+      "tech_confidence": 0.48,
       "price_reading": "Technical reading stands alone",
       "lead_lag": {
         "timing": "FUNDAMENTALS_LEAD",
-        "delta_days": -10,
+        "delta_days": -32,
         "eps_date": "2026-11-13",
-        "tech_date": "2026-11-23",
-        "summary": "Fundamentals lead price by 10 days"
+        "tech_date": "2026-12-15",
+        "summary": "Fundamentals lead price by 32 days"
       }
     },
     "S92": {
       "code": "S92",
-      "as_of": "2026-12-11",
+      "as_of": "2026-12-19",
       "window_days": 90,
       "periods": [
         "2026",
         "2027"
       ],
-      "gap_days": 11,
+      "gap_days": 7,
       "last_change": "2026-11-27",
       "last_sig_rev": "2026-11-27",
       "last_report": "2026-11-12",
       "analyst": {
         "code": "S92",
-        "as_of": "2026-12-11",
+        "as_of": "2026-12-19",
         "window_days": 90,
         "bias": "POSITIVE",
         "event_count": 3,
@@ -17047,8 +17090,8 @@ window.FUND_SENT_DATA = {
         "2027": 4.03
       },
       "market": {
-        "2026": -0.14,
-        "2027": -0.75
+        "2026": 0.0,
+        "2027": -1.18
       },
       "last_event": "UP 2026-11-27",
       "basis": "2 up / 1 down revision events, 90d, FY26,27",
@@ -17056,11 +17099,11 @@ window.FUND_SENT_DATA = {
       "subsector_key": "renewable_energies",
       "sector": "Industrial",
       "subsector": "Renewable Energies",
-      "tech_state": "PAUSE",
-      "tech_family": "PAUSE",
+      "tech_state": "COUNTERTREND",
+      "tech_family": "TURNING",
       "tech_state_date": "2026-12-07",
       "tech_confidence": 0.0,
-      "price_reading": "Healthy pause",
+      "price_reading": "Turn backed by fundamentals",
       "lead_lag": {
         "timing": "FUNDAMENTALS_LEAD",
         "delta_days": -10,
@@ -17071,19 +17114,19 @@ window.FUND_SENT_DATA = {
     },
     "MBB": {
       "code": "MBB",
-      "as_of": "2026-12-11",
+      "as_of": "2026-12-19",
       "window_days": 90,
       "periods": [
         "2026",
         "2027"
       ],
-      "gap_days": 11,
+      "gap_days": 7,
       "last_change": "2026-11-20",
       "last_sig_rev": "2026-11-20",
       "last_report": "2026-05-12",
       "analyst": {
         "code": "MBB",
-        "as_of": "2026-12-11",
+        "as_of": "2026-12-19",
         "window_days": 90,
         "bias": "INSUFFICIENT",
         "event_count": 0,
@@ -17153,8 +17196,8 @@ window.FUND_SENT_DATA = {
         "2027": 25.55
       },
       "market": {
-        "2026": -0.14,
-        "2027": -0.75
+        "2026": 0.0,
+        "2027": -1.18
       },
       "last_event": "UP 2026-11-20",
       "basis": "3 up / 0 down revision events, 90d, FY26,27",
@@ -17162,34 +17205,34 @@ window.FUND_SENT_DATA = {
       "subsector_key": "industrial_diversified",
       "sector": "Industrial",
       "subsector": "Industrial, Diversified",
-      "tech_state": "CONTINUATION",
-      "tech_family": "UP",
-      "tech_state_date": "2026-11-19",
-      "tech_confidence": 0.75,
-      "price_reading": "Confirmed strength",
+      "tech_state": "PULLBACK",
+      "tech_family": "PAUSE",
+      "tech_state_date": "2026-12-15",
+      "tech_confidence": 0.79,
+      "price_reading": "Healthy pause",
       "lead_lag": {
-        "timing": "SYNCHRONOUS",
-        "delta_days": 1,
+        "timing": "FUNDAMENTALS_LEAD",
+        "delta_days": -25,
         "eps_date": "2026-11-20",
-        "tech_date": "2026-11-19",
-        "summary": "Contemporaneous (+1d)"
+        "tech_date": "2026-12-15",
+        "summary": "Fundamentals lead price by 25 days"
       }
     },
     "PNE3": {
       "code": "PNE3",
-      "as_of": "2026-12-11",
+      "as_of": "2026-12-19",
       "window_days": 90,
       "periods": [
         "2026",
         "2027"
       ],
-      "gap_days": 11,
+      "gap_days": 7,
       "last_change": "2026-12-04",
       "last_sig_rev": "2026-12-04",
       "last_report": "2026-05-13",
       "analyst": {
         "code": "PNE3",
-        "as_of": "2026-12-11",
+        "as_of": "2026-12-19",
         "window_days": 90,
         "bias": "POSITIVE",
         "event_count": 2,
@@ -17272,8 +17315,8 @@ window.FUND_SENT_DATA = {
         "2027": -9.68
       },
       "market": {
-        "2026": -0.14,
-        "2027": -0.75
+        "2026": 0.0,
+        "2027": -1.18
       },
       "last_event": "DOWN 2026-12-04",
       "basis": "0 up / 3 down revision events, 90d, FY26,27",
@@ -17283,32 +17326,32 @@ window.FUND_SENT_DATA = {
       "subsector": "Renewable Energies",
       "tech_state": "COUNTERTREND",
       "tech_family": "TURNING",
-      "tech_state_date": "2026-10-13",
-      "tech_confidence": 0.56,
+      "tech_state_date": "2026-12-11",
+      "tech_confidence": 0.68,
       "price_reading": "Turn without clear backing",
       "lead_lag": {
-        "timing": "PRICE_LEADS",
-        "delta_days": 52,
+        "timing": "FUNDAMENTALS_LEAD",
+        "delta_days": -7,
         "eps_date": "2026-12-04",
-        "tech_date": "2026-10-13",
-        "summary": "Price leads fundamentals by 52 days"
+        "tech_date": "2026-12-11",
+        "summary": "Fundamentals lead price by 7 days"
       }
     },
     "VBK": {
       "code": "VBK",
-      "as_of": "2026-12-11",
+      "as_of": "2026-12-19",
       "window_days": 90,
       "periods": [
         "2026",
         "2027"
       ],
-      "gap_days": 11,
-      "last_change": "2026-11-20",
+      "gap_days": 7,
+      "last_change": "2026-12-18",
       "last_sig_rev": "2026-11-20",
       "last_report": "2026-11-12",
       "analyst": {
         "code": "VBK",
-        "as_of": "2026-12-11",
+        "as_of": "2026-12-19",
         "window_days": 90,
         "bias": "POSITIVE",
         "event_count": 5,
@@ -17328,21 +17371,21 @@ window.FUND_SENT_DATA = {
           "ret_w1": null,
           "ret_w2": null,
           "w1_disp": "n/a",
-          "w2_disp": "pending"
+          "w2_disp": "n/a"
         },
         "summary": "POSITIVE (3 BUY / 0 HOLD / 0 SELL across 3 banks, 90d)"
       },
       "growth": {
-        "growth_pct": 92.22,
-        "growth_step": 0.83,
+        "growth_pct": 91.11,
+        "growth_step": 0.82,
         "is_growing": true,
         "growth_ok": true,
         "p_base": "2026",
         "p_next": "2027",
         "base_eps": 0.9,
-        "next_eps": 1.73,
+        "next_eps": 1.72,
         "zero_guard": false,
-        "summary": "FY27/FY26 growth: +92.2% (0.90 -> 1.73 EUR)"
+        "summary": "FY27/FY26 growth: +91.1% (0.90 -> 1.72 EUR)"
       },
       "consensus": {
         "reaction": "DOWN",
@@ -17360,9 +17403,9 @@ window.FUND_SENT_DATA = {
         "details": {
           "2027": {
             "pre": 1.98,
-            "post": 1.73,
-            "delta": -0.25,
-            "pct": -12.63,
+            "post": 1.72,
+            "delta": -0.26,
+            "pct": -13.13,
             "direction": "DOWN"
           }
         },
@@ -17382,11 +17425,11 @@ window.FUND_SENT_DATA = {
       "lean": "DOWN",
       "drift": {
         "2026": 0.0,
-        "2027": -14.36
+        "2027": -14.85
       },
       "market": {
-        "2026": -0.14,
-        "2027": -0.75
+        "2026": 0.0,
+        "2027": -1.18
       },
       "last_event": "UP 2026-11-20",
       "basis": "1 up / 1 down revision events, 90d, FY26,27",
@@ -17394,34 +17437,34 @@ window.FUND_SENT_DATA = {
       "subsector_key": "renewable_energies",
       "sector": "Industrial",
       "subsector": "Renewable Energies",
-      "tech_state": "PAUSE",
-      "tech_family": "PAUSE",
-      "tech_state_date": "2026-11-10",
-      "tech_confidence": 0.44,
-      "price_reading": "Unresolved, wait",
+      "tech_state": "TRANSITION",
+      "tech_family": "TURNING",
+      "tech_state_date": "2026-12-14",
+      "tech_confidence": 0.56,
+      "price_reading": "Turn without clear backing",
       "lead_lag": {
-        "timing": "PRICE_LEADS",
-        "delta_days": 10,
+        "timing": "FUNDAMENTALS_LEAD",
+        "delta_days": -24,
         "eps_date": "2026-11-20",
-        "tech_date": "2026-11-10",
-        "summary": "Price leads fundamentals by 10 days"
+        "tech_date": "2026-12-14",
+        "summary": "Fundamentals lead price by 24 days"
       }
     },
     "HFG": {
       "code": "HFG",
-      "as_of": "2026-12-11",
+      "as_of": "2026-12-19",
       "window_days": 90,
       "periods": [
         "2026",
         "2027"
       ],
-      "gap_days": 11,
-      "last_change": "2026-12-04",
-      "last_sig_rev": "2026-12-04",
+      "gap_days": 7,
+      "last_change": "2026-12-18",
+      "last_sig_rev": "2026-12-18",
       "last_report": "2026-11-05",
       "analyst": {
         "code": "HFG",
-        "as_of": "2026-12-11",
+        "as_of": "2026-12-19",
         "window_days": 90,
         "bias": "POSITIVE",
         "event_count": 1,
@@ -17445,15 +17488,15 @@ window.FUND_SENT_DATA = {
       },
       "growth": {
         "growth_pct": 100.0,
-        "growth_step": 0.32,
+        "growth_step": 0.29,
         "is_growing": true,
         "growth_ok": true,
         "p_base": "2026",
         "p_next": "2027",
         "base_eps": -0.11,
-        "next_eps": 0.21,
+        "next_eps": 0.18,
         "zero_guard": true,
-        "summary": "FY27/FY26 growth: +100.0% (-0.11 -> 0.21 EUR) [near-zero guard]",
+        "summary": "FY27/FY26 growth: +100.0% (-0.11 -> 0.18 EUR) [near-zero guard]",
         "pre_growth_pct": -16.13,
         "effective_growth_pct": -16.13
       },
@@ -17480,9 +17523,9 @@ window.FUND_SENT_DATA = {
           },
           "2027": {
             "pre": 0.26,
-            "post": 0.21,
-            "delta": -0.05,
-            "pct": -19.23,
+            "post": 0.18,
+            "delta": -0.08,
+            "pct": -30.77,
             "direction": "DOWN"
           }
         },
@@ -17497,50 +17540,50 @@ window.FUND_SENT_DATA = {
         "SEVERE_CUT"
       ],
       "ups": 1,
-      "downs": 4,
+      "downs": 5,
       "lean": "DOWN",
       "drift": {
         "2026": -125.58,
-        "2027": -61.82
+        "2027": -67.27
       },
       "market": {
-        "2026": -0.14,
-        "2027": -0.75
+        "2026": 0.0,
+        "2027": -1.18
       },
-      "last_event": "DOWN 2026-12-04",
-      "basis": "1 up / 4 down revision events, 90d, FY26,27",
+      "last_event": "DOWN 2026-12-18",
+      "basis": "1 up / 5 down revision events, 90d, FY26,27",
       "sector_key": "retail",
       "subsector_key": "retail_internet",
       "sector": "Retail",
       "subsector": "Retail, Internet",
       "tech_state": "TRANSITION",
       "tech_family": "TURNING",
-      "tech_state_date": "2026-11-17",
-      "tech_confidence": 0.52,
+      "tech_state_date": "2026-12-11",
+      "tech_confidence": 0.43,
       "price_reading": "Turn without clear backing",
       "lead_lag": {
         "timing": "PRICE_LEADS",
-        "delta_days": 17,
-        "eps_date": "2026-12-04",
-        "tech_date": "2026-11-17",
-        "summary": "Price leads fundamentals by 17 days"
+        "delta_days": 7,
+        "eps_date": "2026-12-18",
+        "tech_date": "2026-12-11",
+        "summary": "Price leads fundamentals by 7 days"
       }
     },
     "GLJ": {
       "code": "GLJ",
-      "as_of": "2026-12-11",
+      "as_of": "2026-12-19",
       "window_days": 90,
       "periods": [
         "2026",
         "2027"
       ],
-      "gap_days": 11,
+      "gap_days": 7,
       "last_change": "2026-12-04",
       "last_sig_rev": "2026-09-08",
       "last_report": "2026-11-12",
       "analyst": {
         "code": "GLJ",
-        "as_of": "2026-12-11",
+        "as_of": "2026-12-19",
         "window_days": 90,
         "bias": "INSUFFICIENT",
         "event_count": 0,
@@ -17608,8 +17651,8 @@ window.FUND_SENT_DATA = {
         "2027": 1.86
       },
       "market": {
-        "2026": -0.14,
-        "2027": -0.75
+        "2026": 0.0,
+        "2027": -1.18
       },
       "last_event": null,
       "basis": "0 up / 0 down revision events, 90d, FY26,27",
@@ -17617,34 +17660,34 @@ window.FUND_SENT_DATA = {
       "subsector_key": "diversified_financial",
       "sector": "Financial Services",
       "subsector": "Diversified Financial",
-      "tech_state": "TRANSITION",
-      "tech_family": "TURNING",
-      "tech_state_date": "2026-12-04",
-      "tech_confidence": 0.66,
+      "tech_state": "PAUSE",
+      "tech_family": "PAUSE",
+      "tech_state_date": "2026-12-11",
+      "tech_confidence": 0.46,
       "price_reading": "Technical reading stands alone",
       "lead_lag": {
         "timing": "STALE_REVISION",
         "delta_days": null,
         "eps_date": "2026-09-08",
-        "tech_date": "2026-12-04",
-        "summary": "last revision was 94d ago (> 90d)"
+        "tech_date": "2026-12-11",
+        "summary": "last revision was 102d ago (> 90d)"
       }
     },
     "NOEJ": {
       "code": "NOEJ",
-      "as_of": "2026-12-11",
+      "as_of": "2026-12-19",
       "window_days": 90,
       "periods": [
         "2026",
         "2027"
       ],
-      "gap_days": 11,
-      "last_change": "2026-11-20",
-      "last_sig_rev": "2026-11-20",
+      "gap_days": 7,
+      "last_change": "2026-12-18",
+      "last_sig_rev": "2026-12-18",
       "last_report": "2026-11-03",
       "analyst": {
         "code": "NOEJ",
-        "as_of": "2026-12-11",
+        "as_of": "2026-12-19",
         "window_days": 90,
         "bias": "INSUFFICIENT",
         "event_count": 0,
@@ -17657,16 +17700,16 @@ window.FUND_SENT_DATA = {
         "summary": "no analyst events within 90d"
       },
       "growth": {
-        "growth_pct": 430.43,
-        "growth_step": 0.99,
+        "growth_pct": 566.67,
+        "growth_step": 1.02,
         "is_growing": true,
         "growth_ok": true,
         "p_base": "2026",
         "p_next": "2027",
-        "base_eps": 0.23,
-        "next_eps": 1.22,
+        "base_eps": 0.18,
+        "next_eps": 1.2,
         "zero_guard": false,
-        "summary": "FY27/FY26 growth: +430.4% (0.23 -> 1.22 EUR)"
+        "summary": "FY27/FY26 growth: +566.7% (0.18 -> 1.20 EUR)"
       },
       "consensus": {
         "reaction": "MIXED",
@@ -17684,16 +17727,16 @@ window.FUND_SENT_DATA = {
         "details": {
           "2026": {
             "pre": 0.27,
-            "post": 0.23,
-            "delta": -0.04,
-            "pct": -14.81,
+            "post": 0.18,
+            "delta": -0.09,
+            "pct": -33.33,
             "direction": "DOWN"
           },
           "2027": {
             "pre": 1.13,
-            "post": 1.22,
-            "delta": 0.09,
-            "pct": 7.96,
+            "post": 1.2,
+            "delta": 0.07,
+            "pct": 6.19,
             "direction": "UP"
           }
         },
@@ -17707,50 +17750,50 @@ window.FUND_SENT_DATA = {
         "CONFLICT"
       ],
       "ups": 2,
-      "downs": 1,
+      "downs": 2,
       "lean": "MIXED",
       "drift": {
-        "2026": -34.29,
-        "2027": 20.79
+        "2026": -48.57,
+        "2027": 18.81
       },
       "market": {
-        "2026": -0.14,
-        "2027": -0.75
+        "2026": 0.0,
+        "2027": -1.18
       },
-      "last_event": "FLAT 2026-11-20",
-      "basis": "2 up / 1 down revision events, 90d, FY26,27",
+      "last_event": "DOWN 2026-12-18",
+      "basis": "2 up / 2 down revision events, 90d, FY26,27",
       "sector_key": "industrial",
       "subsector_key": "industrial_products_services",
       "sector": "Industrial",
       "subsector": "Industrial Products & Services",
-      "tech_state": "BASING",
+      "tech_state": "TRANSITION",
       "tech_family": "TURNING",
-      "tech_state_date": "2026-11-06",
-      "tech_confidence": 0.48,
+      "tech_state_date": "2026-12-11",
+      "tech_confidence": 0.52,
       "price_reading": "Technical reading stands alone",
       "lead_lag": {
         "timing": "PRICE_LEADS",
-        "delta_days": 14,
-        "eps_date": "2026-11-20",
-        "tech_date": "2026-11-06",
-        "summary": "Price leads fundamentals by 14 days"
+        "delta_days": 7,
+        "eps_date": "2026-12-18",
+        "tech_date": "2026-12-11",
+        "summary": "Price leads fundamentals by 7 days"
       }
     },
     "ILM1": {
       "code": "ILM1",
-      "as_of": "2026-12-11",
+      "as_of": "2026-12-19",
       "window_days": 90,
       "periods": [
         "2026",
         "2027"
       ],
-      "gap_days": 11,
+      "gap_days": 7,
       "last_change": "2026-11-11",
       "last_sig_rev": "2026-11-11",
       "last_report": "2026-05-12",
       "analyst": {
         "code": "ILM1",
-        "as_of": "2026-12-11",
+        "as_of": "2026-12-19",
         "window_days": 90,
         "bias": "POSITIVE",
         "event_count": 3,
@@ -17768,7 +17811,7 @@ window.FUND_SENT_DATA = {
           "ret_w1": null,
           "ret_w2": null,
           "w1_disp": "n/a",
-          "w2_disp": "pending"
+          "w2_disp": "n/a"
         },
         "summary": "POSITIVE (1 BUY / 0 HOLD / 0 SELL across 1 banks, 90d)"
       },
@@ -17832,8 +17875,8 @@ window.FUND_SENT_DATA = {
         "2027": -7.84
       },
       "market": {
-        "2026": -0.14,
-        "2027": -0.75
+        "2026": 0.0,
+        "2027": -1.18
       },
       "last_event": "DOWN 2026-11-11",
       "basis": "0 up / 2 down revision events, 90d, FY26,27",
@@ -17844,7 +17887,7 @@ window.FUND_SENT_DATA = {
       "tech_state": "PULLBACK",
       "tech_family": "PAUSE",
       "tech_state_date": "2026-12-07",
-      "tech_confidence": 0.63,
+      "tech_confidence": 0.74,
       "price_reading": "Unresolved, wait",
       "lead_lag": {
         "timing": "FUNDAMENTALS_LEAD",
@@ -17856,19 +17899,19 @@ window.FUND_SENT_DATA = {
     },
     "BOSS": {
       "code": "BOSS",
-      "as_of": "2026-12-11",
+      "as_of": "2026-12-19",
       "window_days": 90,
       "periods": [
         "2026",
         "2027"
       ],
-      "gap_days": 11,
+      "gap_days": 7,
       "last_change": "2026-11-27",
       "last_sig_rev": "2026-11-11",
       "last_report": "2026-11-03",
       "analyst": {
         "code": "BOSS",
-        "as_of": "2026-12-11",
+        "as_of": "2026-12-19",
         "window_days": 90,
         "bias": "NEGATIVE",
         "event_count": 2,
@@ -17951,11 +17994,11 @@ window.FUND_SENT_DATA = {
       "lean": "DOWN",
       "drift": {
         "2026": -11.15,
-        "2027": -15.87
+        "2027": -16.93
       },
       "market": {
-        "2026": -0.14,
-        "2027": -0.75
+        "2026": 0.0,
+        "2027": -1.18
       },
       "last_event": "DOWN 2026-11-11",
       "basis": "0 up / 1 down revision events, 90d, FY26,27",
@@ -17963,11 +18006,11 @@ window.FUND_SENT_DATA = {
       "subsector_key": "clothing_footwear",
       "sector": "Consumer",
       "subsector": "Clothing & Footwear",
-      "tech_state": "DOWNTREND",
-      "tech_family": "DOWN",
+      "tech_state": "PAUSE",
+      "tech_family": "PAUSE",
       "tech_state_date": "2026-11-12",
       "tech_confidence": 0.64,
-      "price_reading": "Fundamentals confirm weakness",
+      "price_reading": "Pause may resolve down",
       "lead_lag": {
         "timing": "SYNCHRONOUS",
         "delta_days": -1,
@@ -17978,19 +18021,19 @@ window.FUND_SENT_DATA = {
     },
     "DBAN": {
       "code": "DBAN",
-      "as_of": "2026-12-11",
+      "as_of": "2026-12-19",
       "window_days": 90,
       "periods": [
         "2026",
         "2027"
       ],
-      "gap_days": 11,
+      "gap_days": 7,
       "last_change": "2026-11-27",
       "last_sig_rev": "2026-11-27",
       "last_report": "2026-08-06",
       "analyst": {
         "code": "DBAN",
-        "as_of": "2026-12-11",
+        "as_of": "2026-12-19",
         "window_days": 90,
         "bias": "POSITIVE",
         "event_count": 1,
@@ -18070,8 +18113,8 @@ window.FUND_SENT_DATA = {
         "2027": 40.15
       },
       "market": {
-        "2026": -0.14,
-        "2027": -0.75
+        "2026": 0.0,
+        "2027": -1.18
       },
       "last_event": "UP 2026-11-27",
       "basis": "2 up / 0 down revision events, 90d, FY26,27",
@@ -18082,7 +18125,7 @@ window.FUND_SENT_DATA = {
       "tech_state": "COUNTERTREND",
       "tech_family": "TURNING",
       "tech_state_date": "2026-12-09",
-      "tech_confidence": 0.53,
+      "tech_confidence": 0.54,
       "price_reading": "Turn backed by fundamentals",
       "lead_lag": {
         "timing": "FUNDAMENTALS_LEAD",
@@ -18094,19 +18137,19 @@ window.FUND_SENT_DATA = {
     },
     "VH2": {
       "code": "VH2",
-      "as_of": "2026-12-11",
+      "as_of": "2026-12-19",
       "window_days": 90,
       "periods": [
         "2026",
         "2027"
       ],
-      "gap_days": 11,
+      "gap_days": 7,
       "last_change": "2026-11-20",
       "last_sig_rev": "2026-11-20",
       "last_report": "2026-11-12",
       "analyst": {
         "code": "VH2",
-        "as_of": "2026-12-11",
+        "as_of": "2026-12-19",
         "window_days": 90,
         "bias": "INSUFFICIENT",
         "event_count": 0,
@@ -18176,8 +18219,8 @@ window.FUND_SENT_DATA = {
         "2027": 13.67
       },
       "market": {
-        "2026": -0.14,
-        "2027": -0.75
+        "2026": 0.0,
+        "2027": -1.18
       },
       "last_event": "UP 2026-11-20",
       "basis": "4 up / 0 down revision events, 90d, FY26,27",
@@ -18185,11 +18228,11 @@ window.FUND_SENT_DATA = {
       "subsector_key": "industrial_products_services",
       "sector": "Industrial",
       "subsector": "Industrial Products & Services",
-      "tech_state": "CONTINUATION",
-      "tech_family": "UP",
+      "tech_state": "PULLBACK",
+      "tech_family": "PAUSE",
       "tech_state_date": "2026-10-16",
-      "tech_confidence": 0.74,
-      "price_reading": "Confirmed strength",
+      "tech_confidence": 0.69,
+      "price_reading": "Healthy pause",
       "lead_lag": {
         "timing": "PRICE_LEADS",
         "delta_days": 35,
@@ -18200,19 +18243,19 @@ window.FUND_SENT_DATA = {
     },
     "DMP": {
       "code": "DMP",
-      "as_of": "2026-12-11",
+      "as_of": "2026-12-19",
       "window_days": 90,
       "periods": [
         "2026",
         "2027"
       ],
-      "gap_days": 11,
+      "gap_days": 7,
       "last_change": "2026-12-04",
       "last_sig_rev": "2026-05-29",
       "last_report": "2026-11-12",
       "analyst": {
         "code": "DMP",
-        "as_of": "2026-12-11",
+        "as_of": "2026-12-19",
         "window_days": 90,
         "bias": "INSUFFICIENT",
         "event_count": 0,
@@ -18280,8 +18323,8 @@ window.FUND_SENT_DATA = {
         "2027": -0.66
       },
       "market": {
-        "2026": -0.14,
-        "2027": -0.75
+        "2026": 0.0,
+        "2027": -1.18
       },
       "last_event": null,
       "basis": "0 up / 0 down revision events, 90d, FY26,27",
@@ -18291,32 +18334,32 @@ window.FUND_SENT_DATA = {
       "subsector": "Pharmaceuticals",
       "tech_state": "TRANSITION",
       "tech_family": "TURNING",
-      "tech_state_date": "2026-11-11",
-      "tech_confidence": 0.62,
+      "tech_state_date": "2026-12-14",
+      "tech_confidence": 0.56,
       "price_reading": "Technical reading stands alone",
       "lead_lag": {
         "timing": "STALE_REVISION",
         "delta_days": null,
         "eps_date": "2026-05-29",
-        "tech_date": "2026-11-11",
-        "summary": "last revision was 196d ago (> 90d)"
+        "tech_date": "2026-12-14",
+        "summary": "last revision was 204d ago (> 90d)"
       }
     },
     "MUX": {
       "code": "MUX",
-      "as_of": "2026-12-11",
+      "as_of": "2026-12-19",
       "window_days": 90,
       "periods": [
         "2026",
         "2027"
       ],
-      "gap_days": 11,
+      "gap_days": 7,
       "last_change": "2026-11-20",
       "last_sig_rev": "2026-11-20",
       "last_report": "2026-04-28",
       "analyst": {
         "code": "MUX",
-        "as_of": "2026-12-11",
+        "as_of": "2026-12-19",
         "window_days": 90,
         "bias": "POSITIVE",
         "event_count": 2,
@@ -18397,8 +18440,8 @@ window.FUND_SENT_DATA = {
         "2027": 394.44
       },
       "market": {
-        "2026": -0.14,
-        "2027": -0.75
+        "2026": 0.0,
+        "2027": -1.18
       },
       "last_event": "FLAT 2026-11-20",
       "basis": "1 up / 0 down revision events, 90d, FY26,27",
@@ -18409,7 +18452,7 @@ window.FUND_SENT_DATA = {
       "tech_state": "CONTINUATION",
       "tech_family": "UP",
       "tech_state_date": "2026-12-10",
-      "tech_confidence": 0.65,
+      "tech_confidence": 0.62,
       "price_reading": "Confirmed strength [Caution: Negative forward growth -90.1%]",
       "lead_lag": {
         "timing": "FUNDAMENTALS_LEAD",
@@ -18421,19 +18464,19 @@ window.FUND_SENT_DATA = {
     },
     "TMV": {
       "code": "TMV",
-      "as_of": "2026-12-11",
+      "as_of": "2026-12-19",
       "window_days": 90,
       "periods": [
         "2026",
         "2027"
       ],
-      "gap_days": 11,
-      "last_change": "2026-12-11",
+      "gap_days": 7,
+      "last_change": "2026-12-18",
       "last_sig_rev": "2025-11-07",
       "last_report": "2026-11-03",
       "analyst": {
         "code": "TMV",
-        "as_of": "2026-12-11",
+        "as_of": "2026-12-19",
         "window_days": 90,
         "bias": "NEUTRAL",
         "event_count": 1,
@@ -18456,16 +18499,16 @@ window.FUND_SENT_DATA = {
         "summary": "NEUTRAL (0 BUY / 1 HOLD / 0 SELL across 1 banks, 90d)"
       },
       "growth": {
-        "growth_pct": 5.0,
-        "growth_step": 0.05,
+        "growth_pct": 4.0,
+        "growth_step": 0.04,
         "is_growing": true,
-        "growth_ok": true,
+        "growth_ok": false,
         "p_base": "2026",
         "p_next": "2027",
         "base_eps": 1.0,
-        "next_eps": 1.05,
+        "next_eps": 1.04,
         "zero_guard": false,
-        "summary": "FY27/FY26 growth: +5.0% (1.00 -> 1.05 EUR)"
+        "summary": "FY27/FY26 growth: +4.0% (1.00 -> 1.04 EUR)"
       },
       "consensus": {
         "reaction": "MIXED",
@@ -18490,9 +18533,9 @@ window.FUND_SENT_DATA = {
           },
           "2027": {
             "pre": 1.07,
-            "post": 1.05,
-            "delta": -0.02,
-            "pct": -1.87,
+            "post": 1.04,
+            "delta": -0.03,
+            "pct": -2.8,
             "direction": "DOWN"
           }
         },
@@ -18508,11 +18551,11 @@ window.FUND_SENT_DATA = {
       "lean": "FLAT",
       "drift": {
         "2026": 0.0,
-        "2027": -2.78
+        "2027": -2.8
       },
       "market": {
-        "2026": -0.14,
-        "2027": -0.75
+        "2026": 0.0,
+        "2027": -1.18
       },
       "last_event": null,
       "basis": "0 up / 0 down revision events, 90d, FY26,27",
@@ -18523,70 +18566,70 @@ window.FUND_SENT_DATA = {
       "tech_state": "TRANSITION",
       "tech_family": "TURNING",
       "tech_state_date": "2026-11-05",
-      "tech_confidence": 0.52,
+      "tech_confidence": 0.56,
       "price_reading": "Technical reading stands alone",
       "lead_lag": {
         "timing": "STALE_REVISION",
         "delta_days": null,
         "eps_date": "2025-11-07",
         "tech_date": "2026-11-05",
-        "summary": "last revision was 399d ago (> 90d)"
+        "summary": "last revision was 407d ago (> 90d)"
       }
     },
     "1SXP": {
       "code": "1SXP",
-      "as_of": "2026-12-11",
+      "as_of": "2026-12-19",
       "window_days": 90,
       "periods": [
         "2026",
         "2027"
       ],
-      "gap_days": 11,
-      "last_change": "2026-12-11",
+      "gap_days": 7,
+      "last_change": "2026-12-18",
       "last_sig_rev": "2026-01-16",
       "last_report": "2026-12-10",
       "analyst": {
         "code": "1SXP",
-        "as_of": "2026-12-11",
+        "as_of": "2026-12-19",
         "window_days": 90,
-        "bias": "NEUTRAL",
-        "event_count": 1,
-        "buy_count": 0,
+        "bias": "POSITIVE",
+        "event_count": 2,
+        "buy_count": 1,
         "hold_count": 1,
         "sell_count": 0,
-        "distinct_banks": 1,
+        "distinct_banks": 2,
         "flags": [],
         "latest_event": {
-          "date": "2026-11-05",
-          "bank": "RBC",
-          "bank_short": "RBC",
-          "sentiment": "HOLD",
-          "headline": "ANALYSE-FLASH: RBC senkt Schott Pharma nach gutem Lauf auf 'Sector Perform'",
-          "ret_w1": 2.0595,
-          "ret_w2": 3.4325,
-          "w1_disp": "+2.1%",
-          "w2_disp": "+3.4%"
+          "date": "2026-12-18",
+          "bank": "Berenberg",
+          "bank_short": "Berenberg",
+          "sentiment": "BUY",
+          "headline": "ANALYSE-FLASH: Berenberg belaesst Schott Pharma auf 'Buy' - Ziel 27 Euro",
+          "ret_w1": null,
+          "ret_w2": null,
+          "w1_disp": "pending",
+          "w2_disp": "pending"
         },
-        "summary": "NEUTRAL (0 BUY / 1 HOLD / 0 SELL across 1 banks, 90d)"
+        "summary": "POSITIVE (1 BUY / 1 HOLD / 0 SELL across 2 banks, 90d)"
       },
       "growth": {
-        "growth_pct": 9.09,
-        "growth_step": 0.09,
+        "growth_pct": 7.07,
+        "growth_step": 0.07,
         "is_growing": true,
         "growth_ok": true,
         "p_base": "2026",
         "p_next": "2027",
         "base_eps": 0.99,
-        "next_eps": 1.08,
+        "next_eps": 1.06,
         "zero_guard": false,
-        "summary": "FY27/FY26 growth: +9.1% (0.99 -> 1.08 EUR)"
+        "summary": "FY27/FY26 growth: +7.1% (0.99 -> 1.06 EUR)"
       },
       "consensus": {
-        "reaction": "UP",
-        "reaction_breadth": "1/2",
+        "reaction": "MIXED",
+        "reaction_breadth": "2/2",
         "up_periods": 1,
-        "down_periods": 0,
-        "flat_periods": 1,
+        "down_periods": 1,
+        "flat_periods": 0,
         "last_report_date": "2026-12-10",
         "last_report_period": "26Q4",
         "is_stale": false,
@@ -18604,18 +18647,18 @@ window.FUND_SENT_DATA = {
           },
           "2027": {
             "pre": 1.09,
-            "post": 1.08,
-            "delta": -0.01,
-            "pct": -0.92,
-            "direction": "FLAT"
+            "post": 1.06,
+            "delta": -0.03,
+            "pct": -2.75,
+            "direction": "DOWN"
           }
         },
-        "summary": "Reaction after 26Q4 (2026-12-10): UP (1 UP / 0 DOWN across 2 periods)"
+        "summary": "Reaction after 26Q4 (2026-12-10): MIXED (1 UP / 1 DOWN across 2 periods)"
       },
       "direction": "STABLE",
       "base_direction": "STABLE",
-      "stance": "NEUTRAL",
-      "stance_reading": "Quiet, nothing to report",
+      "stance": "SUPPORTIVE",
+      "stance_reading": "Recommendation support without meaningful EPS revisions",
       "flags": [
         "POST_REPORT_EARLY"
       ],
@@ -18624,11 +18667,11 @@ window.FUND_SENT_DATA = {
       "lean": "FLAT",
       "drift": {
         "2026": 1.02,
-        "2027": -0.92
+        "2027": -2.75
       },
       "market": {
-        "2026": -0.14,
-        "2027": -0.75
+        "2026": 0.0,
+        "2027": -1.18
       },
       "last_event": null,
       "basis": "0 up / 0 down revision events, 90d, FY26,27",
@@ -18639,31 +18682,31 @@ window.FUND_SENT_DATA = {
       "tech_state": "TRANSITION",
       "tech_family": "TURNING",
       "tech_state_date": "2026-12-03",
-      "tech_confidence": 0.43,
-      "price_reading": "Technical reading stands alone",
+      "tech_confidence": 0.47,
+      "price_reading": "Turn backed by fundamentals",
       "lead_lag": {
         "timing": "STALE_REVISION",
         "delta_days": null,
         "eps_date": "2026-01-16",
         "tech_date": "2026-12-03",
-        "summary": "last revision was 329d ago (> 90d)"
+        "summary": "last revision was 337d ago (> 90d)"
       }
     },
     "NA9": {
       "code": "NA9",
-      "as_of": "2026-12-11",
+      "as_of": "2026-12-19",
       "window_days": 90,
       "periods": [
         "2026",
         "2027"
       ],
-      "gap_days": 11,
+      "gap_days": 7,
       "last_change": "2026-10-30",
       "last_sig_rev": "2026-10-30",
       "last_report": "2026-11-13",
       "analyst": {
         "code": "NA9",
-        "as_of": "2026-12-11",
+        "as_of": "2026-12-19",
         "window_days": 90,
         "bias": "INSUFFICIENT",
         "event_count": 0,
@@ -18716,8 +18759,8 @@ window.FUND_SENT_DATA = {
         "2027": -2.94
       },
       "market": {
-        "2026": -0.14,
-        "2027": -0.75
+        "2026": 0.0,
+        "2027": -1.18
       },
       "last_event": "DOWN 2026-10-30",
       "basis": "0 up / 2 down revision events, 90d, FY26,27",
@@ -18740,19 +18783,19 @@ window.FUND_SENT_DATA = {
     },
     "HABA": {
       "code": "HABA",
-      "as_of": "2026-12-11",
+      "as_of": "2026-12-19",
       "window_days": 90,
       "periods": [
         "2026",
         "2027"
       ],
-      "gap_days": 11,
+      "gap_days": 7,
       "last_change": "2026-12-04",
       "last_sig_rev": "2026-12-04",
       "last_report": "2026-11-10",
       "analyst": {
         "code": "HABA",
-        "as_of": "2026-12-11",
+        "as_of": "2026-12-19",
         "window_days": 90,
         "bias": "INSUFFICIENT",
         "event_count": 0,
@@ -18823,8 +18866,8 @@ window.FUND_SENT_DATA = {
         "2027": -111.11
       },
       "market": {
-        "2026": -0.14,
-        "2027": -0.75
+        "2026": 0.0,
+        "2027": -1.18
       },
       "last_event": "DOWN 2026-12-04",
       "basis": "0 up / 1 down revision events, 90d, FY26,27",
@@ -18835,7 +18878,7 @@ window.FUND_SENT_DATA = {
       "tech_state": "BASING",
       "tech_family": "TURNING",
       "tech_state_date": "2026-11-27",
-      "tech_confidence": 0.5,
+      "tech_confidence": 0.46,
       "price_reading": "Rebound without fundamental backing",
       "lead_lag": {
         "timing": "PRICE_LEADS",
@@ -18847,19 +18890,19 @@ window.FUND_SENT_DATA = {
     },
     "EIN": {
       "code": "EIN",
-      "as_of": "2026-12-11",
+      "as_of": "2026-12-19",
       "window_days": 90,
       "periods": [
         "2026",
         "2027"
       ],
-      "gap_days": 11,
+      "gap_days": 7,
       "last_change": "2026-12-11",
       "last_sig_rev": "2026-10-30",
       "last_report": "2026-04-29",
       "analyst": {
         "code": "EIN",
-        "as_of": "2026-12-11",
+        "as_of": "2026-12-19",
         "window_days": 90,
         "bias": "INSUFFICIENT",
         "event_count": 0,
@@ -18930,8 +18973,8 @@ window.FUND_SENT_DATA = {
         "2027": -4.69
       },
       "market": {
-        "2026": -0.14,
-        "2027": -0.75
+        "2026": 0.0,
+        "2027": -1.18
       },
       "last_event": "DOWN 2026-10-30",
       "basis": "0 up / 1 down revision events, 90d, FY26,27",
@@ -18939,10 +18982,10 @@ window.FUND_SENT_DATA = {
       "subsector_key": "home_construction_furnishings",
       "sector": "Consumer",
       "subsector": "Home Construction & Furnishings",
-      "tech_state": "COUNTERTREND",
-      "tech_family": "TURNING",
+      "tech_state": "PAUSE",
+      "tech_family": "PAUSE",
       "tech_state_date": "2026-11-11",
-      "tech_confidence": 0.72,
+      "tech_confidence": 0.65,
       "price_reading": "Technical reading stands alone",
       "lead_lag": {
         "timing": "FUNDAMENTALS_LEAD",
@@ -18954,19 +18997,19 @@ window.FUND_SENT_DATA = {
     },
     "ACT0": {
       "code": "ACT0",
-      "as_of": "2026-12-11",
+      "as_of": "2026-12-19",
       "window_days": 90,
       "periods": [
         "2026",
         "2027"
       ],
-      "gap_days": 11,
+      "gap_days": 7,
       "last_change": "2026-11-27",
       "last_sig_rev": null,
       "last_report": "2026-10-29",
       "analyst": {
         "code": "ACT0",
-        "as_of": "2026-12-11",
+        "as_of": "2026-12-19",
         "window_days": 90,
         "bias": "POSITIVE",
         "event_count": 3,
@@ -18983,7 +19026,7 @@ window.FUND_SENT_DATA = {
           "headline": "Original-Research: Alzchem Group AG (von Montega AG): Kaufen",
           "ret_w1": null,
           "ret_w2": null,
-          "w1_disp": "pending",
+          "w1_disp": "n/a",
           "w2_disp": "pending"
         },
         "summary": "POSITIVE (2 BUY / 0 HOLD / 0 SELL across 2 banks, 90d)"
@@ -19038,14 +19081,14 @@ window.FUND_SENT_DATA = {
       "flags": [],
       "ups": 0,
       "downs": 0,
-      "lean": "DOWN",
+      "lean": "FLAT",
       "drift": {
         "2026": 0.31,
         "2027": -2.75
       },
       "market": {
-        "2026": -0.14,
-        "2027": -0.75
+        "2026": 0.0,
+        "2027": -1.18
       },
       "last_event": null,
       "basis": "0 up / 0 down revision events, 90d, FY26,27",
@@ -19056,7 +19099,7 @@ window.FUND_SENT_DATA = {
       "tech_state": "TRANSITION",
       "tech_family": "TURNING",
       "tech_state_date": "2026-11-30",
-      "tech_confidence": 0.36,
+      "tech_confidence": 0.39,
       "price_reading": "Turn backed by fundamentals",
       "lead_lag": {
         "timing": "INSUFFICIENT",
@@ -19068,135 +19111,19 @@ window.FUND_SENT_DATA = {
     },
     "OBCK": {
       "code": "OBCK",
-      "as_of": "2026-12-11",
+      "as_of": "2026-12-19",
       "window_days": 90,
       "periods": [
         "2026",
         "2027"
       ],
-      "gap_days": 11,
-      "last_change": "2026-12-11",
+      "gap_days": 7,
+      "last_change": "2026-12-18",
       "last_sig_rev": "2026-12-11",
       "last_report": "2026-11-12",
       "analyst": {
         "code": "OBCK",
-        "as_of": "2026-12-11",
-        "window_days": 90,
-        "bias": "POSITIVE",
-        "event_count": 1,
-        "buy_count": 1,
-        "hold_count": 0,
-        "sell_count": 0,
-        "distinct_banks": 1,
-        "flags": [],
-        "latest_event": {
-          "date": "2026-09-15",
-          "bank": "Jefferies",
-          "bank_short": "Jefferies",
-          "sentiment": "BUY",
-          "headline": "ANALYSE-FLASH: Jefferies belaesst Ottobock auf 'Buy' - Ziel 83 Euro",
-          "ret_w1": 3.3457,
-          "ret_w2": -0.3717,
-          "w1_disp": "+3.3%",
-          "w2_disp": "-0.4%"
-        },
-        "summary": "POSITIVE (1 BUY / 0 HOLD / 0 SELL across 1 banks, 90d)"
-      },
-      "growth": {
-        "growth_pct": 13.0,
-        "growth_step": 0.39,
-        "is_growing": true,
-        "growth_ok": true,
-        "p_base": "2026",
-        "p_next": "2027",
-        "base_eps": 3.0,
-        "next_eps": 3.39,
-        "zero_guard": false,
-        "summary": "FY27/FY26 growth: +13.0% (3.00 -> 3.39 EUR)"
-      },
-      "consensus": {
-        "reaction": "DOWN",
-        "reaction_breadth": "2/2",
-        "up_periods": 0,
-        "down_periods": 2,
-        "flat_periods": 0,
-        "last_report_date": "2026-11-12",
-        "last_report_period": "26Q3",
-        "is_stale": false,
-        "periods_analyzed": [
-          "2026",
-          "2027"
-        ],
-        "details": {
-          "2026": {
-            "pre": 3.04,
-            "post": 3.0,
-            "delta": -0.04,
-            "pct": -1.32,
-            "direction": "DOWN"
-          },
-          "2027": {
-            "pre": 3.61,
-            "post": 3.39,
-            "delta": -0.22,
-            "pct": -6.09,
-            "direction": "DOWN"
-          }
-        },
-        "summary": "Reaction after 26Q3 (2026-11-12): DOWN (0 UP / 2 DOWN across 2 periods)"
-      },
-      "direction": "STABLE",
-      "base_direction": "STABLE",
-      "stance": "SUPPORTIVE",
-      "stance_reading": "Recommendation support without meaningful EPS revisions",
-      "flags": [
-        "WATCH_DOWN"
-      ],
-      "ups": 0,
-      "downs": 1,
-      "lean": "DOWN",
-      "drift": {
-        "2026": -1.32,
-        "2027": -6.61
-      },
-      "market": {
-        "2026": -0.14,
-        "2027": -0.75
-      },
-      "last_event": "DOWN 2026-12-11",
-      "basis": "0 up / 1 down revision events, 90d, FY26,27",
-      "sector_key": "pharma_healthcare",
-      "subsector_key": "medical_equipment",
-      "sector": "Pharma & Healthcare",
-      "subsector": "Medical Equipment",
-      "tech_state": "PAUSE",
-      "tech_family": "PAUSE",
-      "tech_state_date": "2026-12-08",
-      "tech_confidence": 0.56,
-      "price_reading": "Healthy pause",
-      "lead_lag": {
-        "timing": "SYNCHRONOUS",
-        "delta_days": 3,
-        "eps_date": "2026-12-11",
-        "tech_date": "2026-12-08",
-        "summary": "Contemporaneous (+3d)"
-      }
-    },
-    "DOU": {
-      "code": "DOU",
-      "as_of": "2026-12-11",
-      "window_days": 90,
-      "periods": [
-        "2026",
-        "2027"
-      ],
-      "gap_days": 11,
-      "last_change": "2026-12-11",
-      "last_sig_rev": "2026-09-08",
-      "last_report": "2026-12-10",
-      "analyst": {
-        "code": "DOU",
-        "as_of": "2026-12-11",
+        "as_of": "2026-12-19",
         "window_days": 90,
         "bias": "INSUFFICIENT",
         "event_count": 0,
@@ -19209,16 +19136,122 @@ window.FUND_SENT_DATA = {
         "summary": "no analyst events within 90d"
       },
       "growth": {
-        "growth_pct": -7.56,
-        "growth_step": -0.09,
+        "growth_pct": 12.25,
+        "growth_step": 0.37,
+        "is_growing": true,
+        "growth_ok": true,
+        "p_base": "2026",
+        "p_next": "2027",
+        "base_eps": 3.02,
+        "next_eps": 3.39,
+        "zero_guard": false,
+        "summary": "FY27/FY26 growth: +12.3% (3.02 -> 3.39 EUR)"
+      },
+      "consensus": {
+        "reaction": "DOWN",
+        "reaction_breadth": "1/2",
+        "up_periods": 0,
+        "down_periods": 1,
+        "flat_periods": 1,
+        "last_report_date": "2026-11-12",
+        "last_report_period": "26Q3",
+        "is_stale": false,
+        "periods_analyzed": [
+          "2026",
+          "2027"
+        ],
+        "details": {
+          "2026": {
+            "pre": 3.04,
+            "post": 3.02,
+            "delta": -0.02,
+            "pct": -0.66,
+            "direction": "FLAT"
+          },
+          "2027": {
+            "pre": 3.61,
+            "post": 3.39,
+            "delta": -0.22,
+            "pct": -6.09,
+            "direction": "DOWN"
+          }
+        },
+        "summary": "Reaction after 26Q3 (2026-11-12): DOWN (0 UP / 1 DOWN across 2 periods)"
+      },
+      "direction": "STABLE",
+      "base_direction": "STABLE",
+      "stance": "NEUTRAL",
+      "stance_reading": "Quiet, nothing to report",
+      "flags": [
+        "WATCH_DOWN"
+      ],
+      "ups": 0,
+      "downs": 1,
+      "lean": "DOWN",
+      "drift": {
+        "2026": -1.31,
+        "2027": -6.87
+      },
+      "market": {
+        "2026": 0.0,
+        "2027": -1.18
+      },
+      "last_event": "DOWN 2026-12-11",
+      "basis": "0 up / 1 down revision events, 90d, FY26,27",
+      "sector_key": "pharma_healthcare",
+      "subsector_key": "medical_equipment",
+      "sector": "Pharma & Healthcare",
+      "subsector": "Medical Equipment",
+      "tech_state": "TRANSITION",
+      "tech_family": "TURNING",
+      "tech_state_date": "2026-12-08",
+      "tech_confidence": 0.46,
+      "price_reading": "Technical reading stands alone",
+      "lead_lag": {
+        "timing": "SYNCHRONOUS",
+        "delta_days": 3,
+        "eps_date": "2026-12-11",
+        "tech_date": "2026-12-08",
+        "summary": "Contemporaneous (+3d)"
+      }
+    },
+    "DOU": {
+      "code": "DOU",
+      "as_of": "2026-12-19",
+      "window_days": 90,
+      "periods": [
+        "2026",
+        "2027"
+      ],
+      "gap_days": 7,
+      "last_change": "2026-12-18",
+      "last_sig_rev": "2026-12-18",
+      "last_report": "2026-12-10",
+      "analyst": {
+        "code": "DOU",
+        "as_of": "2026-12-19",
+        "window_days": 90,
+        "bias": "INSUFFICIENT",
+        "event_count": 0,
+        "buy_count": 0,
+        "hold_count": 0,
+        "sell_count": 0,
+        "distinct_banks": 0,
+        "flags": [],
+        "latest_event": null,
+        "summary": "no analyst events within 90d"
+      },
+      "growth": {
+        "growth_pct": -22.69,
+        "growth_step": -0.27,
         "is_growing": false,
         "growth_ok": false,
         "p_base": "2026",
         "p_next": "2027",
         "base_eps": 1.19,
-        "next_eps": 1.1,
+        "next_eps": 0.92,
         "zero_guard": false,
-        "summary": "FY27/FY26 growth: -7.6% (1.19 -> 1.10 EUR)"
+        "summary": "FY27/FY26 growth: -22.7% (1.19 -> 0.92 EUR)"
       },
       "consensus": {
         "reaction": "DOWN",
@@ -19236,66 +19269,67 @@ window.FUND_SENT_DATA = {
         "details": {
           "2027": {
             "pre": 1.13,
-            "post": 1.1,
-            "delta": -0.03,
-            "pct": -2.65,
+            "post": 0.92,
+            "delta": -0.21,
+            "pct": -18.58,
             "direction": "DOWN"
           }
         },
         "summary": "Reaction after 26Q4 (2026-12-10): DOWN (0 UP / 1 DOWN across 1 periods)"
       },
-      "direction": "STABLE",
-      "base_direction": "STABLE",
-      "stance": "NEUTRAL",
-      "stance_reading": "Quiet, nothing to report",
+      "direction": "DETERIORATING",
+      "base_direction": "DETERIORATING",
+      "stance": "PRESSURE",
+      "stance_reading": "Pressure: falling estimates, analysts silent",
       "flags": [
+        "WATCH_DOWN",
         "POST_REPORT_EARLY"
       ],
       "ups": 0,
-      "downs": 0,
+      "downs": 1,
       "lean": "DOWN",
       "drift": {
         "2026": 0.85,
-        "2027": -9.09
+        "2027": -23.97
       },
       "market": {
-        "2026": -0.14,
-        "2027": -0.75
+        "2026": 0.0,
+        "2027": -1.18
       },
-      "last_event": null,
-      "basis": "0 up / 0 down revision events, 90d, FY26,27",
+      "last_event": "DOWN 2026-12-18",
+      "basis": "0 up / 1 down revision events, 90d, FY26,27",
       "sector_key": "retail",
       "subsector_key": "retail_specialty",
       "sector": "Retail",
       "subsector": "Retail, Specialty",
-      "tech_state": "DOWNTREND",
-      "tech_family": "DOWN",
+      "tech_state": "TRANSITION",
+      "tech_family": "TURNING",
       "tech_state_date": "2026-11-20",
-      "tech_confidence": 0.5,
-      "price_reading": "Technical reading stands alone",
+      "tech_confidence": 0.59,
+      "price_reading": "Rebound without fundamental backing [Caution: Negative forward growth -22.7%]",
       "lead_lag": {
-        "timing": "STALE_REVISION",
-        "delta_days": null,
-        "eps_date": "2026-09-08",
+        "timing": "PRICE_LEADS",
+        "delta_days": 28,
+        "eps_date": "2026-12-18",
         "tech_date": "2026-11-20",
-        "summary": "last revision was 94d ago (> 90d)"
+        "summary": "Price leads fundamentals by 28 days"
       }
     },
     "JST": {
       "code": "JST",
-      "as_of": "2026-12-11",
+      "as_of": "2026-12-19",
       "window_days": 90,
       "periods": [
         "2026",
         "2027"
       ],
-      "gap_days": 11,
-      "last_change": "2026-11-13",
+      "gap_days": 7,
+      "last_change": "2026-12-18",
       "last_sig_rev": "2026-10-30",
       "last_report": "2026-11-12",
       "analyst": {
         "code": "JST",
-        "as_of": "2026-12-11",
+        "as_of": "2026-12-19",
         "window_days": 90,
         "bias": "INSUFFICIENT",
         "event_count": 0,
@@ -19308,23 +19342,25 @@ window.FUND_SENT_DATA = {
         "summary": "no analyst events within 90d"
       },
       "growth": {
-        "growth_pct": 16.39,
-        "growth_step": 0.9,
+        "growth_pct": 15.48,
+        "growth_step": 0.85,
         "is_growing": true,
         "growth_ok": true,
         "p_base": "2026",
         "p_next": "2027",
         "base_eps": 5.49,
-        "next_eps": 6.39,
+        "next_eps": 6.34,
         "zero_guard": false,
-        "summary": "FY27/FY26 growth: +16.4% (5.49 -> 6.39 EUR)"
+        "summary": "FY27/FY26 growth: +15.5% (5.49 -> 6.34 EUR)",
+        "pre_growth_pct": 12.95,
+        "effective_growth_pct": 12.95
       },
       "consensus": {
-        "reaction": "MIXED",
-        "reaction_breadth": "2/2",
-        "up_periods": 1,
+        "reaction": "DOWN",
+        "reaction_breadth": "1/2",
+        "up_periods": 0,
         "down_periods": 1,
-        "flat_periods": 0,
+        "flat_periods": 1,
         "last_report_date": "2026-11-12",
         "last_report_period": "26Q3",
         "is_stale": false,
@@ -19342,66 +19378,64 @@ window.FUND_SENT_DATA = {
           },
           "2027": {
             "pre": 6.28,
-            "post": 6.39,
-            "delta": 0.11,
-            "pct": 1.75,
-            "direction": "UP"
+            "post": 6.34,
+            "delta": 0.06,
+            "pct": 0.96,
+            "direction": "FLAT"
           }
         },
-        "summary": "Reaction after 26Q3 (2026-11-12): MIXED (1 UP / 1 DOWN across 2 periods)"
+        "summary": "Reaction after 26Q3 (2026-11-12): DOWN (0 UP / 1 DOWN across 2 periods)"
       },
-      "direction": "STABLE",
-      "base_direction": "STABLE",
+      "direction": "GROWTH_SLOWING",
+      "base_direction": "DETERIORATING",
       "stance": "NEUTRAL",
-      "stance_reading": "Quiet, nothing to report",
-      "flags": [
-        "CONFLICT"
-      ],
-      "ups": 1,
+      "stance_reading": "Growth intact, revisions negative; watch",
+      "flags": [],
+      "ups": 0,
       "downs": 3,
       "lean": "DOWN",
       "drift": {
-        "2026": -11.88,
-        "2027": -8.06
+        "2026": -14.35,
+        "2027": -11.2
       },
       "market": {
-        "2026": -0.14,
-        "2027": -0.75
+        "2026": 0.0,
+        "2027": -1.18
       },
       "last_event": "DOWN 2026-10-30",
-      "basis": "1 up / 3 down revision events, 90d, FY26,27",
+      "basis": "0 up / 3 down revision events, 90d, FY26,27",
       "sector_key": "automobile",
       "subsector_key": "auto_parts_equipment",
       "sector": "Automobile",
       "subsector": "Auto Parts & Equipment",
       "tech_state": "PAUSE",
       "tech_family": "PAUSE",
-      "tech_state_date": "2026-11-26",
+      "tech_state_date": "2026-12-11",
       "tech_confidence": 0.0,
       "price_reading": "Technical reading stands alone",
       "lead_lag": {
         "timing": "FUNDAMENTALS_LEAD",
-        "delta_days": -27,
+        "delta_days": -42,
         "eps_date": "2026-10-30",
-        "tech_date": "2026-11-26",
-        "summary": "Fundamentals lead price by 27 days"
+        "tech_date": "2026-12-11",
+        "summary": "Fundamentals lead price by 42 days"
       }
     },
     "PAT": {
       "code": "PAT",
-      "as_of": "2026-12-11",
+      "as_of": "2026-12-19",
       "window_days": 90,
       "periods": [
         "2026",
         "2027"
       ],
-      "gap_days": 11,
+      "gap_days": 7,
       "last_change": "2026-11-13",
       "last_sig_rev": "2026-11-11",
       "last_report": "2026-08-10",
       "analyst": {
         "code": "PAT",
-        "as_of": "2026-12-11",
+        "as_of": "2026-12-19",
         "window_days": 90,
         "bias": "INSUFFICIENT",
         "event_count": 0,
@@ -19466,14 +19500,14 @@ window.FUND_SENT_DATA = {
       ],
       "ups": 0,
       "downs": 1,
-      "lean": "FLAT",
+      "lean": "DOWN",
       "drift": {
-        "2026": -3.7,
-        "2027": -5.88
+        "2026": -7.14,
+        "2027": -8.57
       },
       "market": {
-        "2026": -0.14,
-        "2027": -0.75
+        "2026": 0.0,
+        "2027": -1.18
       },
       "last_event": "DOWN 2026-11-11",
       "basis": "0 up / 1 down revision events, 90d, FY26,27",
@@ -19483,32 +19517,32 @@ window.FUND_SENT_DATA = {
       "subsector": "Real Estate",
       "tech_state": "PULLBACK",
       "tech_family": "PAUSE",
-      "tech_state_date": "2026-11-05",
-      "tech_confidence": 0.75,
+      "tech_state_date": "2026-12-14",
+      "tech_confidence": 0.7,
       "price_reading": "Technical reading stands alone",
       "lead_lag": {
-        "timing": "PRICE_LEADS",
-        "delta_days": 6,
+        "timing": "FUNDAMENTALS_LEAD",
+        "delta_days": -33,
         "eps_date": "2026-11-11",
-        "tech_date": "2026-11-05",
-        "summary": "Price leads fundamentals by 6 days"
+        "tech_date": "2026-12-14",
+        "summary": "Fundamentals lead price by 33 days"
       }
     },
     "SFQ": {
       "code": "SFQ",
-      "as_of": "2026-12-11",
+      "as_of": "2026-12-19",
       "window_days": 90,
       "periods": [
         "2026",
         "2027"
       ],
-      "gap_days": 11,
+      "gap_days": 7,
       "last_change": "2026-11-27",
       "last_sig_rev": "2026-11-09",
       "last_report": "2026-11-05",
       "analyst": {
         "code": "SFQ",
-        "as_of": "2026-12-11",
+        "as_of": "2026-12-19",
         "window_days": 90,
         "bias": "INSUFFICIENT",
         "event_count": 0,
@@ -19579,8 +19613,8 @@ window.FUND_SENT_DATA = {
         "2027": 3.06
       },
       "market": {
-        "2026": -0.14,
-        "2027": -0.75
+        "2026": 0.0,
+        "2027": -1.18
       },
       "last_event": "UP 2026-11-09",
       "basis": "1 up / 0 down revision events, 90d, FY26,27",
@@ -19588,10 +19622,10 @@ window.FUND_SENT_DATA = {
       "subsector_key": "auto_parts_equipment",
       "sector": "Automobile",
       "subsector": "Auto Parts & Equipment",
-      "tech_state": "PULLBACK",
-      "tech_family": "PAUSE",
+      "tech_state": "CONTINUATION",
+      "tech_family": "UP",
       "tech_state_date": "2026-11-12",
-      "tech_confidence": 0.8,
+      "tech_confidence": 0.82,
       "price_reading": "Technical reading stands alone",
       "lead_lag": {
         "timing": "SYNCHRONOUS",
@@ -19603,19 +19637,19 @@ window.FUND_SENT_DATA = {
     },
     "SPG": {
       "code": "SPG",
-      "as_of": "2026-12-11",
+      "as_of": "2026-12-19",
       "window_days": 90,
       "periods": [
         "2026",
         "2027"
       ],
-      "gap_days": 11,
+      "gap_days": 7,
       "last_change": "2026-12-11",
       "last_sig_rev": "2026-03-20",
       "last_report": "2026-08-05",
       "analyst": {
         "code": "SPG",
-        "as_of": "2026-12-11",
+        "as_of": "2026-12-19",
         "window_days": 90,
         "bias": "POSITIVE",
         "event_count": 1,
@@ -19632,7 +19666,7 @@ window.FUND_SENT_DATA = {
           "headline": "ANALYSE-FLASH: JPMorgan hebt Ziel fuer Springer Nature auf 34 Euro - 'Overweight'",
           "ret_w1": null,
           "ret_w2": null,
-          "w1_disp": "pending",
+          "w1_disp": "n/a",
           "w2_disp": "pending"
         },
         "summary": "POSITIVE (1 BUY / 0 HOLD / 0 SELL across 1 banks, 90d)"
@@ -19695,8 +19729,8 @@ window.FUND_SENT_DATA = {
         "2027": 3.89
       },
       "market": {
-        "2026": -0.14,
-        "2027": -0.75
+        "2026": 0.0,
+        "2027": -1.18
       },
       "last_event": null,
       "basis": "0 up / 0 down revision events, 90d, FY26,27",
@@ -19704,34 +19738,34 @@ window.FUND_SENT_DATA = {
       "subsector_key": "publishing_printing",
       "sector": "Media",
       "subsector": "Publishing & Printing",
-      "tech_state": "PAUSE",
+      "tech_state": "PULLBACK",
       "tech_family": "PAUSE",
       "tech_state_date": "2026-09-18",
-      "tech_confidence": 0.75,
+      "tech_confidence": 0.79,
       "price_reading": "Healthy pause",
       "lead_lag": {
         "timing": "STALE_REVISION",
         "delta_days": null,
         "eps_date": "2026-03-20",
         "tech_date": "2026-09-18",
-        "summary": "last revision was 266d ago (> 90d)"
+        "summary": "last revision was 274d ago (> 90d)"
       }
     },
     "STM": {
       "code": "STM",
-      "as_of": "2026-12-11",
+      "as_of": "2026-12-19",
       "window_days": 90,
       "periods": [
         "2026",
         "2027"
       ],
-      "gap_days": 11,
+      "gap_days": 7,
       "last_change": "2026-12-11",
       "last_sig_rev": "2026-12-11",
       "last_report": "2026-12-07",
       "analyst": {
         "code": "STM",
-        "as_of": "2026-12-11",
+        "as_of": "2026-12-19",
         "window_days": 90,
         "bias": "INSUFFICIENT",
         "event_count": 0,
@@ -19795,8 +19829,8 @@ window.FUND_SENT_DATA = {
         "2027": 1.64
       },
       "market": {
-        "2026": -0.14,
-        "2027": -0.75
+        "2026": 0.0,
+        "2027": -1.18
       },
       "last_event": "UP 2026-12-11",
       "basis": "1 up / 1 down revision events, 90d, FY26,27",
@@ -19804,34 +19838,34 @@ window.FUND_SENT_DATA = {
       "subsector_key": "industrial_machinery",
       "sector": "Industrial",
       "subsector": "Industrial Machinery",
-      "tech_state": "COUNTERTREND",
+      "tech_state": "TRANSITION",
       "tech_family": "TURNING",
-      "tech_state_date": "2026-11-06",
-      "tech_confidence": 0.43,
+      "tech_state_date": "2026-12-11",
+      "tech_confidence": 0.55,
       "price_reading": "Turn backed by fundamentals",
       "lead_lag": {
-        "timing": "PRICE_LEADS",
-        "delta_days": 35,
+        "timing": "SYNCHRONOUS",
+        "delta_days": 0,
         "eps_date": "2026-12-11",
-        "tech_date": "2026-11-06",
-        "summary": "Price leads fundamentals by 35 days"
+        "tech_date": "2026-12-11",
+        "summary": "Contemporaneous (+0d)"
       }
     },
     "V1NC": {
       "code": "V1NC",
-      "as_of": "2026-12-11",
+      "as_of": "2026-12-19",
       "window_days": 90,
       "periods": [
         "2026",
         "2027"
       ],
-      "gap_days": 11,
+      "gap_days": 7,
       "last_change": "2026-11-12",
       "last_sig_rev": "2026-09-08",
       "last_report": "2026-01-11",
       "analyst": {
         "code": "V1NC",
-        "as_of": "2026-12-11",
+        "as_of": "2026-12-19",
         "window_days": 90,
         "bias": "INSUFFICIENT",
         "event_count": 0,
@@ -19886,8 +19920,8 @@ window.FUND_SENT_DATA = {
         "2027": 4.65
       },
       "market": {
-        "2026": -0.14,
-        "2027": -0.75
+        "2026": 0.0,
+        "2027": -1.18
       },
       "last_event": null,
       "basis": "0 up / 0 down revision events, 90d, FY26,27",
@@ -19905,24 +19939,24 @@ window.FUND_SENT_DATA = {
         "delta_days": null,
         "eps_date": "2026-09-08",
         "tech_date": "2026-12-07",
-        "summary": "last revision was 94d ago (> 90d)"
+        "summary": "last revision was 102d ago (> 90d)"
       }
     },
     "WAC": {
       "code": "WAC",
-      "as_of": "2026-12-11",
+      "as_of": "2026-12-19",
       "window_days": 90,
       "periods": [
         "2026",
         "2027"
       ],
-      "gap_days": 11,
+      "gap_days": 7,
       "last_change": "2026-12-04",
       "last_sig_rev": "2026-11-20",
       "last_report": "2026-11-12",
       "analyst": {
         "code": "WAC",
-        "as_of": "2026-12-11",
+        "as_of": "2026-12-19",
         "window_days": 90,
         "bias": "NEUTRAL",
         "event_count": 1,
@@ -20003,8 +20037,8 @@ window.FUND_SENT_DATA = {
         "2027": -5.31
       },
       "market": {
-        "2026": -0.14,
-        "2027": -0.75
+        "2026": 0.0,
+        "2027": -1.18
       },
       "last_event": "DOWN 2026-11-20",
       "basis": "0 up / 1 down revision events, 90d, FY26,27",
@@ -20012,34 +20046,34 @@ window.FUND_SENT_DATA = {
       "subsector_key": "industrial_machinery",
       "sector": "Industrial",
       "subsector": "Industrial Machinery",
-      "tech_state": "PAUSE",
-      "tech_family": "PAUSE",
-      "tech_state_date": "2026-11-04",
-      "tech_confidence": 0.47,
+      "tech_state": "TRANSITION",
+      "tech_family": "TURNING",
+      "tech_state_date": "2026-12-17",
+      "tech_confidence": 0.55,
       "price_reading": "Technical reading stands alone",
       "lead_lag": {
-        "timing": "PRICE_LEADS",
-        "delta_days": 16,
+        "timing": "FUNDAMENTALS_LEAD",
+        "delta_days": -27,
         "eps_date": "2026-11-20",
-        "tech_date": "2026-11-04",
-        "summary": "Price leads fundamentals by 16 days"
+        "tech_date": "2026-12-17",
+        "summary": "Fundamentals lead price by 27 days"
       }
     },
     "GYC": {
       "code": "GYC",
-      "as_of": "2026-12-11",
+      "as_of": "2026-12-19",
       "window_days": 90,
       "periods": [
         "2026",
         "2027"
       ],
-      "gap_days": 11,
+      "gap_days": 7,
       "last_change": "2026-12-11",
       "last_sig_rev": "2026-12-11",
       "last_report": "2026-03-11",
       "analyst": {
         "code": "GYC",
-        "as_of": "2026-12-11",
+        "as_of": "2026-12-19",
         "window_days": 90,
         "bias": "INSUFFICIENT",
         "event_count": 0,
@@ -20103,18 +20137,18 @@ window.FUND_SENT_DATA = {
         "STALE_REPORT"
       ],
       "ups": 1,
-      "downs": 6,
+      "downs": 5,
       "lean": "MIXED",
       "drift": {
-        "2026": 4.65,
-        "2027": -46.58
+        "2026": 16.38,
+        "2027": -36.07
       },
       "market": {
-        "2026": -0.14,
-        "2027": -0.75
+        "2026": 0.0,
+        "2027": -1.18
       },
       "last_event": "DOWN 2026-12-11",
-      "basis": "1 up / 6 down revision events, 90d, FY26,27",
+      "basis": "1 up / 5 down revision events, 90d, FY26,27",
       "sector_key": "financial_services",
       "subsector_key": "real_estate",
       "sector": "Financial Services",
@@ -20122,7 +20156,7 @@ window.FUND_SENT_DATA = {
       "tech_state": "TRANSITION",
       "tech_family": "TURNING",
       "tech_state_date": "2026-10-28",
-      "tech_confidence": 0.62,
+      "tech_confidence": 0.65,
       "price_reading": "Technical reading stands alone",
       "lead_lag": {
         "timing": "PRICE_LEADS",
@@ -20134,19 +20168,19 @@ window.FUND_SENT_DATA = {
     },
     "BFSA": {
       "code": "BFSA",
-      "as_of": "2026-12-11",
+      "as_of": "2026-12-19",
       "window_days": 90,
       "periods": [
         "2026",
         "2027"
       ],
-      "gap_days": 11,
-      "last_change": "2026-12-11",
+      "gap_days": 7,
+      "last_change": "2026-12-18",
       "last_sig_rev": "2026-12-11",
       "last_report": "2026-10-29",
       "analyst": {
         "code": "BFSA",
-        "as_of": "2026-12-11",
+        "as_of": "2026-12-19",
         "window_days": 90,
         "bias": "POSITIVE",
         "event_count": 3,
@@ -20171,16 +20205,16 @@ window.FUND_SENT_DATA = {
         "summary": "POSITIVE (3 BUY / 0 HOLD / 0 SELL across 3 banks, 90d)"
       },
       "growth": {
-        "growth_pct": 7.28,
-        "growth_step": 0.22,
+        "growth_pct": 6.84,
+        "growth_step": 0.21,
         "is_growing": true,
         "growth_ok": true,
         "p_base": "2026",
         "p_next": "2027",
-        "base_eps": 3.02,
-        "next_eps": 3.24,
+        "base_eps": 3.07,
+        "next_eps": 3.28,
         "zero_guard": false,
-        "summary": "FY27/FY26 growth: +7.3% (3.02 -> 3.24 EUR)"
+        "summary": "FY27/FY26 growth: +6.8% (3.07 -> 3.28 EUR)"
       },
       "consensus": {
         "reaction": "UP",
@@ -20198,16 +20232,16 @@ window.FUND_SENT_DATA = {
         "details": {
           "2026": {
             "pre": 2.6,
-            "post": 3.02,
-            "delta": 0.42,
-            "pct": 16.15,
+            "post": 3.07,
+            "delta": 0.47,
+            "pct": 18.08,
             "direction": "UP"
           },
           "2027": {
             "pre": 2.83,
-            "post": 3.24,
-            "delta": 0.41,
-            "pct": 14.49,
+            "post": 3.28,
+            "delta": 0.45,
+            "pct": 15.9,
             "direction": "UP"
           }
         },
@@ -20224,12 +20258,12 @@ window.FUND_SENT_DATA = {
       "downs": 0,
       "lean": "UP",
       "drift": {
-        "2026": 15.71,
-        "2027": 16.13
+        "2026": 17.62,
+        "2027": 17.56
       },
       "market": {
-        "2026": -0.14,
-        "2027": -0.75
+        "2026": 0.0,
+        "2027": -1.18
       },
       "last_event": "UP 2026-12-11",
       "basis": "5 up / 0 down revision events, 90d, FY26,27",
@@ -20237,11 +20271,11 @@ window.FUND_SENT_DATA = {
       "subsector_key": "industrial_products_services",
       "sector": "Industrial",
       "subsector": "Industrial Products & Services",
-      "tech_state": "CONTINUATION",
-      "tech_family": "UP",
+      "tech_state": "PULLBACK",
+      "tech_family": "PAUSE",
       "tech_state_date": "2026-12-09",
       "tech_confidence": 0.0,
-      "price_reading": "Confirmed strength",
+      "price_reading": "Healthy pause",
       "lead_lag": {
         "timing": "SYNCHRONOUS",
         "delta_days": 2,
@@ -20252,19 +20286,19 @@ window.FUND_SENT_DATA = {
     },
     "TNIE": {
       "code": "TNIE",
-      "as_of": "2026-12-11",
+      "as_of": "2026-12-19",
       "window_days": 90,
       "periods": [
         "2026",
         "2027"
       ],
-      "gap_days": 11,
+      "gap_days": 7,
       "last_change": "2026-11-20",
       "last_sig_rev": "2026-11-20",
       "last_report": "2026-08-20",
       "analyst": {
         "code": "TNIE",
-        "as_of": "2026-12-11",
+        "as_of": "2026-12-19",
         "window_days": 90,
         "bias": "POSITIVE",
         "event_count": 1,
@@ -20345,8 +20379,8 @@ window.FUND_SENT_DATA = {
         "2027": -1.72
       },
       "market": {
-        "2026": -0.14,
-        "2027": -0.75
+        "2026": 0.0,
+        "2027": -1.18
       },
       "last_event": "UP 2026-11-20",
       "basis": "1 up / 1 down revision events, 90d, FY26,27",
@@ -20354,44 +20388,54 @@ window.FUND_SENT_DATA = {
       "subsector_key": "leisure_goods_services",
       "sector": "Consumer",
       "subsector": "Leisure, Goods & Services",
-      "tech_state": "PAUSE",
+      "tech_state": "PULLBACK",
       "tech_family": "PAUSE",
-      "tech_state_date": "2026-12-08",
-      "tech_confidence": 0.54,
+      "tech_state_date": "2026-12-17",
+      "tech_confidence": 0.0,
       "price_reading": "Healthy pause",
       "lead_lag": {
         "timing": "FUNDAMENTALS_LEAD",
-        "delta_days": -18,
+        "delta_days": -27,
         "eps_date": "2026-11-20",
-        "tech_date": "2026-12-08",
-        "summary": "Fundamentals lead price by 18 days"
+        "tech_date": "2026-12-17",
+        "summary": "Fundamentals lead price by 27 days"
       }
     },
     "RDC": {
       "code": "RDC",
-      "as_of": "2026-12-11",
+      "as_of": "2026-12-19",
       "window_days": 90,
       "periods": [
         "2026",
         "2027"
       ],
-      "gap_days": 11,
+      "gap_days": 7,
       "last_change": "2026-12-11",
       "last_sig_rev": "2026-12-11",
       "last_report": "2026-10-29",
       "analyst": {
         "code": "RDC",
-        "as_of": "2026-12-11",
+        "as_of": "2026-12-19",
         "window_days": 90,
-        "bias": "INSUFFICIENT",
-        "event_count": 0,
-        "buy_count": 0,
+        "bias": "POSITIVE",
+        "event_count": 1,
+        "buy_count": 1,
         "hold_count": 0,
         "sell_count": 0,
-        "distinct_banks": 0,
+        "distinct_banks": 1,
         "flags": [],
-        "latest_event": null,
-        "summary": "no analyst events within 90d"
+        "latest_event": {
+          "date": "2026-12-17",
+          "bank": "Jefferies",
+          "bank_short": "Jefferies",
+          "sentiment": "BUY",
+          "headline": "ANALYSE-FLASH: Jefferies belaesst Redcare Pharmacy auf 'Buy' - Ziel 97 Euro",
+          "ret_w1": null,
+          "ret_w2": null,
+          "w1_disp": "pending",
+          "w2_disp": "pending"
+        },
+        "summary": "POSITIVE (1 BUY / 0 HOLD / 0 SELL across 1 banks, 90d)"
       },
       "growth": {
         "growth_pct": 100.0,
@@ -20438,8 +20482,8 @@ window.FUND_SENT_DATA = {
       },
       "direction": "STABLE",
       "base_direction": "STABLE",
-      "stance": "NEUTRAL",
-      "stance_reading": "Quiet, nothing to report",
+      "stance": "SUPPORTIVE",
+      "stance_reading": "Recommendation support without meaningful EPS revisions",
       "flags": [
         "CONFLICT"
       ],
@@ -20451,8 +20495,8 @@ window.FUND_SENT_DATA = {
         "2027": 14.41
       },
       "market": {
-        "2026": -0.14,
-        "2027": -0.75
+        "2026": 0.0,
+        "2027": -1.18
       },
       "last_event": "DOWN 2026-12-11",
       "basis": "2 up / 2 down revision events, 90d, FY26,27",
@@ -20462,32 +20506,32 @@ window.FUND_SENT_DATA = {
       "subsector": "Retail, Internet",
       "tech_state": "PAUSE",
       "tech_family": "PAUSE",
-      "tech_state_date": "2026-11-09",
-      "tech_confidence": 0.47,
-      "price_reading": "Technical reading stands alone",
+      "tech_state_date": "2026-12-15",
+      "tech_confidence": 0.51,
+      "price_reading": "Healthy pause",
       "lead_lag": {
-        "timing": "PRICE_LEADS",
-        "delta_days": 32,
+        "timing": "SYNCHRONOUS",
+        "delta_days": -4,
         "eps_date": "2026-12-11",
-        "tech_date": "2026-11-09",
-        "summary": "Price leads fundamentals by 32 days"
+        "tech_date": "2026-12-15",
+        "summary": "Contemporaneous (-4d)"
       }
     },
     "AAD": {
       "code": "AAD",
-      "as_of": "2026-12-11",
+      "as_of": "2026-12-19",
       "window_days": 90,
       "periods": [
         "2026",
         "2027"
       ],
-      "gap_days": 11,
+      "gap_days": 7,
       "last_change": "2026-11-13",
       "last_sig_rev": "2026-11-13",
       "last_report": "2026-11-02",
       "analyst": {
         "code": "AAD",
-        "as_of": "2026-12-11",
+        "as_of": "2026-12-19",
         "window_days": 90,
         "bias": "INSUFFICIENT",
         "event_count": 0,
@@ -20560,8 +20604,8 @@ window.FUND_SENT_DATA = {
         "2027": -3.76
       },
       "market": {
-        "2026": -0.14,
-        "2027": -0.75
+        "2026": 0.0,
+        "2027": -1.18
       },
       "last_event": "DOWN 2026-11-13",
       "basis": "0 up / 2 down revision events, 90d, FY26,27",
@@ -20569,10 +20613,10 @@ window.FUND_SENT_DATA = {
       "subsector_key": "industrial_products_services",
       "sector": "Industrial",
       "subsector": "Industrial Products & Services",
-      "tech_state": "TRANSITION",
+      "tech_state": "COUNTERTREND",
       "tech_family": "TURNING",
       "tech_state_date": "2026-11-27",
-      "tech_confidence": 0.52,
+      "tech_confidence": 0.61,
       "price_reading": "Rebound without fundamental backing",
       "lead_lag": {
         "timing": "FUNDAMENTALS_LEAD",
@@ -20584,19 +20628,19 @@ window.FUND_SENT_DATA = {
     },
     "BYW6": {
       "code": "BYW6",
-      "as_of": "2026-12-11",
+      "as_of": "2026-12-19",
       "window_days": 90,
       "periods": [
         "2026",
         "2027"
       ],
-      "gap_days": 11,
+      "gap_days": 7,
       "last_change": "2026-01-11",
       "last_sig_rev": "2026-01-11",
       "last_report": "2026-10-30",
       "analyst": {
         "code": "BYW6",
-        "as_of": "2026-12-11",
+        "as_of": "2026-12-19",
         "window_days": 90,
         "bias": "INSUFFICIENT",
         "event_count": 0,
@@ -20649,8 +20693,8 @@ window.FUND_SENT_DATA = {
         "2027": 0.0
       },
       "market": {
-        "2026": -0.14,
-        "2027": -0.75
+        "2026": 0.0,
+        "2027": -1.18
       },
       "last_event": null,
       "basis": "0 up / 0 down revision events, 90d, FY26,27",
@@ -20661,31 +20705,31 @@ window.FUND_SENT_DATA = {
       "tech_state": "BASING",
       "tech_family": "TURNING",
       "tech_state_date": "2026-10-12",
-      "tech_confidence": 0.42,
+      "tech_confidence": 0.48,
       "price_reading": "Technical reading stands alone",
       "lead_lag": {
         "timing": "STALE_REVISION",
         "delta_days": null,
         "eps_date": "2026-01-11",
         "tech_date": "2026-10-12",
-        "summary": "last revision was 334d ago (> 90d)"
+        "summary": "last revision was 342d ago (> 90d)"
       }
     },
     "BVB": {
       "code": "BVB",
-      "as_of": "2026-12-11",
+      "as_of": "2026-12-19",
       "window_days": 90,
       "periods": [
         "2026",
         "2027"
       ],
-      "gap_days": 11,
+      "gap_days": 7,
       "last_change": "2026-11-20",
       "last_sig_rev": "2026-11-20",
       "last_report": "2026-09-28",
       "analyst": {
         "code": "BVB",
-        "as_of": "2026-12-11",
+        "as_of": "2026-12-19",
         "window_days": 90,
         "bias": "INSUFFICIENT",
         "event_count": 0,
@@ -20748,8 +20792,8 @@ window.FUND_SENT_DATA = {
         "2027": -25.0
       },
       "market": {
-        "2026": -0.14,
-        "2027": -0.75
+        "2026": 0.0,
+        "2027": -1.18
       },
       "last_event": "DOWN 2026-11-20",
       "basis": "0 up / 1 down revision events, 90d, FY26,27",
@@ -20757,34 +20801,34 @@ window.FUND_SENT_DATA = {
       "subsector_key": "movies_entertainment",
       "sector": "Media",
       "subsector": "Movies & Entertainment",
-      "tech_state": "PULLBACK",
-      "tech_family": "PAUSE",
-      "tech_state_date": "2026-12-03",
-      "tech_confidence": 0.76,
+      "tech_state": "DOWNTREND",
+      "tech_family": "DOWN",
+      "tech_state_date": "2026-12-17",
+      "tech_confidence": 0.59,
       "price_reading": "Technical reading stands alone",
       "lead_lag": {
         "timing": "FUNDAMENTALS_LEAD",
-        "delta_days": -13,
+        "delta_days": -27,
         "eps_date": "2026-11-20",
-        "tech_date": "2026-12-03",
-        "summary": "Fundamentals lead price by 13 days"
+        "tech_date": "2026-12-17",
+        "summary": "Fundamentals lead price by 27 days"
       }
     },
     "PCZ": {
       "code": "PCZ",
-      "as_of": "2026-12-11",
+      "as_of": "2026-12-19",
       "window_days": 90,
       "periods": [
         "2026",
         "2027"
       ],
-      "gap_days": 11,
-      "last_change": "2026-12-04",
+      "gap_days": 7,
+      "last_change": "2026-12-18",
       "last_sig_rev": "2026-12-04",
       "last_report": "2026-03-19",
       "analyst": {
         "code": "PCZ",
-        "as_of": "2026-12-11",
+        "as_of": "2026-12-19",
         "window_days": 90,
         "bias": "INSUFFICIENT",
         "event_count": 0,
@@ -20797,16 +20841,16 @@ window.FUND_SENT_DATA = {
         "summary": "no analyst events within 90d"
       },
       "growth": {
-        "growth_pct": 45.74,
-        "growth_step": 0.59,
+        "growth_pct": 48.46,
+        "growth_step": 0.63,
         "is_growing": true,
         "growth_ok": true,
         "p_base": "2026",
         "p_next": "2027",
-        "base_eps": 1.29,
-        "next_eps": 1.88,
+        "base_eps": 1.3,
+        "next_eps": 1.93,
         "zero_guard": false,
-        "summary": "FY27/FY26 growth: +45.7% (1.29 -> 1.88 EUR)"
+        "summary": "FY27/FY26 growth: +48.5% (1.30 -> 1.93 EUR)"
       },
       "consensus": {
         "reaction": "DOWN",
@@ -20824,16 +20868,16 @@ window.FUND_SENT_DATA = {
         "details": {
           "2026": {
             "pre": 1.95,
-            "post": 1.29,
-            "delta": -0.66,
-            "pct": -33.85,
+            "post": 1.3,
+            "delta": -0.65,
+            "pct": -33.33,
             "direction": "DOWN"
           },
           "2027": {
             "pre": 2.35,
-            "post": 1.88,
-            "delta": -0.47,
-            "pct": -20.0,
+            "post": 1.93,
+            "delta": -0.42,
+            "pct": -17.87,
             "direction": "DOWN"
           }
         },
@@ -20850,12 +20894,12 @@ window.FUND_SENT_DATA = {
       "downs": 0,
       "lean": "UP",
       "drift": {
-        "2026": 3.2,
-        "2027": 8.05
+        "2026": 4.0,
+        "2027": 10.92
       },
       "market": {
-        "2026": -0.14,
-        "2027": -0.75
+        "2026": 0.0,
+        "2027": -1.18
       },
       "last_event": "UP 2026-12-04",
       "basis": "2 up / 0 down revision events, 90d, FY26,27",
@@ -20866,7 +20910,7 @@ window.FUND_SENT_DATA = {
       "tech_state": "CONTINUATION",
       "tech_family": "UP",
       "tech_state_date": "2026-11-11",
-      "tech_confidence": 0.79,
+      "tech_confidence": 0.75,
       "price_reading": "Confirmed strength",
       "lead_lag": {
         "timing": "PRICE_LEADS",
@@ -20878,53 +20922,53 @@ window.FUND_SENT_DATA = {
     },
     "TTK": {
       "code": "TTK",
-      "as_of": "2026-12-11",
+      "as_of": "2026-12-19",
       "window_days": 90,
       "periods": [
         "2026",
         "2027"
       ],
-      "gap_days": 11,
-      "last_change": "2026-11-20",
-      "last_sig_rev": "2026-11-20",
+      "gap_days": 7,
+      "last_change": "2026-12-18",
+      "last_sig_rev": "2026-12-18",
       "last_report": "2026-10-28",
       "analyst": {
         "code": "TTK",
-        "as_of": "2026-12-11",
+        "as_of": "2026-12-19",
         "window_days": 90,
         "bias": "POSITIVE",
-        "event_count": 1,
+        "event_count": 2,
         "buy_count": 1,
         "hold_count": 0,
         "sell_count": 0,
         "distinct_banks": 1,
         "flags": [],
         "latest_event": {
-          "date": "2026-10-29",
+          "date": "2026-12-17",
           "bank": "Montega AG",
           "bank_short": "Montega AG",
           "sentiment": "BUY",
           "headline": "Original-Research: TAKKT AG (von Montega AG): Kaufen",
-          "ret_w1": -15.0943,
-          "ret_w2": -17.3585,
-          "w1_disp": "-15.1%",
-          "w2_disp": "-17.4%"
+          "ret_w1": null,
+          "ret_w2": null,
+          "w1_disp": "pending",
+          "w2_disp": "pending"
         },
         "summary": "POSITIVE (1 BUY / 0 HOLD / 0 SELL across 1 banks, 90d)"
       },
       "growth": {
-        "growth_pct": 85.71,
-        "growth_step": 0.54,
+        "growth_pct": 86.96,
+        "growth_step": 0.6,
         "is_growing": true,
         "growth_ok": true,
         "p_base": "2026",
         "p_next": "2027",
-        "base_eps": -0.63,
+        "base_eps": -0.69,
         "next_eps": -0.09,
         "zero_guard": false,
-        "summary": "FY27/FY26 growth: +85.7% (-0.63 -> -0.09 EUR)",
+        "summary": "FY27/FY26 growth: +87.0% (-0.69 -> -0.09 EUR)",
         "pre_growth_pct": 163.33,
-        "effective_growth_pct": 85.71
+        "effective_growth_pct": 86.96
       },
       "consensus": {
         "reaction": "DOWN",
@@ -20942,9 +20986,9 @@ window.FUND_SENT_DATA = {
         "details": {
           "2026": {
             "pre": -0.3,
-            "post": -0.63,
-            "delta": -0.33,
-            "pct": -110.0,
+            "post": -0.69,
+            "delta": -0.39,
+            "pct": -130.0,
             "direction": "DOWN"
           },
           "2027": {
@@ -20965,18 +21009,18 @@ window.FUND_SENT_DATA = {
         "SEVERE_CUT"
       ],
       "ups": 0,
-      "downs": 3,
+      "downs": 4,
       "lean": "DOWN",
       "drift": {
-        "2026": -110.0,
+        "2026": -130.0,
         "2027": -147.37
       },
       "market": {
-        "2026": -0.14,
-        "2027": -0.75
+        "2026": 0.0,
+        "2027": -1.18
       },
-      "last_event": "DOWN 2026-11-20",
-      "basis": "0 up / 3 down revision events, 90d, FY26,27",
+      "last_event": "DOWN 2026-12-18",
+      "basis": "0 up / 4 down revision events, 90d, FY26,27",
       "sector_key": "industrial",
       "subsector_key": "industrial_products_services",
       "sector": "Industrial",
@@ -20984,31 +21028,31 @@ window.FUND_SENT_DATA = {
       "tech_state": "PAUSE",
       "tech_family": "PAUSE",
       "tech_state_date": "2026-12-09",
-      "tech_confidence": 0.6,
+      "tech_confidence": 0.56,
       "price_reading": "Unresolved, wait",
       "lead_lag": {
-        "timing": "FUNDAMENTALS_LEAD",
-        "delta_days": -19,
-        "eps_date": "2026-11-20",
+        "timing": "PRICE_LEADS",
+        "delta_days": 9,
+        "eps_date": "2026-12-18",
         "tech_date": "2026-12-09",
-        "summary": "Fundamentals lead price by 19 days"
+        "summary": "Price leads fundamentals by 9 days"
       }
     },
     "V6C": {
       "code": "V6C",
-      "as_of": "2026-12-11",
+      "as_of": "2026-12-19",
       "window_days": 90,
       "periods": [
         "2026",
         "2027"
       ],
-      "gap_days": 11,
+      "gap_days": 7,
       "last_change": "2026-12-11",
       "last_sig_rev": "2026-12-11",
       "last_report": "2026-11-12",
       "analyst": {
         "code": "V6C",
-        "as_of": "2026-12-11",
+        "as_of": "2026-12-19",
         "window_days": 90,
         "bias": "INSUFFICIENT",
         "event_count": 0,
@@ -21078,8 +21122,8 @@ window.FUND_SENT_DATA = {
         "2027": 35.9
       },
       "market": {
-        "2026": -0.14,
-        "2027": -0.75
+        "2026": 0.0,
+        "2027": -1.18
       },
       "last_event": "UP 2026-12-11",
       "basis": "2 up / 1 down revision events, 90d, FY26,27",
@@ -21087,10 +21131,10 @@ window.FUND_SENT_DATA = {
       "subsector_key": "advanced_industrial_equipment",
       "sector": "Industrial",
       "subsector": "Advanced Industrial Equipment",
-      "tech_state": "PULLBACK",
+      "tech_state": "PAUSE",
       "tech_family": "PAUSE",
       "tech_state_date": "2026-12-03",
-      "tech_confidence": 0.78,
+      "tech_confidence": 0.66,
       "price_reading": "Healthy pause",
       "lead_lag": {
         "timing": "PRICE_LEADS",
@@ -21102,19 +21146,19 @@ window.FUND_SENT_DATA = {
     },
     "GXI": {
       "code": "GXI",
-      "as_of": "2026-12-11",
+      "as_of": "2026-12-19",
       "window_days": 90,
       "periods": [
         "2026",
         "2027"
       ],
-      "gap_days": 11,
-      "last_change": "2026-12-11",
+      "gap_days": 7,
+      "last_change": "2026-12-18",
       "last_sig_rev": "2026-12-11",
       "last_report": "2026-10-15",
       "analyst": {
         "code": "GXI",
-        "as_of": "2026-12-11",
+        "as_of": "2026-12-19",
         "window_days": 90,
         "bias": "INSUFFICIENT",
         "event_count": 0,
@@ -21127,16 +21171,16 @@ window.FUND_SENT_DATA = {
         "summary": "no analyst events within 90d"
       },
       "growth": {
-        "growth_pct": 38.17,
-        "growth_step": 0.71,
+        "growth_pct": 36.02,
+        "growth_step": 0.67,
         "is_growing": true,
         "growth_ok": true,
         "p_base": "2026",
         "p_next": "2027",
         "base_eps": 1.86,
-        "next_eps": 2.57,
+        "next_eps": 2.53,
         "zero_guard": false,
-        "summary": "FY27/FY26 growth: +38.2% (1.86 -> 2.57 EUR)"
+        "summary": "FY27/FY26 growth: +36.0% (1.86 -> 2.53 EUR)"
       },
       "consensus": {
         "reaction": "MIXED",
@@ -21161,9 +21205,9 @@ window.FUND_SENT_DATA = {
           },
           "2027": {
             "pre": 2.68,
-            "post": 2.57,
-            "delta": -0.11,
-            "pct": -4.1,
+            "post": 2.53,
+            "delta": -0.15,
+            "pct": -5.6,
             "direction": "DOWN"
           }
         },
@@ -21181,11 +21225,11 @@ window.FUND_SENT_DATA = {
       "lean": "DOWN",
       "drift": {
         "2026": 1.64,
-        "2027": -4.1
+        "2027": -5.6
       },
       "market": {
-        "2026": -0.14,
-        "2027": -0.75
+        "2026": 0.0,
+        "2027": -1.18
       },
       "last_event": "FLAT 2026-12-11",
       "basis": "2 up / 2 down revision events, 90d, FY26,27",
@@ -21193,10 +21237,10 @@ window.FUND_SENT_DATA = {
       "subsector_key": "health_care",
       "sector": "Pharma & Healthcare",
       "subsector": "Health Care",
-      "tech_state": "CONTINUATION",
-      "tech_family": "UP",
+      "tech_state": "PULLBACK",
+      "tech_family": "PAUSE",
       "tech_state_date": "2026-11-27",
-      "tech_confidence": 0.75,
+      "tech_confidence": 0.72,
       "price_reading": "Technical reading stands alone",
       "lead_lag": {
         "timing": "PRICE_LEADS",
@@ -21208,19 +21252,19 @@ window.FUND_SENT_DATA = {
     },
     "ADN1": {
       "code": "ADN1",
-      "as_of": "2026-12-11",
+      "as_of": "2026-12-19",
       "window_days": 90,
       "periods": [
         "2026",
         "2027"
       ],
-      "gap_days": 11,
-      "last_change": "2026-11-27",
+      "gap_days": 7,
+      "last_change": "2026-12-18",
       "last_sig_rev": "2026-11-12",
       "last_report": "2026-11-11",
       "analyst": {
         "code": "ADN1",
-        "as_of": "2026-12-11",
+        "as_of": "2026-12-19",
         "window_days": 90,
         "bias": "INSUFFICIENT",
         "event_count": 0,
@@ -21233,16 +21277,16 @@ window.FUND_SENT_DATA = {
         "summary": "no analyst events within 90d"
       },
       "growth": {
-        "growth_pct": 34.59,
-        "growth_step": 1.56,
+        "growth_pct": 35.25,
+        "growth_step": 1.59,
         "is_growing": true,
         "growth_ok": true,
         "p_base": "2026",
         "p_next": "2027",
         "base_eps": 4.51,
-        "next_eps": 6.07,
+        "next_eps": 6.1,
         "zero_guard": false,
-        "summary": "FY27/FY26 growth: +34.6% (4.51 -> 6.07 EUR)"
+        "summary": "FY27/FY26 growth: +35.3% (4.51 -> 6.10 EUR)"
       },
       "consensus": {
         "reaction": "UP",
@@ -21267,9 +21311,9 @@ window.FUND_SENT_DATA = {
           },
           "2027": {
             "pre": 5.77,
-            "post": 6.07,
-            "delta": 0.3,
-            "pct": 5.2,
+            "post": 6.1,
+            "delta": 0.33,
+            "pct": 5.72,
             "direction": "UP"
           }
         },
@@ -21280,31 +21324,31 @@ window.FUND_SENT_DATA = {
       "stance": "SUPPORTIVE",
       "stance_reading": "Estimates lead, analysts not yet convinced / silent",
       "flags": [
-        "CONFLICT",
+        "WATCH_UP",
         "POST_REPORT_EARLY"
       ],
       "ups": 1,
-      "downs": 1,
+      "downs": 0,
       "lean": "UP",
       "drift": {
-        "2026": 4.4,
-        "2027": 3.58
+        "2026": 10.0,
+        "2027": 7.58
       },
       "market": {
-        "2026": -0.14,
-        "2027": -0.75
+        "2026": 0.0,
+        "2027": -1.18
       },
       "last_event": "UP 2026-11-12",
-      "basis": "1 up / 1 down revision events, 90d, FY26,27",
+      "basis": "1 up / 0 down revision events, 90d, FY26,27",
       "sector_key": "software",
       "subsector_key": "it_services",
       "sector": "Software",
       "subsector": "IT-Services",
-      "tech_state": "CONTINUATION",
-      "tech_family": "UP",
+      "tech_state": "PULLBACK",
+      "tech_family": "PAUSE",
       "tech_state_date": "2026-10-08",
-      "tech_confidence": 0.85,
-      "price_reading": "Confirmed strength",
+      "tech_confidence": 0.83,
+      "price_reading": "Healthy pause",
       "lead_lag": {
         "timing": "PRICE_LEADS",
         "delta_days": 35,
@@ -21315,19 +21359,19 @@ window.FUND_SENT_DATA = {
     },
     "FYB": {
       "code": "FYB",
-      "as_of": "2026-12-11",
+      "as_of": "2026-12-19",
       "window_days": 90,
       "periods": [
         "2026",
         "2027"
       ],
-      "gap_days": 11,
+      "gap_days": 7,
       "last_change": "2026-12-11",
       "last_sig_rev": "2026-12-11",
       "last_report": "2026-08-12",
       "analyst": {
         "code": "FYB",
-        "as_of": "2026-12-11",
+        "as_of": "2026-12-19",
         "window_days": 90,
         "bias": "POSITIVE",
         "event_count": 3,
@@ -21344,7 +21388,7 @@ window.FUND_SENT_DATA = {
           "headline": "ANALYSE-FLASH: Berenberg belaesst Formycon auf 'Buy' - Ziel 27 Euro",
           "ret_w1": null,
           "ret_w2": null,
-          "w1_disp": "pending",
+          "w1_disp": "n/a",
           "w2_disp": "pending"
         },
         "summary": "POSITIVE (2 BUY / 0 HOLD / 0 SELL across 2 banks, 90d)"
@@ -21408,8 +21452,8 @@ window.FUND_SENT_DATA = {
         "2027": -156.2
       },
       "market": {
-        "2026": -0.14,
-        "2027": -0.75
+        "2026": 0.0,
+        "2027": -1.18
       },
       "last_event": "DOWN 2026-12-11",
       "basis": "2 up / 4 down revision events, 90d, FY26,27",
@@ -21420,7 +21464,7 @@ window.FUND_SENT_DATA = {
       "tech_state": "TRANSITION",
       "tech_family": "TURNING",
       "tech_state_date": "2026-12-01",
-      "tech_confidence": 0.53,
+      "tech_confidence": 0.49,
       "price_reading": "Turn backed by fundamentals",
       "lead_lag": {
         "timing": "PRICE_LEADS",
@@ -21432,19 +21476,19 @@ window.FUND_SENT_DATA = {
     },
     "BRNK": {
       "code": "BRNK",
-      "as_of": "2026-12-11",
+      "as_of": "2026-12-19",
       "window_days": 90,
       "periods": [
         "2026",
         "2027"
       ],
-      "gap_days": 11,
-      "last_change": "2026-11-20",
-      "last_sig_rev": "2026-11-20",
+      "gap_days": 7,
+      "last_change": "2026-12-18",
+      "last_sig_rev": "2026-12-18",
       "last_report": "2026-04-29",
       "analyst": {
         "code": "BRNK",
-        "as_of": "2026-12-11",
+        "as_of": "2026-12-19",
         "window_days": 90,
         "bias": "INSUFFICIENT",
         "event_count": 0,
@@ -21457,16 +21501,16 @@ window.FUND_SENT_DATA = {
         "summary": "no analyst events within 90d"
       },
       "growth": {
-        "growth_pct": 56.62,
-        "growth_step": 1.71,
-        "is_growing": true,
-        "growth_ok": true,
+        "growth_pct": -153.33,
+        "growth_step": -0.23,
+        "is_growing": false,
+        "growth_ok": false,
         "p_base": "2026",
         "p_next": "2027",
-        "base_eps": -3.02,
-        "next_eps": -1.31,
+        "base_eps": -0.15,
+        "next_eps": -0.38,
         "zero_guard": false,
-        "summary": "FY27/FY26 growth: +56.6% (-3.02 -> -1.31 EUR)"
+        "summary": "FY27/FY26 growth: -153.3% (-0.15 -> -0.38 EUR)"
       },
       "consensus": {
         "reaction": "DOWN",
@@ -21484,42 +21528,42 @@ window.FUND_SENT_DATA = {
         "details": {
           "2026": {
             "pre": -0.03,
-            "post": -3.02,
-            "delta": -2.99,
-            "pct": -9966.67,
+            "post": -0.15,
+            "delta": -0.12,
+            "pct": -400.0,
             "direction": "DOWN"
           },
           "2027": {
             "pre": 0.1,
-            "post": -1.31,
-            "delta": -1.41,
-            "pct": -1410.0,
+            "post": -0.38,
+            "delta": -0.48,
+            "pct": -480.0,
             "direction": "DOWN"
           }
         },
         "summary": "Reaction after 2025 (2026-04-29): DOWN (0 UP / 2 DOWN across 2 periods) [STALE]"
       },
-      "direction": "DETERIORATING",
-      "base_direction": "DETERIORATING",
-      "stance": "PRESSURE",
-      "stance_reading": "Pressure: falling estimates, analysts silent",
+      "direction": "STABLE",
+      "base_direction": "STABLE",
+      "stance": "NEUTRAL",
+      "stance_reading": "Quiet, nothing to report",
       "flags": [
-        "SEVERE_CUT",
+        "CONFLICT",
         "STALE_REPORT"
       ],
-      "ups": 0,
+      "ups": 1,
       "downs": 2,
-      "lean": "DOWN",
+      "lean": "MIXED",
       "drift": {
-        "2026": -674.36,
-        "2027": -1210.0
+        "2026": 61.54,
+        "2027": -280.0
       },
       "market": {
-        "2026": -0.14,
-        "2027": -0.75
+        "2026": 0.0,
+        "2027": -1.18
       },
-      "last_event": "DOWN 2026-11-20",
-      "basis": "0 up / 2 down revision events, 90d, FY26,27",
+      "last_event": "UP 2026-12-18",
+      "basis": "1 up / 2 down revision events, 90d, FY26,27",
       "sector_key": "financial_services",
       "subsector_key": "real_estate",
       "sector": "Financial Services",
@@ -21527,138 +21571,140 @@ window.FUND_SENT_DATA = {
       "tech_state": "COUNTERTREND",
       "tech_family": "TURNING",
       "tech_state_date": "2026-12-02",
-      "tech_confidence": 0.0,
-      "price_reading": "Rebound without fundamental backing",
+      "tech_confidence": 0.61,
+      "price_reading": "Technical reading stands alone",
       "lead_lag": {
-        "timing": "FUNDAMENTALS_LEAD",
-        "delta_days": -12,
-        "eps_date": "2026-11-20",
+        "timing": "PRICE_LEADS",
+        "delta_days": 16,
+        "eps_date": "2026-12-18",
         "tech_date": "2026-12-02",
-        "summary": "Fundamentals lead price by 12 days"
+        "summary": "Price leads fundamentals by 16 days"
       }
     },
     "NCH2": {
       "code": "NCH2",
-      "as_of": "2026-12-11",
+      "as_of": "2026-12-19",
       "window_days": 90,
       "periods": [
         "2026",
         "2027"
       ],
-      "gap_days": 11,
-      "last_change": "2026-11-27",
-      "last_sig_rev": "2026-11-27",
-      "last_report": "2026-08-12",
+      "gap_days": 7,
+      "last_change": "2026-12-18",
+      "last_sig_rev": "2026-12-18",
+      "last_report": "2026-12-16",
       "analyst": {
         "code": "NCH2",
-        "as_of": "2026-12-11",
+        "as_of": "2026-12-19",
         "window_days": 90,
-        "bias": "INSUFFICIENT",
-        "event_count": 0,
+        "bias": "NEUTRAL",
+        "event_count": 1,
         "buy_count": 0,
-        "hold_count": 0,
+        "hold_count": 1,
         "sell_count": 0,
-        "distinct_banks": 0,
+        "distinct_banks": 1,
         "flags": [],
-        "latest_event": null,
-        "summary": "no analyst events within 90d"
+        "latest_event": {
+          "date": "2026-12-17",
+          "bank": "Deutsche Bank",
+          "bank_short": "Deutsche Bk",
+          "sentiment": "HOLD",
+          "headline": "ANALYSE-FLASH: Deutsche Bank senkt Ziel fuer Thyssenkrupp Nucera - 'Hold'",
+          "ret_w1": null,
+          "ret_w2": null,
+          "w1_disp": "pending",
+          "w2_disp": "pending"
+        },
+        "summary": "NEUTRAL (0 BUY / 1 HOLD / 0 SELL across 1 banks, 90d)"
       },
       "growth": {
         "growth_pct": 100.0,
-        "growth_step": 0.92,
+        "growth_step": 0.84,
         "is_growing": true,
         "growth_ok": true,
         "p_base": "2026",
         "p_next": "2027",
         "base_eps": -0.84,
-        "next_eps": 0.08,
-        "zero_guard": true,
-        "summary": "FY27/FY26 growth: +100.0% (-0.84 -> 0.08 EUR) [near-zero guard]"
+        "next_eps": 0.0,
+        "zero_guard": false,
+        "summary": "FY27/FY26 growth: +100.0% (-0.84 -> 0.00 EUR)"
       },
       "consensus": {
         "reaction": "DOWN",
-        "reaction_breadth": "2/2",
+        "reaction_breadth": "1/1",
         "up_periods": 0,
-        "down_periods": 2,
+        "down_periods": 1,
         "flat_periods": 0,
-        "last_report_date": "2026-08-12",
-        "last_report_period": "26Q3",
-        "is_stale": true,
+        "last_report_date": "2026-12-16",
+        "last_report_period": "26Q4",
+        "is_stale": false,
         "periods_analyzed": [
           "2026",
           "2027"
         ],
         "details": {
-          "2026": {
-            "pre": -0.35,
-            "post": -0.84,
-            "delta": -0.49,
-            "pct": -140.0,
-            "direction": "DOWN"
-          },
           "2027": {
-            "pre": 0.09,
-            "post": 0.08,
-            "delta": -0.01,
-            "pct": -11.11,
+            "pre": 0.08,
+            "post": 0.0,
+            "delta": -0.08,
+            "pct": -100.0,
             "direction": "DOWN"
           }
         },
-        "summary": "Reaction after 26Q3 (2026-08-12): DOWN (0 UP / 2 DOWN across 2 periods) [STALE]"
+        "summary": "Reaction after 26Q4 (2026-12-16): DOWN (0 UP / 1 DOWN across 1 periods)"
       },
-      "direction": "STABLE",
-      "base_direction": "STABLE",
+      "direction": "GROWTH_SLOWING",
+      "base_direction": "DETERIORATING",
       "stance": "NEUTRAL",
-      "stance_reading": "Quiet, nothing to report",
+      "stance_reading": "Growth intact, revisions negative; watch",
       "flags": [
-        "WATCH_DOWN",
-        "STALE_REPORT"
+        "POST_REPORT_EARLY"
       ],
       "ups": 0,
-      "downs": 1,
+      "downs": 2,
       "lean": "DOWN",
       "drift": {
         "2026": -47.37,
-        "2027": -38.46
+        "2027": -100.0
       },
       "market": {
-        "2026": -0.14,
-        "2027": -0.75
+        "2026": 0.0,
+        "2027": -1.18
       },
-      "last_event": "DOWN 2026-11-27",
-      "basis": "0 up / 1 down revision events, 90d, FY26,27",
+      "last_event": "DOWN 2026-12-18",
+      "basis": "0 up / 2 down revision events, 90d, FY26,27",
       "sector_key": "industrial",
       "subsector_key": "renewable_energies",
       "sector": "Industrial",
       "subsector": "Renewable Energies",
-      "tech_state": "TRANSITION",
+      "tech_state": "COUNTERTREND",
       "tech_family": "TURNING",
-      "tech_state_date": "2026-11-19",
-      "tech_confidence": 0.35,
+      "tech_state_date": "2026-12-16",
+      "tech_confidence": 0.39,
       "price_reading": "Technical reading stands alone",
       "lead_lag": {
-        "timing": "PRICE_LEADS",
-        "delta_days": 8,
-        "eps_date": "2026-11-27",
-        "tech_date": "2026-11-19",
-        "summary": "Price leads fundamentals by 8 days"
+        "timing": "SYNCHRONOUS",
+        "delta_days": 2,
+        "eps_date": "2026-12-18",
+        "tech_date": "2026-12-16",
+        "summary": "Contemporaneous (+2d)"
       }
     },
     "PSM": {
       "code": "PSM",
-      "as_of": "2026-12-11",
+      "as_of": "2026-12-19",
       "window_days": 90,
       "periods": [
         "2026",
         "2027"
       ],
-      "gap_days": 11,
+      "gap_days": 7,
       "last_change": "2026-12-11",
       "last_sig_rev": "2026-12-11",
       "last_report": "2026-11-12",
       "analyst": {
         "code": "PSM",
-        "as_of": "2026-12-11",
+        "as_of": "2026-12-19",
         "window_days": 90,
         "bias": "POSITIVE",
         "event_count": 1,
@@ -21738,8 +21784,8 @@ window.FUND_SENT_DATA = {
         "2027": -17.74
       },
       "market": {
-        "2026": -0.14,
-        "2027": -0.75
+        "2026": 0.0,
+        "2027": -1.18
       },
       "last_event": "DOWN 2026-12-11",
       "basis": "1 up / 3 down revision events, 90d, FY26,27",
@@ -21747,34 +21793,34 @@ window.FUND_SENT_DATA = {
       "subsector_key": "broadcasting",
       "sector": "Media",
       "subsector": "Broadcasting",
-      "tech_state": "COUNTERTREND",
+      "tech_state": "TRANSITION",
       "tech_family": "TURNING",
-      "tech_state_date": "2026-10-29",
+      "tech_state_date": "2026-12-14",
       "tech_confidence": 0.5,
       "price_reading": "Turn backed by fundamentals",
       "lead_lag": {
-        "timing": "PRICE_LEADS",
-        "delta_days": 43,
+        "timing": "SYNCHRONOUS",
+        "delta_days": -3,
         "eps_date": "2026-12-11",
-        "tech_date": "2026-10-29",
-        "summary": "Price leads fundamentals by 43 days"
+        "tech_date": "2026-12-14",
+        "summary": "Contemporaneous (-3d)"
       }
     },
     "SBS": {
       "code": "SBS",
-      "as_of": "2026-12-11",
+      "as_of": "2026-12-19",
       "window_days": 90,
       "periods": [
         "2026",
         "2027"
       ],
-      "gap_days": 11,
+      "gap_days": 7,
       "last_change": "2026-11-27",
       "last_sig_rev": "2026-11-27",
       "last_report": "2026-11-12",
       "analyst": {
         "code": "SBS",
-        "as_of": "2026-12-11",
+        "as_of": "2026-12-19",
         "window_days": 90,
         "bias": "INSUFFICIENT",
         "event_count": 0,
@@ -21844,8 +21890,8 @@ window.FUND_SENT_DATA = {
         "2027": 4.52
       },
       "market": {
-        "2026": -0.14,
-        "2027": -0.75
+        "2026": 0.0,
+        "2027": -1.18
       },
       "last_event": "UP 2026-11-27",
       "basis": "3 up / 1 down revision events, 90d, FY26,27",
@@ -21853,10 +21899,10 @@ window.FUND_SENT_DATA = {
       "subsector_key": "medical_technology",
       "sector": "Pharma & Healthcare",
       "subsector": "Medical Technology",
-      "tech_state": "PULLBACK",
+      "tech_state": "PAUSE",
       "tech_family": "PAUSE",
       "tech_state_date": "2026-11-05",
-      "tech_confidence": 0.73,
+      "tech_confidence": 0.79,
       "price_reading": "Technical reading stands alone",
       "lead_lag": {
         "timing": "PRICE_LEADS",
@@ -21868,19 +21914,19 @@ window.FUND_SENT_DATA = {
     },
     "TIMA": {
       "code": "TIMA",
-      "as_of": "2026-12-11",
+      "as_of": "2026-12-19",
       "window_days": 90,
       "periods": [
         "2026",
         "2027"
       ],
-      "gap_days": 11,
+      "gap_days": 7,
       "last_change": "2026-12-04",
       "last_sig_rev": "2026-11-11",
       "last_report": "2026-11-04",
       "analyst": {
         "code": "TIMA",
-        "as_of": "2026-12-11",
+        "as_of": "2026-12-19",
         "window_days": 90,
         "bias": "POSITIVE",
         "event_count": 3,
@@ -21898,7 +21944,7 @@ window.FUND_SENT_DATA = {
           "ret_w1": null,
           "ret_w2": null,
           "w1_disp": "n/a",
-          "w2_disp": "pending"
+          "w2_disp": "n/a"
         },
         "summary": "POSITIVE (1 BUY / 0 HOLD / 0 SELL across 1 banks, 90d)"
       },
@@ -21960,8 +22006,8 @@ window.FUND_SENT_DATA = {
         "2027": 2.79
       },
       "market": {
-        "2026": -0.14,
-        "2027": -0.75
+        "2026": 0.0,
+        "2027": -1.18
       },
       "last_event": "FLAT 2026-11-11",
       "basis": "0 up / 0 down revision events, 90d, FY26,27",
@@ -21972,7 +22018,7 @@ window.FUND_SENT_DATA = {
       "tech_state": "PULLBACK",
       "tech_family": "PAUSE",
       "tech_state_date": "2026-11-11",
-      "tech_confidence": 0.74,
+      "tech_confidence": 0.79,
       "price_reading": "Healthy pause",
       "lead_lag": {
         "timing": "SYNCHRONOUS",
@@ -21984,19 +22030,19 @@ window.FUND_SENT_DATA = {
     },
     "NOA3": {
       "code": "NOA3",
-      "as_of": "2026-12-11",
+      "as_of": "2026-12-19",
       "window_days": 90,
       "periods": [
         "2026",
         "2027"
       ],
-      "gap_days": 11,
+      "gap_days": 7,
       "last_change": "2026-11-20",
       "last_sig_rev": "2024-04-20",
       "last_report": "2026-10-11",
       "analyst": {
         "code": "NOA3",
-        "as_of": "2026-12-11",
+        "as_of": "2026-12-19",
         "window_days": 90,
         "bias": "INSUFFICIENT",
         "event_count": 0,
@@ -22066,8 +22112,8 @@ window.FUND_SENT_DATA = {
         "2027": 4.88
       },
       "market": {
-        "2026": -0.14,
-        "2027": -0.75
+        "2026": 0.0,
+        "2027": -1.18
       },
       "last_event": null,
       "basis": "0 up / 0 down revision events, 90d, FY26,27",
@@ -22075,34 +22121,34 @@ window.FUND_SENT_DATA = {
       "subsector_key": "communications_technology",
       "sector": "Technology",
       "subsector": "Communications Technology",
-      "tech_state": "PAUSE",
-      "tech_family": "PAUSE",
+      "tech_state": "TRANSITION",
+      "tech_family": "TURNING",
       "tech_state_date": "2026-12-09",
-      "tech_confidence": 0.51,
-      "price_reading": "Healthy pause",
+      "tech_confidence": 0.63,
+      "price_reading": "Turn backed by fundamentals",
       "lead_lag": {
         "timing": "STALE_REVISION",
         "delta_days": null,
         "eps_date": "2024-04-20",
         "tech_date": "2026-12-09",
-        "summary": "last revision was 965d ago (> 90d)"
+        "summary": "last revision was 973d ago (> 90d)"
       }
     },
     "KCO": {
       "code": "KCO",
-      "as_of": "2026-12-11",
+      "as_of": "2026-12-19",
       "window_days": 90,
       "periods": [
         "2026",
         "2027"
       ],
-      "gap_days": 11,
+      "gap_days": 7,
       "last_change": "2026-07-03",
       "last_sig_rev": "2026-07-03",
       "last_report": "2026-04-12",
       "analyst": {
         "code": "KCO",
-        "as_of": "2026-12-11",
+        "as_of": "2026-12-19",
         "window_days": 90,
         "bias": "INSUFFICIENT",
         "event_count": 0,
@@ -22172,8 +22218,8 @@ window.FUND_SENT_DATA = {
         "2027": 0.0
       },
       "market": {
-        "2026": -0.14,
-        "2027": -0.75
+        "2026": 0.0,
+        "2027": -1.18
       },
       "last_event": null,
       "basis": "0 up / 0 down revision events, 90d, FY26,27",
@@ -22189,24 +22235,24 @@ window.FUND_SENT_DATA = {
       "lead_lag": {
         "timing": "INSUFFICIENT",
         "delta_days": null,
-        "summary": "price action unavailable: Execution failed on sql 'SELECT date, Open as open, High as high, Low as low, Close as close, wUB, wMA, wLB, wMA9 FROM s_KCO WHERE date >= '2025-12-16' and date <= '2026-12-11' ORDER BY date ASC': (MySQLdb.ProgrammingError) (1146, \"Table 'nb.s_kco' doesn't exist\")\n[SQL: SELECT date, Open as open, High as high, Low as low, Close as close, wUB, wMA, wLB, wMA9 FROM s_KCO WHERE date >= '2025-12-16' and date <= '2026-12-11' ORDER BY date ASC]\n(Background on this error at: https://sqlalche.me/e/20/f405)"
+        "summary": "price action unavailable: Execution failed on sql 'SELECT date, Open as open, High as high, Low as low, Close as close, wUB, wMA, wLB, wMA9 FROM s_KCO WHERE date >= '2025-12-24' and date <= '2026-12-19' ORDER BY date ASC': (MySQLdb.ProgrammingError) (1146, \"Table 'nb.s_kco' doesn't exist\")\n[SQL: SELECT date, Open as open, High as high, Low as low, Close as close, wUB, wMA, wLB, wMA9 FROM s_KCO WHERE date >= '2025-12-24' and date <= '2026-12-19' ORDER BY date ASC]\n(Background on this error at: https://sqlalche.me/e/20/f405)"
       }
     },
     "PSAN": {
       "code": "PSAN",
-      "as_of": "2026-12-11",
+      "as_of": "2026-12-19",
       "window_days": 90,
       "periods": [
         "2026",
         "2027"
       ],
-      "gap_days": 11,
+      "gap_days": 7,
       "last_change": "2026-11-13",
       "last_sig_rev": "2026-11-13",
       "last_report": "2026-01-11",
       "analyst": {
         "code": "PSAN",
-        "as_of": "2026-12-11",
+        "as_of": "2026-12-19",
         "window_days": 90,
         "bias": "INSUFFICIENT",
         "event_count": 0,
@@ -22228,9 +22274,7 @@ window.FUND_SENT_DATA = {
         "base_eps": -0.67,
         "next_eps": 0.61,
         "zero_guard": true,
-        "summary": "FY27/FY26 growth: +100.0% (-0.67 -> 0.61 EUR) [near-zero guard]",
-        "pre_growth_pct": 78.79,
-        "effective_growth_pct": 78.79
+        "summary": "FY27/FY26 growth: +100.0% (-0.67 -> 0.61 EUR) [near-zero guard]"
       },
       "consensus": {
         "reaction": "DOWN",
@@ -22263,27 +22307,27 @@ window.FUND_SENT_DATA = {
         },
         "summary": "Reaction after 2025 (2026-01-11): DOWN (0 UP / 2 DOWN across 2 periods) [STALE]"
       },
-      "direction": "DETERIORATING",
-      "base_direction": "DETERIORATING",
-      "stance": "PRESSURE",
-      "stance_reading": "Pressure: falling estimates, analysts silent",
+      "direction": "STABLE",
+      "base_direction": "STABLE",
+      "stance": "NEUTRAL",
+      "stance_reading": "Quiet, nothing to report",
       "flags": [
-        "SEVERE_CUT",
+        "WATCH_DOWN",
         "STALE_REPORT"
       ],
       "ups": 0,
-      "downs": 2,
+      "downs": 1,
       "lean": "DOWN",
       "drift": {
-        "2026": -570.0,
-        "2027": -37.76
+        "2026": -191.3,
+        "2027": -21.79
       },
       "market": {
-        "2026": -0.14,
-        "2027": -0.75
+        "2026": 0.0,
+        "2027": -1.18
       },
       "last_event": "DOWN 2026-11-13",
-      "basis": "0 up / 2 down revision events, 90d, FY26,27",
+      "basis": "0 up / 1 down revision events, 90d, FY26,27",
       "sector_key": "software",
       "subsector_key": "software",
       "sector": "Software",
@@ -22296,24 +22340,24 @@ window.FUND_SENT_DATA = {
       "lead_lag": {
         "timing": "INSUFFICIENT",
         "delta_days": null,
-        "summary": "price action unavailable: Execution failed on sql 'SELECT date, Open as open, High as high, Low as low, Close as close, wUB, wMA, wLB, wMA9 FROM s_PSAN WHERE date >= '2025-12-16' and date <= '2026-12-11' ORDER BY date ASC': (MySQLdb.ProgrammingError) (1146, \"Table 'nb.s_psan' doesn't exist\")\n[SQL: SELECT date, Open as open, High as high, Low as low, Close as close, wUB, wMA, wLB, wMA9 FROM s_PSAN WHERE date >= '2025-12-16' and date <= '2026-12-11' ORDER BY date ASC]\n(Background on this error at: https://sqlalche.me/e/20/f405)"
+        "summary": "price action unavailable: Execution failed on sql 'SELECT date, Open as open, High as high, Low as low, Close as close, wUB, wMA, wLB, wMA9 FROM s_PSAN WHERE date >= '2025-12-24' and date <= '2026-12-19' ORDER BY date ASC': (MySQLdb.ProgrammingError) (1146, \"Table 'nb.s_psan' doesn't exist\")\n[SQL: SELECT date, Open as open, High as high, Low as low, Close as close, wUB, wMA, wLB, wMA9 FROM s_PSAN WHERE date >= '2025-12-24' and date <= '2026-12-19' ORDER BY date ASC]\n(Background on this error at: https://sqlalche.me/e/20/f405)"
       }
     },
     "WUW": {
       "code": "WUW",
-      "as_of": "2026-12-11",
+      "as_of": "2026-12-19",
       "window_days": 90,
       "periods": [
         "2026",
         "2027"
       ],
-      "gap_days": 11,
+      "gap_days": 7,
       "last_change": "2026-09-08",
       "last_sig_rev": "2026-09-08",
       "last_report": "2026-03-27",
       "analyst": {
         "code": "WUW",
-        "as_of": "2026-12-11",
+        "as_of": "2026-12-19",
         "window_days": 90,
         "bias": "INSUFFICIENT",
         "event_count": 0,
@@ -22383,8 +22427,8 @@ window.FUND_SENT_DATA = {
         "2027": 0.0
       },
       "market": {
-        "2026": -0.14,
-        "2027": -0.75
+        "2026": 0.0,
+        "2027": -1.18
       },
       "last_event": null,
       "basis": "0 up / 0 down revision events, 90d, FY26,27",
