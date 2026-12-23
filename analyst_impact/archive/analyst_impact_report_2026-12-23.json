@@ -1,0 +1,158 @@
+{
+ "date": "2026-12-23",
+ "generated": "2026-12-23 22:03:10",
+ "schema": 1,
+ "indexes": [
+  "DAX",
+  "MDAX",
+  "SDAX",
+  "PDAX",
+  "CDAX"
+ ],
+ "meta": {
+  "start_date": "2026-12-23",
+  "end_date": "2026-12-23",
+  "bank_filter": null,
+  "sentiment_filter": null,
+  "benchmark": false,
+  "count": 4
+ },
+ "records": [
+  {
+   "stock_code": "TPE",
+   "index": "SDAX",
+   "event_date": "2026-12-23",
+   "analyst_bank": "Montega AG",
+   "sentiment": "BUY",
+   "headline": "Original-Research: PVA TePla AG (von Montega AG): Kaufen",
+   "price_t0": 25.0,
+   "source": null,
+   "ret_d0": 0.0,
+   "ret_d1": null,
+   "ret_d3": null,
+   "ret_w1": null,
+   "ret_w2": null,
+   "ret_m1": null,
+   "ret_m3": null,
+   "ret_m6": null,
+   "ret_m12": null
+  },
+  {
+   "stock_code": "SZG",
+   "index": "MDAX",
+   "event_date": "2026-12-23",
+   "analyst_bank": "Jefferies",
+   "sentiment": "BUY",
+   "headline": "ANALYSE-FLASH: Jefferies senkt Ziel fuer Salzgitter auf 62 Euro - 'Buy'",
+   "price_t0": 50.85,
+   "source": "bank",
+   "ret_d0": 0.0,
+   "ret_d1": null,
+   "ret_d3": null,
+   "ret_w1": null,
+   "ret_w2": null,
+   "ret_m1": null,
+   "ret_m3": null,
+   "ret_m6": null,
+   "ret_m12": null
+  },
+  {
+   "stock_code": "PUM",
+   "index": "MDAX",
+   "event_date": "2026-12-23",
+   "analyst_bank": "Jefferies",
+   "sentiment": "HOLD",
+   "headline": "ANALYSE-FLASH: Jefferies senkt Ziel fuer Puma SE auf 18,90 Euro - 'Hold'",
+   "price_t0": 18.44,
+   "source": "bank",
+   "ret_d0": 0.0,
+   "ret_d1": null,
+   "ret_d3": null,
+   "ret_w1": null,
+   "ret_w2": null,
+   "ret_m1": null,
+   "ret_m3": null,
+   "ret_m6": null,
+   "ret_m12": null
+  },
+  {
+   "stock_code": "HBH",
+   "index": "SDAX",
+   "event_date": "2026-12-23",
+   "analyst_bank": "Berenberg",
+   "sentiment": "HOLD",
+   "headline": "ANALYSE-FLASH: Berenberg belaesst Hornbach Holding auf 'Hold' - Ziel 96 Euro",
+   "price_t0": 96.4,
+   "source": "bank",
+   "ret_d0": 0.0,
+   "ret_d1": null,
+   "ret_d3": null,
+   "ret_w1": null,
+   "ret_w2": null,
+   "ret_m1": null,
+   "ret_m3": null,
+   "ret_m6": null,
+   "ret_m12": null
+  }
+ ],
+ "aggregates": {
+  "Berenberg": {
+   "HOLD": {
+    "n": 1,
+    "windows": {
+     "D+0": {
+      "n": 1,
+      "mean": 0.0,
+      "median": 0.0,
+      "hit_rate": 0.0,
+      "min": 0.0,
+      "max": 0.0
+     }
+    }
+   }
+  },
+  "Jefferies": {
+   "BUY": {
+    "n": 1,
+    "windows": {
+     "D+0": {
+      "n": 1,
+      "mean": 0.0,
+      "median": 0.0,
+      "hit_rate": 0.0,
+      "min": 0.0,
+      "max": 0.0
+     }
+    }
+   },
+   "HOLD": {
+    "n": 1,
+    "windows": {
+     "D+0": {
+      "n": 1,
+      "mean": 0.0,
+      "median": 0.0,
+      "hit_rate": 0.0,
+      "min": 0.0,
+      "max": 0.0
+     }
+    }
+   }
+  },
+  "Montega AG": {
+   "BUY": {
+    "n": 1,
+    "windows": {
+     "D+0": {
+      "n": 1,
+      "mean": 0.0,
+      "median": 0.0,
+      "hit_rate": 0.0,
+      "min": 0.0,
+      "max": 0.0
+     }
+    }
+   }
+  }
+ }
+}

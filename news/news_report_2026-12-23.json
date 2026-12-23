@@ -1,0 +1,271 @@
+{
+ "date": "2026-12-23",
+ "generated": "2026-12-23 22:02:56",
+ "schema": 1,
+ "indexes": [
+  "DAX",
+  "MDAX",
+  "PDAX",
+  "SDAX"
+ ],
+ "counts": {
+  "BUY": 2,
+  "SELL": 0,
+  "HOLD": 2,
+  "INFO": 21
+ },
+ "by_index": {
+  "DAX": {
+   "BUY": 0,
+   "SELL": 0,
+   "HOLD": 0,
+   "INFO": 10
+  },
+  "MDAX": {
+   "BUY": 1,
+   "SELL": 0,
+   "HOLD": 1,
+   "INFO": 4
+  },
+  "PDAX": {
+   "BUY": 0,
+   "SELL": 0,
+   "HOLD": 0,
+   "INFO": 1
+  },
+  "SDAX": {
+   "BUY": 1,
+   "SELL": 0,
+   "HOLD": 1,
+   "INFO": 6
+  }
+ },
+ "total": 25,
+ "items": [
+  {
+   "index": "DAX",
+   "code": "DBK",
+   "date": "2026-12-23",
+   "sentiment": "INFO",
+   "news": "ANALYSE-FLASH: Deutsche Bank Research belaesst SpaceX auf 'Buy' - Ziel 250 Dollar",
+   "link": "https://www.onvista.de/news/2026/12-23-analyse-flash-deutsche-bank-research-belaesst-spacex-auf-buy-ziel-250-dollar-0-10-26596504",
+   "source": "dpa-AFX"
+  },
+  {
+   "index": "DAX",
+   "code": "DTE",
+   "date": "2026-12-23",
+   "sentiment": "INFO",
+   "news": "EQS-CMS: Deutsche Telekom AG: Veroeffentlichung einer Kapitalmarktinformation",
+   "link": "https://www.onvista.de/news/2026/12-23-eqs-cms-deutsche-telekom-ag-veroeffentlichung-einer-kapitalmarktinformation-0-37-26596564",
+   "source": "EQS Group"
+  },
+  {
+   "index": "DAX",
+   "code": "RWE",
+   "date": "2026-12-23",
+   "sentiment": "INFO",
+   "news": "Energieversorger in Oesterreich gehackt: Zahlreiche Kunden betroffen",
+   "link": "https://www.onvista.de/news/2026/12-23-energieversorger-in-oesterreich-gehackt-zahlreiche-kunden-betroffen-0-10-26596543",
+   "source": "dpa-AFX"
+  },
+  {
+   "index": "DAX",
+   "code": "SIE",
+   "date": "2026-12-23",
+   "sentiment": "INFO",
+   "news": "Siemens Mobility ergattert Lokauftrag von Leasingfirma ELL",
+   "link": "https://www.onvista.de/news/2026/12-23-siemens-mobility-ergattert-lokauftrag-von-leasingfirma-ell-0-20-26596365",
+   "source": "Reuters"
+  },
+  {
+   "index": "DAX",
+   "code": "VOW3",
+   "date": "2026-12-23",
+   "sentiment": "INFO",
+   "news": "ROUNDUP: Robotaxis in Deutschland ruecken naeher",
+   "link": "https://www.onvista.de/news/2026/12-23-roundup-robotaxis-in-deutschland-ruecken-naeher-0-10-26596456",
+   "source": "dpa-AFX"
+  },
+  {
+   "index": "DAX",
+   "code": "ALV",
+   "date": "2026-12-23",
+   "sentiment": "INFO",
+   "news": "Bericht: Toyota und Nissan sprechen ueber Allianz - Toyota wiegelt ab",
+   "link": "https://www.onvista.de/news/2026/12-23-bericht-toyota-und-nissan-erwaegen-motoren-kooperation-und-kapitalverflechtung-0-20-26596334",
+   "source": "Reuters"
+  },
+  {
+   "index": "DAX",
+   "code": "BAS",
+   "date": "2026-12-23",
+   "sentiment": "INFO",
+   "news": "Ifo: Chemiebranche sieht bessere Lage, aber truebe Aussichten",
+   "link": "https://www.onvista.de/news/2026/12-23-ifo-chemiebranche-sieht-bessere-lage-aber-truebe-aussichten-0-10-26596266",
+   "source": "dpa-AFX"
+  },
+  {
+   "index": "DAX",
+   "code": "BAYN",
+   "date": "2026-12-23",
+   "sentiment": "INFO",
+   "news": "US-Regierung unterstuetzt Saatgut-Kartellklage gegen Bayer",
+   "link": "https://www.onvista.de/news/2026/12-23-us-regierung-unterstuetzt-saatgut-kartellklage-gegen-bayer-0-20-26596242",
+   "source": "Reuters"
+  },
+  {
+   "index": "DAX",
+   "code": "ENR",
+   "date": "2026-12-23",
+   "sentiment": "INFO",
+   "news": "WOCHENAUSBLICK: Dax koennte im ruhigen Handel Richtung Rekordhoch laufen",
+   "link": "https://www.onvista.de/news/2026/12-23-wochenausblick-dax-koennte-im-ruhigen-handel-richtung-rekordhoch-laufen-0-10-26596482",
+   "source": "dpa-AFX"
+  },
+  {
+   "index": "DAX",
+   "code": "AIR",
+   "date": "2026-12-23",
+   "sentiment": "INFO",
+   "news": "Moderate Gewinne an der US-Boerse nach Rueckschlag fuer Tech-Werte",
+   "link": "https://www.onvista.de/news/2026/12-23-aktien-new-york-ausblick-moderate-gewinne-nach-rueckschlag-fuer-tech-werte-0-10-26596466",
+   "source": "dpa-AFX"
+  },
+  {
+   "index": "MDAX",
+   "code": "SZG",
+   "date": "2026-12-23",
+   "sentiment": "BUY",
+   "news": "ANALYSE-FLASH: Jefferies senkt Ziel fuer Salzgitter auf 62 Euro - 'Buy'",
+   "link": "https://www.onvista.de/news/2026/12-23-analyse-flash-jefferies-senkt-ziel-fuer-salzgitter-auf-62-euro-buy-0-10-26596560",
+   "source": "dpa-AFX"
+  },
+  {
+   "index": "MDAX",
+   "code": "PUM",
+   "date": "2026-12-23",
+   "sentiment": "HOLD",
+   "news": "ANALYSE-FLASH: Jefferies senkt Ziel fuer Puma SE auf 18,90 Euro - 'Hold'",
+   "link": "https://www.onvista.de/news/2026/12-23-analyse-flash-jefferies-senkt-ziel-fuer-puma-se-auf-18-90-euro-hold-0-10-26596467",
+   "source": "dpa-AFX"
+  },
+  {
+   "index": "MDAX",
+   "code": "SAX",
+   "date": "2026-12-23",
+   "sentiment": "INFO",
+   "news": "EQS-PVR: Stroeer SE & Co. KGaA: Veroeffentlichung gemaess § 40 Abs. 1 WpHG mit dem Ziel der europaw",
+   "link": "https://www.onvista.de/news/2026/12-23-eqs-pvr-stroeer-se-co-kgaa-veroeffentlichung-gemaess-40-abs-1-wphg-mit-dem-ziel-der",
+   "source": "EQS Group"
+  },
+  {
+   "index": "MDAX",
+   "code": "AG1",
+   "date": "2026-12-23",
+   "sentiment": "INFO",
+   "news": "WDH/Dividenden-Rekord fuer Dax-Aktionaere erwartet",
+   "link": "https://www.onvista.de/news/2026/12-23-wdh-dividenden-rekord-fuer-dax-aktionaere-erwartet-0-10-26596315",
+   "source": "dpa-AFX"
+  },
+  {
+   "index": "MDAX",
+   "code": "JEN",
+   "date": "2026-12-23",
+   "sentiment": "INFO",
+   "news": "Jenoptik verkauft Hommel Etamic Gruppe - Jahresprognose angepasst",
+   "link": "https://www.onvista.de/news/2026/12-23-jenoptik-verkauft-hommel-etamic-gruppe-jahresprognose-angepasst-0-10-26596557",
+   "source": "dpa-AFX"
+  },
+  {
+   "index": "MDAX",
+   "code": "R3NK",
+   "date": "2026-12-23",
+   "sentiment": "INFO",
+   "news": "GNW-Stimmrechte: Renk Group AG: Veroeffentlichung gemaess § 40 Abs. 1 WpHG mit dem Ziel der euro",
+   "link": "https://www.onvista.de/news/2026/12-23-gnw-stimmrechte-renk-group-ag-veroeffentlichung-gemaess-40-abs-1-wphg-mit-dem-ziel-der",
+   "source": "dpa-AFX"
+  },
+  {
+   "index": "SDAX",
+   "code": "CWC",
+   "date": "2026-12-23",
+   "sentiment": "INFO",
+   "news": "EQS-CMS: CEWE Stiftung & Co. KGaA: Veroeffentlichung einer Kapitalmarktinformation",
+   "link": "https://www.onvista.de/news/2026/12-23-eqs-cms-cewe-stiftung-co-kgaa-veroeffentlichung-einer-kapitalmarktinformation-0-37-26596380",
+   "source": "EQS Group"
+  },
+  {
+   "index": "SDAX",
+   "code": "HBH",
+   "date": "2026-12-23",
+   "sentiment": "HOLD",
+   "news": "ANALYSE-FLASH: Berenberg belaesst Hornbach Holding auf 'Hold' - Ziel 96 Euro",
+   "link": "https://www.onvista.de/news/2026/12-23-analyse-flash-berenberg-belaesst-hornbach-holding-auf-hold-ziel-96-euro-0-10-26596283",
+   "source": "dpa-AFX"
+  },
+  {
+   "index": "SDAX",
+   "code": "TPE",
+   "date": "2026-12-23",
+   "sentiment": "BUY",
+   "news": "Original-Research: PVA TePla AG (von Montega AG): Kaufen",
+   "link": "https://www.onvista.de/news/2026/12-23-original-research-pva-tepla-ag-von-montega-ag-kaufen-0-10-26596471",
+   "source": "dpa-AFX"
+  },
+  {
+   "index": "SDAX",
+   "code": "PNE3",
+   "date": "2026-12-23",
+   "sentiment": "INFO",
+   "news": "EQS-News: PNE setzt mit Verkauf von „Zawidz“ erfolgreiche Projektvermarktung in Polen fort",
+   "link": "https://www.onvista.de/news/2026/12-23-eqs-news-pne-setzt-mit-verkauf-von-zawidz-erfolgreiche-projektvermarktung-in-polen-fort-0-37",
+   "source": "EQS Group"
+  },
+  {
+   "index": "SDAX",
+   "code": "NOEJ",
+   "date": "2026-12-23",
+   "sentiment": "INFO",
+   "news": "EQS-PVR: NORMA Group SE: Veroeffentlichung gemaess § 40 Abs. 1 WpHG mit dem Ziel der europaweiten Verbr",
+   "link": "https://www.onvista.de/news/2026/12-23-eqs-pvr-norma-group-se-veroeffentlichung-gemaess-40-abs-1-wphg-mit-dem-ziel-der",
+   "source": "EQS Group"
+  },
+  {
+   "index": "SDAX",
+   "code": "DBAN",
+   "date": "2026-12-23",
+   "sentiment": "INFO",
+   "news": "EQS-News: Deutsche Beteiligungs AG vereinbart erfolgreiche Veraeusserung von Cartonplast",
+   "link": "https://www.onvista.de/news/2026/12-23-eqs-news-deutsche-beteiligungs-ag-vereinbart-erfolgreiche-veraeusserung-von-cartonplast-zehnte",
+   "source": "EQS Group"
+  },
+  {
+   "index": "SDAX",
+   "code": "DOU",
+   "date": "2026-12-23",
+   "sentiment": "INFO",
+   "news": "EQS-DD: Douglas AG: Lobelia Lux S.a r.l., Kauf",
+   "link": "https://www.onvista.de/news/2026/12-23-eqs-dd-douglas-ag-lobelia-lux-s-r-l-kauf-0-37-26596297",
+   "source": "EQS Group"
+  },
+  {
+   "index": "SDAX",
+   "code": "V1NC",
+   "date": "2026-12-23",
+   "sentiment": "INFO",
+   "news": "Aktien Frankfurt: Dax steuert in Weihnachtsrally auf fuenften Gewinntag zu",
+   "link": "https://www.onvista.de/news/2026/12-23-aktien-frankfurt-dax-steuert-in-weihnachtsrally-auf-fuenften-gewinntag-zu-0-10-26596463",
+   "source": "dpa-AFX"
+  },
+  {
+   "index": "PDAX",
+   "code": "BVB",
+   "date": "2026-12-23",
+   "sentiment": "INFO",
+   "news": "ROUNDUP/Aktien Frankfurt Schluss: Weihnachtsrally treibt Dax Richtung Rekordhoch",
+   "link": "https://www.onvista.de/news/2026/12-23-roundup-aktien-frankfurt-schluss-weihnachtsrally-treibt-dax-richtung-rekordhoch-0-10-26596533",
+   "source": "dpa-AFX"
+  }
+ ]
+}
